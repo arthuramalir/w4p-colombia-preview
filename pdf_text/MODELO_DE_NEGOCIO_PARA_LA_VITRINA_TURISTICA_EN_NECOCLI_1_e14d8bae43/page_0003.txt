@@ -1,0 +1,44 @@
+• Realizar taller de co-creación: Involucrar a los beneficiarios en el diseño de 
+la vitrina.  Para ello se realizan preguntas clave como: 
+      
+- ¿Qué servicios ofrecen y cómo les gustaría mostrarlos? 
+      
+- ¿Qué información consideran esencial para los turistas? 
+      
+- ¿Cómo puede la vitrina web ayudarles a promocionar sus servicios? 
+• Mapeo de recursos turísticos: 
+- Identificar sitios de interés: playas, sitios ecológicos, eventos culturales, 
+etc. 
+- Listar proveedores de servicios: hospedaje, gastronomía, transporte 
+seguro, etc. 
+Fase 2: Diseño de la vitrina web (Mockups interactivos) 
+La idea central es crear prototipos visuales e interactivos para validar con los 
+beneficiarios. 
+• Definir las funcionalidades básicas: 
+    
+- Página principal con información general sobre Necoclí. 
+    
+- Micrositios individuales para cada servicio. 
+    
+- Búsqueda y filtrado de servicios por categoría. 
+    
+- Integración de mapas para ubicar servicios. 
+    
+- Opción de reservas y enlaces a redes sociales. 
+• Crear mockups interactivos: usar herramientas gratuitas como Figma, 
+Marvel o Adobe XD. 
+     
+- Diseñar pantallas clave. 
+     
+ - Página principal: Menú con categorías (historia, eventos, rutas turísticas, 
+ 
+etc.). 
+      
+- Micrositios: Plantilla personalizable para cada servicio (fotos, 
+ 
+descripciones, precios, reseñas, reservas, redes sociales). 
+     
+ - Rutas turísticas: Mapa interactivo con sitios de interés. 
+• Agregar interactividad: 
+   
+- Conectar las pantallas para simular el flujo de la plataforma.

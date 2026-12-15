@@ -1,0 +1,6 @@
+relation,choice,target_variable_id,note,decided_by,decided_utc
+candidate:care_burden_participation,new,v_care_burden,5 corpus claims — the strongest new relation; care/transport burden gates women's time for sessions,arthur,2026-10-28 20:41 UTC
+candidate:community_validation_legitimacy,existing,v_trust_zone,community validation of ventures reads as zone trust in the current variable set,arthur,2026-10-28 20:41 UTC
+candidate:finance_governance_capacity,leave out,,"LEAVE OUT — Arthur verbal override 2026-10-28 (session): belongs as CIB condition (no credit without financial skills) + Law 2294/2023 Open Finance scenario; wrong actor for v_org_capacity (org delivery capacity, not producers' financial skills)",arthur (verbal override),2026-10-28 20:41 UTC
+candidate:gender_constraints_participation,new,v_gender_constraints,2 claims + 1 qualifier; structural constraints gate participation independently of trust,arthur,2026-10-28 20:41 UTC
+candidate:key_person_capacity,existing,v_org_capacity,single-person dependency is org capacity concentration,arthur,2026-10-28 20:41 UTC

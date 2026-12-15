@@ -1,0 +1,52 @@
+{
+  "scope": "small_local_method_experiment",
+  "sample_fingerprint": "0c93fe2bd875c08a8c7cc8a978ea41331da488979e0195dc9c65aea264907a34",
+  "methods": {
+    "lexical_claim_baseline": {
+      "status": "completed_deterministic_draft",
+      "passages": 80,
+      "schema_or_identity_failures": 0,
+      "source_identity_unresolved": 2,
+      "semantic_accuracy": null,
+      "limitations": "Lexical facet cues and copied legacy labels; unknown attribution and relations abstain. Machine labels are not gold."
+    },
+    "hyperbase_alphabeta": {
+      "status": "completed_local_experiment",
+      "version": "0.10.0",
+      "plugin_version": "0.3.0",
+      "language": "es",
+      "network": "offline",
+      "assessment": "structural_diagnostic_only",
+      "semantic_accuracy": null,
+      "domain_frame_mapping": "not_implemented_pending_review",
+      "installed_plugins": [
+        "alphabeta"
+      ],
+      "load_seconds": 5.047,
+      "spacy_model": "core_news_lg",
+      "passages_attempted": 8,
+      "passages_with_exception": 0,
+      "sentence_parses": 8,
+      "parser_flagged_failures": 0,
+      "source_aligned_sentence_parses": 8,
+      "review_status": "unreviewed_draft"
+    },
+    "langextract": {
+      "installed_version": null,
+      "status": "unavailable_not_installed",
+      "reason": "No local LangExtract provider/model was configured. No cloud requests or credentials used.",
+      "semantic_accuracy": null
+    }
+  },
+  "accuracy_comparison": {
+    "status": "not_computed_no_reviewed_gold",
+    "reason": "Schema validity, quote matching and a successful hypergraph parse do not establish a correct interpretation."
+  },
+  "review_questions": [
+    "Who is reporting, and whom is the statement about?",
+    "Are negation and its scope retained?",
+    "Is the response proposed or performed?",
+    "Are conditions, time and unspecified actors retained?",
+    "Does any relation add information unsupported by the passage?"
+  ]
+}

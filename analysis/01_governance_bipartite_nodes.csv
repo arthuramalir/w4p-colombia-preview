@@ -1,0 +1,120 @@
+Id,label,node_type,node_kind,hyperedge_type,source_endpoint,source_record_id,view,degree,native_id,is_observed,is_inferred
+hyperedge:external-entitities:51,external-entitities 51,hyperedge,hyperedge,external-entitities,external-entitities,51,01_governance,3.0,,,
+external_entity:51,Secretaría de agricultura y medio ambiente de Necoclí SAMA,external_entity,,,external_entitities,,01_governance,2.0,51,True,False
+zone:37,Necoclí,zone,,,zones,,01_governance,49.0,37,True,False
+network:52,Codespa Colombia 2023,network,,,networks,,01_governance,23.0,52,True,False
+hyperedge:external-entitities:52,external-entitities 52,hyperedge,hyperedge,external-entitities,external-entitities,52,01_governance,3.0,,,
+external_entity:52,"Secretaría de Turismo, Productividad y Desarrollo Económico",external_entity,,,external_entitities,,01_governance,2.0,52,True,False
+network:63,Interactuar 2023,network,,,networks,,01_governance,22.0,63,True,False
+hyperedge:external-entitities:53,external-entitities 53,hyperedge,hyperedge,external-entitities,external-entitities,53,01_governance,3.0,,,
+external_entity:53,"SENA- Complejo Tecnológico Agroindustrial, Pecuario y Turístico",external_entity,,,external_entitities,,01_governance,2.0,53,True,False
+hyperedge:external-entitities:54,external-entitities 54,hyperedge,hyperedge,external-entitities,external-entitities,54,01_governance,3.0,,,
+external_entity:54,Cesde – Educación para el trabajo y el desarrollo humano,external_entity,,,external_entitities,,01_governance,2.0,54,True,False
+hyperedge:external-entitities:55,external-entitities 55,hyperedge,hyperedge,external-entitities,external-entitities,55,01_governance,3.0,,,
+external_entity:55,Caja de compensación Familiar Comfenalco Antioquia,external_entity,,,external_entitities,,01_governance,2.0,55,True,False
+hyperedge:external-entitities:56,external-entitities 56,hyperedge,hyperedge,external-entitities,external-entitities,56,01_governance,3.0,,,
+external_entity:56,Caja de compensación familiar de Antioquia - Comfama,external_entity,,,external_entitities,,01_governance,2.0,56,True,False
+hyperedge:external-entitities:57,external-entitities 57,hyperedge,hyperedge,external-entitities,external-entitities,57,01_governance,3.0,,,
+external_entity:57,Corporación Mundial de la Mujer-De Mis Manos,external_entity,,,external_entitities,,01_governance,2.0,57,True,False
+hyperedge:external-entitities:6,external-entitities 6,hyperedge,hyperedge,external-entitities,external-entitities,6,01_governance,2.0,,,
+external_entity:6,"Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.",external_entity,,,external-entitities,,01_governance,1.0,6,True,False
+hyperedge:external-entitities:61,external-entitities 61,hyperedge,hyperedge,external-entitities,external-entitities,61,01_governance,3.0,,,
+external_entity:61,Universidad de Antioquia,external_entity,,,external_entitities,,01_governance,2.0,61,True,False
+hyperedge:external-entitities:62,external-entitities 62,hyperedge,hyperedge,external-entitities,external-entitities,62,01_governance,3.0,,,
+external_entity:62,Cámara de Comercio de Urabá,external_entity,,,external_entitities,,01_governance,2.0,62,True,False
+hyperedge:external-entitities:63,external-entitities 63,hyperedge,hyperedge,external-entitities,external-entitities,63,01_governance,3.0,,,
+external_entity:63,Asohofrucol Urabá,external_entity,,,external_entitities,,01_governance,2.0,63,True,False
+hyperedge:external-entitities:64,external-entitities 64,hyperedge,hyperedge,external-entitities,external-entitities,64,01_governance,3.0,,,
+external_entity:64,Comité de ganaderos de Necoclí,external_entity,,,external_entitities,,01_governance,2.0,64,True,False
+hyperedge:external-entitities:65,external-entitities 65,hyperedge,hyperedge,external-entitities,external-entitities,65,01_governance,3.0,,,
+external_entity:65,Cooperativa Integral Agropecuaria De Ganaderos Técnicos Y Profesionales De Urabá Norte - ATUN,external_entity,,,external_entitities,,01_governance,2.0,65,True,False
+hyperedge:external-entitities:66,external-entitities 66,hyperedge,hyperedge,external-entitities,external-entitities,66,01_governance,3.0,,,
+external_entity:66,Corporación Fomentamos,external_entity,,,external_entitities,,01_governance,2.0,66,True,False
+hyperedge:external-entitities:67,external-entitities 67,hyperedge,hyperedge,external-entitities,external-entitities,67,01_governance,3.0,,,
+external_entity:67,Corporación de Desarrollo y Paz de Córdoba y Urabá - Cordupaz,external_entity,,,external_entitities,,01_governance,2.0,67,True,False
+hyperedge:external-entitities:68,external-entitities 68,hyperedge,hyperedge,external-entitities,external-entitities,68,01_governance,3.0,,,
+external_entity:68,Banco Agrario,external_entity,,,external_entitities,,01_governance,2.0,68,True,False
+hyperedge:external-entitities:69,external-entitities 69,hyperedge,hyperedge,external-entitities,external-entitities,69,01_governance,3.0,,,
+external_entity:69,Asociación de Empresarios Turísticos y Comerciantes de Necoclí Asotunec,external_entity,,,external_entitities,,01_governance,2.0,69,True,False
+hyperedge:external-entitities:70,external-entitities 70,hyperedge,hyperedge,external-entitities,external-entitities,70,01_governance,3.0,,,
+external_entity:70,"CRIIE - Centro Regional de Investigación, Innovación y Emprendimiento",external_entity,,,external_entitities,,01_governance,2.0,70,True,False
+hyperedge:external-entitities:71,external-entitities 71,hyperedge,hyperedge,external-entitities,external-entitities,71,01_governance,3.0,,,
+external_entity:71,Fundación CFA - Cooperativa Financiera de Antioquia.,external_entity,,,external_entitities,,01_governance,2.0,71,True,False
+hyperedge:external-entitities:72,external-entitities 72,hyperedge,hyperedge,external-entitities,external-entitities,72,01_governance,3.0,,,
+external_entity:72,Corporación Turística Urabá Darién Caribe,external_entity,,,external_entitities,,01_governance,2.0,72,True,False
+hyperedge:external-entitities:73,external-entitities 73,hyperedge,hyperedge,external-entitities,external-entitities,73,01_governance,3.0,,,
+external_entity:73,Fundación Bancolombia - Bancolombia,external_entity,,,external_entitities,,01_governance,2.0,73,True,False
+hyperedge:external-entitities:74,external-entitities 74,hyperedge,hyperedge,external-entitities,external-entitities,74,01_governance,3.0,,,
+external_entity:74,Federación Nacional de Comerciantes en la zona de Urabá - Fenalco,external_entity,,,external_entitities,,01_governance,2.0,74,True,False
+hyperedge:external-entitities:75,external-entitities 75,hyperedge,hyperedge,external-entitities,external-entitities,75,01_governance,3.0,,,
+external_entity:75,Cotumar - Asociación Agropecuaria y de Turismo Rural,external_entity,,,external_entitities,,01_governance,2.0,75,True,False
+hyperedge:external-entitities:76,external-entitities 76,hyperedge,hyperedge,external-entitities,external-entitities,76,01_governance,3.0,,,
+external_entity:76,Corporación Solo-Arte Uraba,external_entity,,,external_entitities,,01_governance,2.0,76,True,False
+hyperedge:external-entitities:77,external-entitities 77,hyperedge,hyperedge,external-entitities,external-entitities,77,01_governance,3.0,,,
+external_entity:77,Corporación Cultural Totumo Encantado,external_entity,,,external_entitities,,01_governance,2.0,77,True,False
+hyperedge:external-entitities:78,external-entitities 78,hyperedge,hyperedge,external-entitities,external-entitities,78,01_governance,3.0,,,
+external_entity:78,Asociación Agrícola y Pecuaria Torres y Amigos - Asitapur,external_entity,,,external_entitities,,01_governance,2.0,78,True,False
+hyperedge:external-entitities:79,external-entitities 79,hyperedge,hyperedge,external-entitities,external-entitities,79,01_governance,3.0,,,
+external_entity:79,Asociación Agropecuaria Ecológica Sostenible Cativo ECOSOSTENIBLE CATIVO,external_entity,,,external_entitities,,01_governance,2.0,79,True,False
+hyperedge:external-entitities:80,external-entitities 80,hyperedge,hyperedge,external-entitities,external-entitities,80,01_governance,1.0,,,
+external_entity:80,Asociación de Campesinos Cosechas de Paz ACAMCOPAZ,external_entity,,,external-entitities,,01_governance,1.0,80,True,False
+hyperedge:external-entitities:81,external-entitities 81,hyperedge,hyperedge,external-entitities,external-entitities,81,01_governance,3.0,,,
+external_entity:81,Asociación Agropecuaria y Lechera de Necoclí ASOALNEC,external_entity,,,external_entitities,,01_governance,2.0,81,True,False
+hyperedge:external-entitities:82,external-entitities 82,hyperedge,hyperedge,external-entitities,external-entitities,82,01_governance,3.0,,,
+external_entity:82,Corporación Necoclí Tiene Magia,external_entity,,,external_entitities,,01_governance,2.0,82,True,False
+hyperedge:external-entitities:83,external-entitities 83,hyperedge,hyperedge,external-entitities,external-entitities,83,01_governance,3.0,,,
+external_entity:83,Asociación De Productores Cacao Del Municipio De Necoclí Asoprone,external_entity,,,external_entitities,,01_governance,2.0,83,True,False
+hyperedge:external-entitities:85,external-entitities 85,hyperedge,hyperedge,external-entitities,external-entitities,85,01_governance,3.0,,,
+external_entity:85,Colectivo Necoclí Joven,external_entity,,,external_entitities,,01_governance,2.0,85,True,False
+hyperedge:external-entitities:86,external-entitities 86,hyperedge,hyperedge,external-entitities,external-entitities,86,01_governance,3.0,,,
+external_entity:86,Catifrut,external_entity,,,external_entitities,,01_governance,2.0,86,True,False
+hyperedge:external-entitities:87,external-entitities 87,hyperedge,hyperedge,external-entitities,external-entitities,87,01_governance,1.0,,,
+external_entity:87,Consejo municipal de Desarrollo rural - CMDR,external_entity,,,external-entitities,,01_governance,1.0,87,True,False
+hyperedge:external-entitities:88,external-entitities 88,hyperedge,hyperedge,external-entitities,external-entitities,88,01_governance,2.0,,,
+external_entity:88,Fedecacao - Urabà,external_entity,,,external-entitities,,01_governance,1.0,88,True,False
+hyperedge:external-entitities:90,external-entitities 90,hyperedge,hyperedge,external-entitities,external-entitities,90,01_governance,3.0,,,
+external_entity:90,Secretaría de Agricultura y Desarrollo Rural de Antioquia,external_entity,,,external_entitities,,01_governance,2.0,90,True,False
+hyperedge:external-entitities:92,external-entitities 92,hyperedge,hyperedge,external-entitities,external-entitities,92,01_governance,3.0,,,
+external_entity:92,Empresa Pulmóvil S.A.S,external_entity,,,external_entitities,,01_governance,2.0,92,True,False
+hyperedge:external-entitities:93,external-entitities 93,hyperedge,hyperedge,external-entitities,external-entitities,93,01_governance,3.0,,,
+external_entity:93,Colectivo Necoclí Joven,external_entity,,,external_entitities,,01_governance,2.0,93,True,False
+hyperedge:external-entitities:94,external-entitities 94,hyperedge,hyperedge,external-entitities,external-entitities,94,01_governance,3.0,,,
+external_entity:94,Catifrut,external_entity,,,external_entitities,,01_governance,2.0,94,True,False
+hyperedge:external-entitities:95,external-entitities 95,hyperedge,hyperedge,external-entitities,external-entitities,95,01_governance,3.0,,,
+external_entity:95,Gobernación de Antioquia - Programa Antójate de Antioquia,external_entity,,,external_entitities,,01_governance,2.0,95,True,False
+hyperedge:networks:52,networks 52,hyperedge,hyperedge,networks,networks,52,01_governance,25.0,,,
+zone:38,Bogotá,zone,,,zones,,01_governance,9.0,38,True,False
+w4p_entity:175,Codespa Colombia,w4p_entity,,,leader_entity,,01_governance,4.0,175,True,False
+w4p_entity:176,Fundación Uniminuto,w4p_entity,,,w4p_entities,,01_governance,2.0,176,True,False
+w4p_entity:177,Octopus Force,w4p_entity,,,w4p_entities,,01_governance,2.0,177,True,False
+w4p_entity:178,Asociación Agropecuaria Ecológica Sostenible Cativo,w4p_entity,,,w4p_entities,,01_governance,3.0,178,True,False
+hyperedge:networks:63,networks 63,hyperedge,hyperedge,networks,networks,63,01_governance,24.0,,,
+w4p_entity:201,Corporación Interactuar,w4p_entity,,,leader_entity,,01_governance,2.0,201,True,False
+w4p_entity:202,Fundación Luker,w4p_entity,,,w4p_entities,,01_governance,3.0,202,True,False
+w4p_entity:203,Luker Chocolate,w4p_entity,,,w4p_entities,,01_governance,3.0,203,True,False
+hyperedge:networks:94,networks 94,hyperedge,hyperedge,networks,networks,94,01_governance,5.0,,,
+network:94,Conviventia 2025,network,,,networks,,01_governance,4.0,94,True,False
+zone:47,Cartagena,zone,,,zones,,01_governance,1.0,47,True,False
+w4p_entity:256,Conviventia,w4p_entity,,,leader_entity,,01_governance,2.0,256,True,False
+w4p_entity:258,Corporación Universitaria Minuto de Dios - UNIMINUTO,w4p_entity,,,w4p_entities,,01_governance,3.0,258,True,False
+hyperedge:networks:95,networks 95,hyperedge,hyperedge,networks,networks,95,01_governance,7.0,,,
+network:95,Uniban 2025,network,,,networks,,01_governance,6.0,95,True,False
+w4p_entity:255,Fundación Uniban,w4p_entity,,,leader_entity,,01_governance,2.0,255,True,False
+w4p_entity:259,Puerto Antioquia,w4p_entity,,,w4p_entities,,01_governance,2.0,259,True,False
+w4p_entity:260,Universidad de Antioquia - UdeA,w4p_entity,,,w4p_entities,,01_governance,2.0,260,True,False
+hyperedge:networks:96,networks 96,hyperedge,hyperedge,networks,networks,96,01_governance,6.0,,,
+network:96,Codespa Colombia 2025,network,,,networks,,01_governance,4.0,96,True,False
+w4p_entity:261,Beneficial Returns LLC Colombia,w4p_entity,,,w4p_entities,,01_governance,2.0,261,True,False
+hyperedge:w4-p-entities:175,w4-p-entities 175,hyperedge,hyperedge,w4-p-entities,w4-p-entities,175,01_governance,5.0,,,
+hyperedge:w4-p-entities:176,w4-p-entities 176,hyperedge,hyperedge,w4-p-entities,w4-p-entities,176,01_governance,4.0,,,
+hyperedge:w4-p-entities:177,w4-p-entities 177,hyperedge,hyperedge,w4-p-entities,w4-p-entities,177,01_governance,4.0,,,
+hyperedge:w4-p-entities:178,w4-p-entities 178,hyperedge,hyperedge,w4-p-entities,w4-p-entities,178,01_governance,5.0,,,
+hyperedge:w4-p-entities:201,w4-p-entities 201,hyperedge,hyperedge,w4-p-entities,w4-p-entities,201,01_governance,4.0,,,
+hyperedge:w4-p-entities:202,w4-p-entities 202,hyperedge,hyperedge,w4-p-entities,w4-p-entities,202,01_governance,5.0,,,
+hyperedge:w4-p-entities:203,w4-p-entities 203,hyperedge,hyperedge,w4-p-entities,w4-p-entities,203,01_governance,5.0,,,
+hyperedge:w4-p-entities:255,w4-p-entities 255,hyperedge,hyperedge,w4-p-entities,w4-p-entities,255,01_governance,2.0,,,
+hyperedge:w4-p-entities:256,w4-p-entities 256,hyperedge,hyperedge,w4-p-entities,w4-p-entities,256,01_governance,2.0,,,
+hyperedge:w4-p-entities:258,w4-p-entities 258,hyperedge,hyperedge,w4-p-entities,w4-p-entities,258,01_governance,3.0,,,
+hyperedge:w4-p-entities:259,w4-p-entities 259,hyperedge,hyperedge,w4-p-entities,w4-p-entities,259,01_governance,2.0,,,
+hyperedge:w4-p-entities:260,w4-p-entities 260,hyperedge,hyperedge,w4-p-entities,w4-p-entities,260,01_governance,2.0,,,
+hyperedge:w4-p-entities:261,w4-p-entities 261,hyperedge,hyperedge,w4-p-entities,w4-p-entities,261,01_governance,2.0,,,

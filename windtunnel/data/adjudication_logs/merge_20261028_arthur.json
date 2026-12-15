@@ -1,0 +1,130 @@
+{
+  "merged_utc": "2026-10-28 19:36 UTC",
+  "adjudication_source": "arthur_skeleton_candidates_adjudication_2026-10-28.csv",
+  "adjudication_sha256_16": "9eee44ae3dac3f6d",
+  "decided_by": "arthur",
+  "counts": {
+    "accept": 59,
+    "reject": 1
+  },
+  "warrant_effects": [
+    {
+      "object": "candidate:finance_governance_capacity",
+      "claim": "batch_01_p54-64:28",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "L2",
+      "claim": "batch_02:55",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "M_trust_presence",
+      "claim": "batch_03_p00-11:51",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "L2",
+      "claim": "batch_03_p00-11:24",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:care_burden_participation",
+      "claim": "batch_02:19",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:community_validation_legitimacy",
+      "claim": "batch_03_p12-23:135",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:gender_constraints_participation",
+      "claim": "batch_15a:33",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:care_burden_participation",
+      "claim": "batch_16a:9",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "L2",
+      "claim": "batch_03_p00-11:25",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:key_person_capacity",
+      "claim": "batch_18:70",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "L4",
+      "claim": "batch_12:51",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:gender_constraints_participation",
+      "claim": "batch_07:35",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "R3_documentation_funding",
+      "claim": "batch_04:25",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "L2",
+      "claim": "batch_03_p00-11:26",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:care_burden_participation",
+      "claim": "batch_03_p24-35:74",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:care_burden_participation",
+      "claim": "batch_02:39",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:care_burden_participation",
+      "claim": "batch_02:21",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "L4",
+      "claim": "batch_05:24",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "L4",
+      "claim": "batch_05:92",
+      "status": "already counted — no-op"
+    }
+  ],
+  "warrant_changed": false,
+  "reviewed_pool_added": [
+    "cand_001",
+    "cand_009",
+    "cand_010",
+    "cand_014",
+    "cand_027",
+    "cand_031",
+    "cand_043",
+    "cand_051",
+    "cand_052"
+  ],
+  "rejected": {
+    "cand_013": "idk wtf this is "
+  },
+  "notes_carried": {
+    "cand_001": " Validation and Counterfactual Testing  • Sensitivity Sweep: In your simulation runs, sweep the financial_skill variable from 0 to 1 across the agent population. Track the system-wide macro outcomes: Total Jobs Created vs. Agent Bankruptcy Rates. • Policy Counterfactuals: Run a scenario simulating Colombia’s current push toward Open Finance (Law 2294 of 2023), which aggressively expands credit data. Test whether a massive influx of credit to low-skill agents spikes business failures or successfully creates stable employment.. Important question: , mapping how micro-producers interact with debt is highly critical. More than half of Colombia’s workforce operates in the informal sector, and microbusinesses face severe constraints transitioning from basic financial inclusion (having a deposit account) to safely utilizing formal credit.",
+    "cand_013": "idk wtf this is "
+  },
+  "input_hashes": {
+    "staging": "5a51fc6a4a782871",
+    "warrant": "25bb56bc0551a06c"
+  }
+}

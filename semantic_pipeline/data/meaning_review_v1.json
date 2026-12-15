@@ -1,0 +1,628 @@
+{
+  "version": "1.0",
+  "run_id": "run_20261110T213102_581273Z",
+  "method": "multilingual_llm",
+  "model": "qwen2.5-coder:3b",
+  "status": "assistant_authored_development_review",
+  "population": {
+    "passages_with_output": 63,
+    "retained_propositions": 81
+  },
+  "selection_en": "Ten deliberately selected retained propositions from nine passages exercise specific interpretation failures and a supported comparison. The judgments are assistant-authored working readings. No independent semantic accuracy estimate is available.",
+  "source_policy_en": "The English source reading summarizes the passage around the model’s quote. PDF page numbers are one-based. For facilitator-recorded accounts, the portable review keeps the Spanish excerpts in the local run and retains their offsets and hashes here.",
+  "reviews": [
+    {
+      "title_en": "How milk quality improved",
+      "passage_id": "passage_a1eccd28270def6567e0c7680017f0dbc54ede44a4a0831c9082b75e6dfd2854",
+      "proposition_id": "passage_a1eccd28270def6567e0c7680017f0dbc54ede44a4a0831c9082b75e6dfd2854:llm:1",
+      "source_text_sha256": "f60ae94bb2ead46a69781e9feff5cfe8e684080504fdf3896b867212e6e33d3f",
+      "source_voice": "report_summary",
+      "source_record_key": "session-listenings:172",
+      "viewer_page": 6,
+      "source_field": "pdf_text",
+      "evidence": [
+        {
+          "text": "ASOALNEC mejoró la calidad de la leche con buenas prácticas de ordeño",
+          "start": 0,
+          "end": 69,
+          "text_sha256": "b42766b3c364ce90df6c64a5f85f1eda97e661c4af858468fbf4958b8c826624"
+        }
+      ],
+      "model": {
+        "reading_en": "ASOALNEC improved the quality of milk good breeding practices",
+        "role": "reported_action",
+        "event_status": "reported_action",
+        "negated": false,
+        "attribution": {
+          "source_voice": "report_summary",
+          "reporter_en": null,
+          "speaker_en": null,
+          "about_en": null
+        },
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "source_locator": "Necoclí listening-phase report, PDF page 6 (session-listenings:172)",
+      "source_reading_en": "A listening report describes a change in ASOALNEC’s milk quality and attributes it to milking practices.",
+      "candidate": {
+        "reading_en": "The report says ASOALNEC improved milk quality through good milking practices.",
+        "role": "reported_outcome",
+        "event_status": "reported_outcome",
+        "negated": false,
+        "attribution_en": "The listening report describes ASOALNEC. The passage gives no direct quotation from the association.",
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "findings": [
+        {
+          "dimension": "readable_english",
+          "assessment": "revise",
+          "explanation_en": "The model turns milking into breeding and leaves the link between the practice and the improvement unclear."
+        },
+        {
+          "dimension": "event_status",
+          "assessment": "revise",
+          "explanation_en": "The passage reports a quality improvement. The practice is the report’s explanation for that outcome."
+        }
+      ],
+      "uncertainty_en": "The passage gives no quality measurement, date or independent verification."
+    },
+    {
+      "title_en": "Why better milk did not fetch a higher price",
+      "passage_id": "passage_a1eccd28270def6567e0c7680017f0dbc54ede44a4a0831c9082b75e6dfd2854",
+      "proposition_id": "passage_a1eccd28270def6567e0c7680017f0dbc54ede44a4a0831c9082b75e6dfd2854:llm:2",
+      "source_text_sha256": "f60ae94bb2ead46a69781e9feff5cfe8e684080504fdf3896b867212e6e33d3f",
+      "source_voice": "report_summary",
+      "source_record_key": "session-listenings:172",
+      "viewer_page": 6,
+      "source_field": "pdf_text",
+      "evidence": [
+        {
+          "text": "esta \nmejora no se refleja en el precio de venta porque no existe un estándar negociado con los \ncompradores",
+          "start": 76,
+          "end": 184,
+          "text_sha256": "73d35823ee37ae1da541ca16e2b64dcce187747c0e3cf17919411e490eb7e100"
+        }
+      ],
+      "model": {
+        "reading_en": "ASOALNEC did not reflect in milk price standard negotiated with buyers",
+        "role": "reported_action",
+        "event_status": "reported_action",
+        "negated": false,
+        "attribution": {
+          "source_voice": "report_summary",
+          "reporter_en": null,
+          "speaker_en": null,
+          "about_en": null
+        },
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "source_locator": "Necoclí listening-phase report, PDF page 6 (session-listenings:172)",
+      "source_reading_en": "The same report links a missing price benefit to the absence of a standard negotiated with buyers.",
+      "candidate": {
+        "reading_en": "The report says the improvement in milk quality has not translated into a higher sale price and attributes that gap to the absence of a standard negotiated with buyers.",
+        "role": "explanation",
+        "event_status": "reported_state",
+        "negated": true,
+        "attribution_en": "The report offers the explanation. ASOALNEC and its buyers are the parties discussed.",
+        "negation_en": [
+          "The quality improvement is not reflected in the sale price.",
+          "A standard negotiated with buyers is absent."
+        ],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "findings": [
+        {
+          "dimension": "negation",
+          "assessment": "revise",
+          "explanation_en": "Two absences matter. The draft drops the second one, and its false polarity flag conflicts with the first one."
+        },
+        {
+          "dimension": "attribution",
+          "assessment": "revise",
+          "explanation_en": "The quality improvement is what fails to show up in the price. The model makes ASOALNEC the subject of that clause."
+        },
+        {
+          "dimension": "event_status",
+          "assessment": "revise",
+          "explanation_en": "The source describes a reported price relationship and gives an explanation. It does not report a negotiation taking place."
+        }
+      ],
+      "uncertainty_en": "No buyer account, sale records or independent test of the price explanation appears in this passage."
+    },
+    {
+      "title_en": "What the association purchased",
+      "passage_id": "passage_0f081bf8f05c43133793c48cb645640b49a63d4369fdb705b1f8b00d5af61477",
+      "proposition_id": "passage_0f081bf8f05c43133793c48cb645640b49a63d4369fdb705b1f8b00d5af61477:llm:1",
+      "source_text_sha256": "74cf7963a6a7e93ab12db37a58cc997e0a572b8cfbc04854b2dd4b33cd0851bc",
+      "source_voice": "report_summary",
+      "source_record_key": "session-listenings:172",
+      "viewer_page": 12,
+      "source_field": "pdf_text",
+      "evidence": [
+        {
+          "text": "ASITAPUR adquirió un motocarguero para el transporte de productos con recursos del \nfondo rotatorio",
+          "start": 0,
+          "end": 99,
+          "text_sha256": "1a77af92e90b5365e23dbaa4a154d1e958d3b17874d15a1e510c82c86938738c"
+        }
+      ],
+      "model": {
+        "reading_en": "ASITAPUR acquires motorcycle",
+        "role": "reported_action",
+        "event_status": "reported_action",
+        "negated": false,
+        "attribution": {
+          "source_voice": "report_summary",
+          "reporter_en": null,
+          "speaker_en": null,
+          "about_en": null
+        },
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "source_locator": "Necoclí listening-phase report, PDF page 12 (session-listenings:172)",
+      "source_reading_en": "A report describes ASITAPUR using revolving-fund resources to acquire a vehicle to transport produce.",
+      "candidate": {
+        "reading_en": "The report says ASITAPUR bought a motorized cargo vehicle to transport produce, using money from the revolving fund.",
+        "role": "reported_action",
+        "event_status": "reported_action",
+        "negated": false,
+        "attribution_en": "The report describes ASITAPUR’s purchase.",
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "findings": [
+        {
+          "dimension": "event_status",
+          "assessment": "retain",
+          "explanation_en": "The passage uses a past-tense verb for the purchase."
+        },
+        {
+          "dimension": "readable_english",
+          "assessment": "revise",
+          "explanation_en": "Motorcycle loses the vehicle’s cargo function. The matched span also supplies the purpose and funding source."
+        }
+      ],
+      "uncertainty_en": "The text does not specify the vehicle’s configuration, cost or effect on delivery times."
+    },
+    {
+      "title_en": "Who identified the care barrier",
+      "passage_id": "passage_1978d517c5392aee0e826b66485daeaa4daa0dc9fbd58da9ef63cabbef062381",
+      "proposition_id": "passage_1978d517c5392aee0e826b66485daeaa4daa0dc9fbd58da9ef63cabbef062381:llm:1",
+      "source_text_sha256": "282ce8f9356aacbd571e30ac16941268167b1a5a61b50d62a8fff0fbdade03b3",
+      "source_voice": "report_summary",
+      "source_record_key": "session-listenings:172",
+      "viewer_page": 32,
+      "source_field": "pdf_text",
+      "evidence": [
+        {
+          "text": "Analizar alternativas que reduzcan las barreras asociadas a las labores de cuidado",
+          "start": 0,
+          "end": 82,
+          "text_sha256": "2365031193d9613e87eed28e8d8d7e3f792706c13e484d0242651517ec511ccd"
+        }
+      ],
+      "model": {
+        "reading_en": "Organizations consider alternatives to reduce barriers",
+        "role": "proposed_response",
+        "event_status": "proposed",
+        "negated": false,
+        "attribution": {
+          "source_voice": "report_summary",
+          "reporter_en": null,
+          "speaker_en": null,
+          "about_en": null
+        },
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "source_locator": "Necoclí listening-phase report, PDF page 32 (session-listenings:172)",
+      "source_reading_en": "The report recommends exploring alternatives. It says women participants identified care responsibilities as a recurring barrier, especially during training, community participation and organizational activities.",
+      "candidate": {
+        "reading_en": "The report recommends examining ways to reduce barriers associated with care responsibilities.",
+        "role": "proposed_response",
+        "event_status": "proposed",
+        "negated": false,
+        "attribution_en": "The report voices the recommendation. Women participants identified the barrier. The action owner is unspecified.",
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "findings": [
+        {
+          "dimension": "event_status",
+          "assessment": "retain",
+          "explanation_en": "The status field correctly marks a recommendation."
+        },
+        {
+          "dimension": "attribution",
+          "assessment": "revise",
+          "explanation_en": "Organizations is an added actor. The report links the participants to identification of a barrier, and leaves implementation open."
+        },
+        {
+          "dimension": "readable_english",
+          "assessment": "revise",
+          "explanation_en": "The draft omits care, the issue that distinguishes this recommendation from other access proposals."
+        }
+      ],
+      "uncertainty_en": "The matched quote supports the recommendation. The examples of affected activities and participants appear later in the same passage. No response has been chosen in this account."
+    },
+    {
+      "title_en": "A proposed collective purchase arrangement",
+      "passage_id": "passage_3243dcc9420862e9fd4153b8ebefb93e9764a526cb7badf31b77fbea9d15305e",
+      "proposition_id": "passage_3243dcc9420862e9fd4153b8ebefb93e9764a526cb7badf31b77fbea9d15305e:llm:1",
+      "source_text_sha256": "ea3259d12a9e0878dca61f8ce383c04059733267395ac104534a3c8d4139c58c",
+      "source_voice": "report_summary",
+      "source_record_key": "session-listenings:172",
+      "viewer_page": 14,
+      "source_field": "pdf_text",
+      "evidence": [
+        {
+          "text": "Crear alianzas permanentes para compra colectiva.",
+          "start": 0,
+          "end": 49,
+          "text_sha256": "ea3259d12a9e0878dca61f8ce383c04059733267395ac104534a3c8d4139c58c"
+        }
+      ],
+      "model": {
+        "reading_en": "Participants suggest permanent alliances for collective purchases",
+        "role": "proposed_response",
+        "event_status": "proposed",
+        "negated": false,
+        "attribution": {
+          "source_voice": "report_summary",
+          "reporter_en": null,
+          "speaker_en": null,
+          "about_en": null
+        },
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "source_locator": "Necoclí listening-phase report, PDF page 14 (session-listenings:172)",
+      "source_reading_en": "A report lists permanent alliances for collective purchasing under a heading about participants’ ideal prototype.",
+      "context_anchor_es": "El prototipo ideal según la voz de los participantes",
+      "context_anchor_en": "The ideal prototype according to participants",
+      "candidate": {
+        "reading_en": "The report presents permanent alliances for collective purchasing as a participant proposal.",
+        "role": "proposed_response",
+        "event_status": "proposed",
+        "negated": false,
+        "attribution_en": "The report’s section heading attributes the ideal prototype to participants collectively.",
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "findings": [
+        {
+          "dimension": "event_status",
+          "assessment": "retain",
+          "explanation_en": "The proposal label preserves the difference between an idea and an operating alliance."
+        },
+        {
+          "dimension": "attribution",
+          "assessment": "retain",
+          "explanation_en": "Participant attribution is supported by the section heading. The bullet alone leaves the proposer unnamed."
+        }
+      ],
+      "uncertainty_en": "The report supplies a collective summary. It gives no individual quote, commitment or count of supporters here."
+    },
+    {
+      "title_en": "Who delivered the dairy training",
+      "passage_id": "passage_02ff81412abd1c5107bd712880ab9cec19ab706d0c1ce2ca07525f08fd485346",
+      "proposition_id": "passage_02ff81412abd1c5107bd712880ab9cec19ab706d0c1ce2ca07525f08fd485346:llm:1",
+      "source_text_sha256": "da156f37a4a4b6c05f8b7f344609c090dfc1bc12d504b8253ed8ebe9b212f2b3",
+      "source_voice": "report_summary",
+      "source_record_key": "session-listenings:172",
+      "viewer_page": 9,
+      "source_field": "pdf_text",
+      "evidence": [
+        {
+          "text": "Se capacitó en identificación, causa, tratamiento y prevención de la mastitis bovina y \nmanejo del despunte en vacas lecheras con extracción manual",
+          "start": 0,
+          "end": 147,
+          "text_sha256": "da156f37a4a4b6c05f8b7f344609c090dfc1bc12d504b8253ed8ebe9b212f2b3"
+        }
+      ],
+      "model": {
+        "reading_en": "Veterinarian trained in dairy mastitis identification, cause, treatment, prevention, and handling of mastitis in lactating cows with manual extraction",
+        "role": "reported_action",
+        "event_status": "reported_action",
+        "negated": false,
+        "attribution": {
+          "source_voice": "report_summary",
+          "reporter_en": null,
+          "speaker_en": null,
+          "about_en": null
+        },
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "source_locator": "Necoclí listening-phase report, PDF page 9 (session-listenings:172)",
+      "source_reading_en": "The report says training took place on mastitis in dairy cows and on a hand-milking practice. The sentence uses an impersonal construction.",
+      "candidate": {
+        "reading_en": "The report says training covered identifying, treating and preventing mastitis in dairy cows, its causes, and handling the first streams of milk during hand milking.",
+        "role": "reported_action",
+        "event_status": "reported_action",
+        "negated": false,
+        "attribution_en": "The listening report records a training activity. The trainer and trainees are unnamed in the passage.",
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "findings": [
+        {
+          "dimension": "attribution",
+          "assessment": "revise",
+          "explanation_en": "Veterinarian is an unsupported assignment. The report says training took place without naming who taught or attended."
+        },
+        {
+          "dimension": "event_status",
+          "assessment": "retain",
+          "explanation_en": "The report describes completed training. Keeping that status does not require assigning a trainer."
+        }
+      ],
+      "uncertainty_en": "The passage supplies the subject matter. Attendance, individual qualifications and effects of the training are unknown."
+    },
+    {
+      "title_en": "A study group proposed with education partners",
+      "passage_id": "passage_c4bd843be2df9899b0a1b298e27d308dbabc4ed1f05f17c221703cee2b8c08a2",
+      "proposition_id": "passage_c4bd843be2df9899b0a1b298e27d308dbabc4ed1f05f17c221703cee2b8c08a2:llm:1",
+      "source_text_sha256": "73bacc334839b1e22b24fd6025ab3a049870223bb7b90797b42621229f49d47b",
+      "source_voice": "report_summary",
+      "source_record_key": "events:3",
+      "viewer_page": 22,
+      "source_field": "pdf_text",
+      "evidence": [
+        {
+          "text": "Organizar grupos de estudio y capacitación en colaboración con \ninstituciones educativas.",
+          "start": 0,
+          "end": 89,
+          "text_sha256": "73bacc334839b1e22b24fd6025ab3a049870223bb7b90797b42621229f49d47b"
+        }
+      ],
+      "model": {
+        "reading_en": "Organizar groups of study and training institutions",
+        "role": "reported_action",
+        "event_status": "reported_action",
+        "negated": false,
+        "attribution": {
+          "source_voice": "report_summary",
+          "reporter_en": null,
+          "speaker_en": null,
+          "about_en": null
+        },
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "source_locator": "W4P Colombia progress document, PDF page 22 (events:3)",
+      "source_reading_en": "A list of possible activities includes organizing study and training groups with educational institutions.",
+      "candidate": {
+        "reading_en": "The proposal is to organize study and training groups with educational institutions.",
+        "role": "proposed_response",
+        "event_status": "proposed",
+        "negated": false,
+        "attribution_en": "The document lists the activity. Educational institutions are envisaged as collaborators. A lead organizer is unspecified.",
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "findings": [
+        {
+          "dimension": "event_status",
+          "assessment": "revise",
+          "explanation_en": "The source lists an action to take. A completed-action label would turn the proposed groups into delivery evidence."
+        },
+        {
+          "dimension": "readable_english",
+          "assessment": "revise",
+          "explanation_en": "The opening Spanish verb remains in the model text, and the model drops the role of the education partners."
+        }
+      ],
+      "uncertainty_en": "The document passage gives no date, named partner or evidence that a group met."
+    },
+    {
+      "title_en": "Whose climate strategy is missing",
+      "passage_id": "passage_75739d0a5f7fdbe3c7306abf51f10f5111d9d42dbbdc8d3d08de31993de39d19",
+      "proposition_id": "passage_75739d0a5f7fdbe3c7306abf51f10f5111d9d42dbbdc8d3d08de31993de39d19:llm:1",
+      "source_text_sha256": "837b10e356c568771976d41b4d08747115790f8fac1e180ace4ada1f8e86f2b2",
+      "source_voice": "report_summary",
+      "source_record_key": "session-listenings:168",
+      "viewer_page": 3,
+      "source_field": "pdf_text",
+      "evidence": [
+        {
+          "text": "No tienen definido \nestrategias \nque \nmitiguen el cambio \nclimático",
+          "start": 0,
+          "end": 67,
+          "text_sha256": "8c551297447c6110833906fd9cd78169c8e091473f0ef93e117c70b284e188f7"
+        }
+      ],
+      "model": {
+        "reading_en": "Governments do not have defined strategies to mitigate climate change",
+        "role": "reported_action",
+        "event_status": "reported_action",
+        "negated": false,
+        "attribution": {
+          "source_voice": "report_summary",
+          "reporter_en": null,
+          "speaker_en": null,
+          "about_en": null
+        },
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "source_locator": "Necoclí listening session 9 report, PDF page 3 (session-listenings:168)",
+      "source_reading_en": "The listening-session report says an unnamed group has no defined strategies to mitigate climate change.",
+      "candidate": {
+        "reading_en": "The report says the group being discussed has no defined climate-change mitigation strategies.",
+        "role": "barrier",
+        "event_status": "reported_state",
+        "negated": true,
+        "attribution_en": "A report describes an unspecified group. The sentence gives no basis for assigning the gap to governments.",
+        "negation_en": [
+          "The group lacks defined mitigation strategies."
+        ],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "findings": [
+        {
+          "dimension": "attribution",
+          "assessment": "revise",
+          "explanation_en": "The sentence leaves the group unnamed. The nearby mention of the local administration concerns another activity."
+        },
+        {
+          "dimension": "negation",
+          "assessment": "revise",
+          "explanation_en": "The saved sentence retains the negative, while its flag is false. The absence applies to defined strategies."
+        },
+        {
+          "dimension": "event_status",
+          "assessment": "revise",
+          "explanation_en": "The absence of a defined strategy is a reported state."
+        }
+      ],
+      "uncertainty_en": "The passage leaves open other kinds of action. It cannot establish that any government has failed to act."
+    },
+    {
+      "title_en": "Requested services beyond local capacity",
+      "passage_id": "passage_16707eb5ee0101dfd6e2945a7024de278028e2193b18dfd24dad0efdcee6e4ee",
+      "proposition_id": "passage_16707eb5ee0101dfd6e2945a7024de278028e2193b18dfd24dad0efdcee6e4ee:llm:1",
+      "source_text_sha256": "98125e987707c9515bd8d916540f49f5e78b34e969e46c454f79a1a33e0add71",
+      "source_voice": "facilitator_recorded_account",
+      "source_record_key": "perceptions:51",
+      "viewer_page": null,
+      "source_field": "retos",
+      "evidence": [
+        {
+          "text": null,
+          "start": 0,
+          "end": 65,
+          "text_sha256": "77496688933f2e08eb2c62660b16fb7cd7191182724645f156e3c65f69b20aab"
+        }
+      ],
+      "model": {
+        "reading_en": "Organization has capacity presting services in other municipalities",
+        "role": "barrier",
+        "event_status": "reported_state",
+        "negated": true,
+        "attribution": {
+          "source_voice": "facilitator_recorded_account",
+          "reporter_en": null,
+          "speaker_en": null,
+          "about_en": null
+        },
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "source_locator": "Facilitator-recorded listening account, challenges field (perceptions:51)",
+      "source_reading_en": "A facilitator-recorded account describes requests for services in other municipalities that the provider lacks capacity to meet.",
+      "candidate": {
+        "reading_en": "The recorded account says the provider lacks the capacity to deliver services in other municipalities.",
+        "role": "barrier",
+        "event_status": "reported_state",
+        "negated": true,
+        "attribution_en": "A facilitator recorded the account. The person reporting the constraint and the provider’s legal form are unspecified.",
+        "negation_en": [
+          "The provider lacks capacity to serve other municipalities."
+        ],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "findings": [
+        {
+          "dimension": "negation",
+          "assessment": "revise",
+          "explanation_en": "The saved flag is true but the visible sentence says the provider has capacity. The source denies capacity."
+        },
+        {
+          "dimension": "readable_english",
+          "assessment": "revise",
+          "explanation_en": "A reader relying on the English sentence would reverse the barrier. The word ‘presting’ also obscures what the provider cannot do."
+        }
+      ],
+      "uncertainty_en": "The qualifier concerns other municipalities. Local service capacity and the reason for the constraint are unspecified."
+    },
+    {
+      "title_en": "A possible withdrawal if support is missing",
+      "passage_id": "passage_4ad997de13646d61323c6f3141a4a2ddcd97621e5c1962c47b5aff2bdee3fabe",
+      "proposition_id": "passage_4ad997de13646d61323c6f3141a4a2ddcd97621e5c1962c47b5aff2bdee3fabe:llm:1",
+      "source_text_sha256": "17ec49178b551e7db748c9bf223c308e2dd6ef0f8a30f9a89bc68a1ecf3121cd",
+      "source_voice": "facilitator_recorded_account",
+      "source_record_key": "perceptions:79",
+      "viewer_page": null,
+      "source_field": "retos",
+      "evidence": [
+        {
+          "text": null,
+          "start": 147,
+          "end": 185,
+          "text_sha256": "a3295fba051e9056f7f25a8238037b83886dbeffca623fba73bbf43992778b6e"
+        }
+      ],
+      "model": {
+        "reading_en": "Entrepreneur may give up formalization process",
+        "role": "reported_action",
+        "event_status": "reported_action",
+        "negated": false,
+        "attribution": {
+          "source_voice": "facilitator_recorded_account",
+          "reporter_en": null,
+          "speaker_en": null,
+          "about_en": null
+        },
+        "negation_en": [],
+        "conditions_en": [],
+        "time_en": null
+      },
+      "source_locator": "Facilitator-recorded listening account, challenges field (perceptions:79)",
+      "source_reading_en": "A facilitator-recorded account describes difficult formalization requirements and says an entrepreneur may give up if support is unavailable.",
+      "candidate": {
+        "reading_en": "The account says an entrepreneur may abandon formalization if they lack support.",
+        "role": "barrier",
+        "event_status": "unknown",
+        "negated": false,
+        "attribution_en": "The facilitator recorded a general risk for an entrepreneur. The passage does not identify someone who actually withdrew.",
+        "negation_en": [
+          "Absence of support is the condition for the risk."
+        ],
+        "conditions_en": [
+          "If support is unavailable."
+        ],
+        "time_en": null
+      },
+      "findings": [
+        {
+          "dimension": "event_status",
+          "assessment": "revise",
+          "explanation_en": "The reading retains ‘may’, but the saved status says the withdrawal happened. Its occurrence is unknown."
+        },
+        {
+          "dimension": "conditions",
+          "assessment": "revise",
+          "explanation_en": "The matched model quote begins after the condition. The preceding clause in the same passage limits when the risk applies."
+        },
+        {
+          "dimension": "negation",
+          "assessment": "retain",
+          "explanation_en": "The source denies availability of support within the condition. It does not negate abandoning formalization."
+        }
+      ],
+      "uncertainty_en": "The account gives no observed withdrawal or probability. The event-status field has no conditional-risk category."
+    }
+  ]
+}

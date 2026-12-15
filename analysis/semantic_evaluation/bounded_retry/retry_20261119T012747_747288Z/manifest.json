@@ -1,0 +1,43 @@
+{
+  "version": "bounded_source_only_v1",
+  "parent_run": "run_20261110T213102_581273Z",
+  "parent_sample_sha256": "0c93fe2bd875c08a8c7cc8a978ea41331da488979e0195dc9c65aea264907a34",
+  "parent_llm_sha256": "d686c631a08ed5ba0c11abaf1fde3ac2bffb5c798e27aaa3f4d6bf2aced2dcf8",
+  "selected_ids": [
+    "passage_e7d1d5f5759cb618861b230b6137f3bdca6f8111a08469dd6b71ca2b09b368ae",
+    "passage_263a8eb9f9b913d71fb6475a769b1a94955c72dba2d8da6c0f4802af2e72ad24",
+    "passage_4f27eb9fcb9b940f6977559bc532bead082f109f44ab76c7ac9d8768b06589a4",
+    "passage_3d7521a4a555ed7507dc2c2d7138a235ce72cbd8751e2d3416f69a97583ea0b3",
+    "passage_ae0711f38e04b4232e9c1ca8224179b0962edf62b12a09d76e5739de850617c1",
+    "passage_5e703c6ea79a51e42de4a512c50accc74d3caf662ea8356b910fbe0bebc844c8",
+    "passage_912498afaa962aef619f4d85280b19543f3cd0040e0e17596b5213af72c87a60",
+    "passage_bc96836b4f0295b4d44941a940618ad69eca5af5e8b78823d1503c3bac916e4d",
+    "passage_9ba1fc5f9ed7ca8f8ce2e4472d6ca7e01cec2308a08ece40594d9d6d5f24aab0",
+    "passage_0681969803f4e5184228898f913a6e3ca087df42a1fd6e3f0c3e1ea6fc69806f",
+    "passage_7d8537945954f2a71b13889d9e1519fac1c0e0fcbcf27db97da4de61fb3238ee",
+    "passage_315ced988c43096c7d223f03a43f282e6bdc93e9c467e3c16a4390614f2b547e",
+    "passage_9ccfbf97636eb21ecd66d54ad5ad3ee296c073a28b459273ed19acd38464d474",
+    "passage_bf5acc1289a0ca28dccac65098e7b03dc6c13f9e861f63bdf1a193a58340a8f5",
+    "passage_2aa3fc55d47887a42296baf98902d7f7eb02cf00372357609e63eaaec48e0f08",
+    "passage_a328db6c1786a6673e845cbe95df3cd864b0fa6e9a6f46eb9c8ce3c2ff789fa3",
+    "passage_cec0fcae57523f2c3709fe5c2ee374f81a8aa741cb1e34e5db425f11157a8b07"
+  ],
+  "provider": {
+    "provider": "ollama_loopback",
+    "ollama_version": "0.40.16",
+    "model": "qwen2.5-coder:3b",
+    "model_digest": "f72c60cabf6237b07f6e632b2c48d533cef25eda2efbd34bed21c5e9c01e6225",
+    "base_url": "http://127.0.0.1:11434",
+    "options": {
+      "temperature": 0,
+      "seed": 20261110,
+      "num_predict": 700,
+      "num_ctx": 8192,
+      "num_thread": 4
+    },
+    "prompt_version": "bounded_source_only_v1",
+    "prompt_sha256": "8bc2f767013e81500ac709076dddc4ead5e7150d3a5a83ff8ab1b9a02af9ddfb"
+  },
+  "status": "finished",
+  "retry_count": 17
+}

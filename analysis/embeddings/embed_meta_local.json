@@ -1,0 +1,10 @@
+{
+  "backend": "local",
+  "model": "paraphrase-multilingual-MiniLM-L12-v2",
+  "dims": 384,
+  "n_claims": 2004,
+  "n_unique_texts": 1998,
+  "cache_size": 1998,
+  "zone_resolved": 1540,
+  "issue_mapped": 1844
+}

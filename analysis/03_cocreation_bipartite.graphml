@@ -1,0 +1,1806 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d13" for="edge" attr.name="evidence_type" attr.type="string"/>
+<key id="d12" for="edge" attr.name="role" attr.type="string"/>
+<key id="d11" for="edge" attr.name="edge_type" attr.type="string"/>
+<key id="d10" for="node" attr.name="is_inferred" attr.type="string"/>
+<key id="d9" for="node" attr.name="is_observed" attr.type="string"/>
+<key id="d8" for="node" attr.name="native_id" attr.type="string"/>
+<key id="d7" for="node" attr.name="degree" attr.type="double"/>
+<key id="d6" for="node" attr.name="view" attr.type="string"/>
+<key id="d5" for="node" attr.name="source_record_id" attr.type="string"/>
+<key id="d4" for="node" attr.name="source_endpoint" attr.type="string"/>
+<key id="d3" for="node" attr.name="hyperedge_type" attr.type="string"/>
+<key id="d2" for="node" attr.name="node_kind" attr.type="string"/>
+<key id="d1" for="node" attr.name="node_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="hyperedge:contrast-sessions:18">
+  <data key="d0">contrast-sessions 18</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">contrast-sessions</data>
+  <data key="d4">contrast-sessions</data>
+  <data key="d5">18</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">27.0</data>
+</node>
+<node id="contrast_session:18">
+  <data key="d1">contrast_session</data>
+  <data key="d0">Sesión constraste</data>
+  <data key="d8">18</data>
+  <data key="d4">contrast-sessions</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="zone:37">
+  <data key="d1">zone</data>
+  <data key="d0">Necoclí</data>
+  <data key="d8">37</data>
+  <data key="d4">zones</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">17.0</data>
+</node>
+<node id="network:63">
+  <data key="d1">network</data>
+  <data key="d0">Interactuar 2023</data>
+  <data key="d8">63</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">7.0</data>
+</node>
+<node id="w4p_entity:175">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Codespa Colombia</data>
+  <data key="d8">175</data>
+  <data key="d4">leader_entity</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">13.0</data>
+</node>
+<node id="w4p_entity:201">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Corporación Interactuar</data>
+  <data key="d8">201</data>
+  <data key="d4">leader_entity</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="w4p_entity:178">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Asociación Agropecuaria Ecológica Sostenible Cativo</data>
+  <data key="d8">178</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="w4p_entity:258">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Corporación Universitaria Minuto de Dios - UNIMINUTO</data>
+  <data key="d8">258</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="w4p_entity:202">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Fundación Luker</data>
+  <data key="d8">202</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="w4p_entity:176">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Fundación Uniminuto</data>
+  <data key="d8">176</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="w4p_entity:203">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Luker Chocolate</data>
+  <data key="d8">203</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:52">
+  <data key="d1">external_entity</data>
+  <data key="d0">Secretaría de Turismo, Productividad y Desarrollo Económico</data>
+  <data key="d8">52</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="external_entity:53">
+  <data key="d1">external_entity</data>
+  <data key="d0">SENA- Complejo Tecnológico Agroindustrial, Pecuario y Turístico</data>
+  <data key="d8">53</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="external_entity:51">
+  <data key="d1">external_entity</data>
+  <data key="d0">Secretaría de agricultura y medio ambiente de Necoclí SAMA</data>
+  <data key="d8">51</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="external_entity:70">
+  <data key="d1">external_entity</data>
+  <data key="d0">CRIIE - Centro Regional de Investigación, Innovación y Emprendimiento</data>
+  <data key="d8">70</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:75">
+  <data key="d1">external_entity</data>
+  <data key="d0">Cotumar - Asociación Agropecuaria y de Turismo Rural</data>
+  <data key="d8">75</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="external_entity:72">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación Turística Urabá Darién Caribe</data>
+  <data key="d8">72</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:82">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación Necoclí Tiene Magia</data>
+  <data key="d8">82</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="external_entity:76">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación Solo-Arte Uraba</data>
+  <data key="d8">76</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="external_entity:57">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación Mundial de la Mujer-De Mis Manos</data>
+  <data key="d8">57</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="external_entity:67">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación de Desarrollo y Paz de Córdoba y Urabá - Cordupaz</data>
+  <data key="d8">67</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:77">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación Cultural Totumo Encantado</data>
+  <data key="d8">77</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:55">
+  <data key="d1">external_entity</data>
+  <data key="d0">Caja de compensación Familiar Comfenalco Antioquia</data>
+  <data key="d8">55</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:63">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asohofrucol Urabá</data>
+  <data key="d8">63</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:75">
+  <data key="d1">topic</data>
+  <data key="d0">Agriculture</data>
+  <data key="d8">75</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">12.0</data>
+</node>
+<node id="topic:70">
+  <data key="d1">topic</data>
+  <data key="d0">Tourism</data>
+  <data key="d8">70</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">10.0</data>
+</node>
+<node id="topic:68">
+  <data key="d1">topic</data>
+  <data key="d0">Services</data>
+  <data key="d8">68</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="topic:51">
+  <data key="d1">topic</data>
+  <data key="d0">Commercialization</data>
+  <data key="d8">51</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="hyperedge:contrast-sessions:19">
+  <data key="d0">contrast-sessions 19</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">contrast-sessions</data>
+  <data key="d4">contrast-sessions</data>
+  <data key="d5">19</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">25.0</data>
+</node>
+<node id="contrast_session:19">
+  <data key="d1">contrast_session</data>
+  <data key="d0">Jornada de Contraste - Mesa económica Plataforma W4P</data>
+  <data key="d8">19</data>
+  <data key="d4">contrast-sessions</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="network:52">
+  <data key="d1">network</data>
+  <data key="d0">Codespa Colombia 2023</data>
+  <data key="d8">52</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">7.0</data>
+</node>
+<node id="w4p_entity:177">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Octopus Force</data>
+  <data key="d8">177</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:78">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asociación Agrícola y Pecuaria Torres y Amigos - Asitapur</data>
+  <data key="d8">78</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="external_entity:83">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asociación De Productores Cacao Del Municipio De Necoclí Asoprone</data>
+  <data key="d8">83</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="external_entity:56">
+  <data key="d1">external_entity</data>
+  <data key="d0">Caja de compensación familiar de Antioquia - Comfama</data>
+  <data key="d8">56</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="external_entity:54">
+  <data key="d1">external_entity</data>
+  <data key="d0">Cesde – Educación para el trabajo y el desarrollo humano</data>
+  <data key="d8">54</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:81">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asociación Agropecuaria y Lechera de Necoclí ASOALNEC</data>
+  <data key="d8">81</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:79">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asociación Agropecuaria Ecológica Sostenible Cativo ECOSOSTENIBLE CATIVO</data>
+  <data key="d8">79</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:contrast-sessions:20">
+  <data key="d0">contrast-sessions 20</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">contrast-sessions</data>
+  <data key="d4">contrast-sessions</data>
+  <data key="d5">20</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="contrast_session:20">
+  <data key="d1">contrast_session</data>
+  <data key="d0">Jornada de Contraste, V. Limoncito, Agroinnova-Necoclí</data>
+  <data key="d8">20</data>
+  <data key="d4">contrast-sessions</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="network:95">
+  <data key="d1">network</data>
+  <data key="d0">Uniban 2025</data>
+  <data key="d8">95</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="w4p_entity:255">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Fundación Uniban</data>
+  <data key="d8">255</data>
+  <data key="d4">leader_entity</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="topic:76">
+  <data key="d1">topic</data>
+  <data key="d0">Climate Change</data>
+  <data key="d8">76</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="hyperedge:contrast-sessions:21">
+  <data key="d0">contrast-sessions 21</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">contrast-sessions</data>
+  <data key="d4">contrast-sessions</data>
+  <data key="d5">21</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">28.0</data>
+</node>
+<node id="contrast_session:21">
+  <data key="d1">contrast_session</data>
+  <data key="d0">Sesión de contraste W4P Necocli fase 2</data>
+  <data key="d8">21</data>
+  <data key="d4">contrast-sessions</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:80">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asociación de Campesinos Cosechas de Paz ACAMCOPAZ</data>
+  <data key="d8">80</data>
+  <data key="d4">external-entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:86">
+  <data key="d1">external_entity</data>
+  <data key="d0">Catifrut</data>
+  <data key="d8">86</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:93">
+  <data key="d1">external_entity</data>
+  <data key="d0">Colectivo Necoclí Joven</data>
+  <data key="d8">93</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:92">
+  <data key="d1">external_entity</data>
+  <data key="d0">Empresa Pulmóvil S.A.S</data>
+  <data key="d8">92</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:47">
+  <data key="d1">topic</data>
+  <data key="d0">Animal husbandry</data>
+  <data key="d8">47</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:48">
+  <data key="d1">topic</data>
+  <data key="d0">Business services</data>
+  <data key="d8">48</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:49">
+  <data key="d1">topic</data>
+  <data key="d0">Circular economy</data>
+  <data key="d8">49</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="topic:50">
+  <data key="d1">topic</data>
+  <data key="d0">Collective entrepreneurship (women's groups)</data>
+  <data key="d8">50</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:59">
+  <data key="d1">topic</data>
+  <data key="d0">Gender equality and inclusion</data>
+  <data key="d8">59</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:58">
+  <data key="d1">topic</data>
+  <data key="d0">Food products processing</data>
+  <data key="d8">58</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="topic:61">
+  <data key="d1">topic</data>
+  <data key="d0">Innovation and new technologies</data>
+  <data key="d8">61</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="topic:72">
+  <data key="d1">topic</data>
+  <data key="d0">Transversal activities</data>
+  <data key="d8">72</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="topic:74">
+  <data key="d1">topic</data>
+  <data key="d0">Youth inclusion</data>
+  <data key="d8">74</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:contrast-sessions:22">
+  <data key="d0">contrast-sessions 22</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">contrast-sessions</data>
+  <data key="d4">contrast-sessions</data>
+  <data key="d5">22</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">17.0</data>
+</node>
+<node id="contrast_session:22">
+  <data key="d1">contrast_session</data>
+  <data key="d0">Jornada de contraste, Mesa Agroempresarial Sostenible, Agroinnova-Necoclí</data>
+  <data key="d8">22</data>
+  <data key="d4">contrast-sessions</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="w4p_entity:259">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Puerto Antioquia</data>
+  <data key="d8">259</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:53">
+  <data key="d1">topic</data>
+  <data key="d0">Diversity, Equity and Inclusion</data>
+  <data key="d8">53</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:54">
+  <data key="d1">topic</data>
+  <data key="d0">Education</data>
+  <data key="d8">54</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:session-cocreations:22">
+  <data key="d0">session-cocreations 22</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">session-cocreations</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d5">22</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">5.0</data>
+</node>
+<node id="cocreation_session:22">
+  <data key="d1">cocreation_session</data>
+  <data key="d0">Mesa Co-Creación Agro Reto: Fuentes de Financiación</data>
+  <data key="d8">22</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:session-cocreations:23">
+  <data key="d0">session-cocreations 23</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">session-cocreations</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d5">23</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="cocreation_session:23">
+  <data key="d1">cocreation_session</data>
+  <data key="d0">Mesa Co-Creación Agro Reto: Procesos técnicos y tecnológicos</data>
+  <data key="d8">23</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:session-cocreations:24">
+  <data key="d0">session-cocreations 24</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">session-cocreations</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d5">24</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">8.0</data>
+</node>
+<node id="cocreation_session:24">
+  <data key="d1">cocreation_session</data>
+  <data key="d0">Mesa Co-Creación Turismo Reto: Infraestructura</data>
+  <data key="d8">24</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:69">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asociación de Empresarios Turísticos y Comerciantes de Necoclí Asotunec</data>
+  <data key="d8">69</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="hyperedge:session-cocreations:25">
+  <data key="d0">session-cocreations 25</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">session-cocreations</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d5">25</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">9.0</data>
+</node>
+<node id="cocreation_session:25">
+  <data key="d1">cocreation_session</data>
+  <data key="d0">Mesa Co-Creación Turismo Reto: Mercadeo y comercialización</data>
+  <data key="d8">25</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:session-cocreations:26">
+  <data key="d0">session-cocreations 26</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">session-cocreations</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d5">26</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">9.0</data>
+</node>
+<node id="cocreation_session:26">
+  <data key="d1">cocreation_session</data>
+  <data key="d0">Mesa Co-Creación Turismo Reto: Apoyo institucional y trabajo colectivo</data>
+  <data key="d8">26</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:session-cocreations:27">
+  <data key="d0">session-cocreations 27</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">session-cocreations</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d5">27</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">9.0</data>
+</node>
+<node id="cocreation_session:27">
+  <data key="d1">cocreation_session</data>
+  <data key="d0">Mesa Co-Creación Turismo Reto: Capacitación</data>
+  <data key="d8">27</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:session-cocreations:28">
+  <data key="d0">session-cocreations 28</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">session-cocreations</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d5">28</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">5.0</data>
+</node>
+<node id="cocreation_session:28">
+  <data key="d1">cocreation_session</data>
+  <data key="d0">Grupo Focal Comunitario 1. Ruta 1. Agropecuario Agroindustria</data>
+  <data key="d8">28</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:session-cocreations:29">
+  <data key="d0">session-cocreations 29</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">session-cocreations</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d5">29</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">5.0</data>
+</node>
+<node id="cocreation_session:29">
+  <data key="d1">cocreation_session</data>
+  <data key="d0">Grupo Focal Comunitario 2. Ruta 1. Agropecuario Agroindustria</data>
+  <data key="d8">29</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:session-cocreations:30">
+  <data key="d0">session-cocreations 30</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">session-cocreations</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d5">30</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="cocreation_session:30">
+  <data key="d1">cocreation_session</data>
+  <data key="d0">Grupo Focal Comunitario 3. Ruta 2 Agropecuario Agroindustria Turismo</data>
+  <data key="d8">30</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:session-cocreations:31">
+  <data key="d0">session-cocreations 31</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">session-cocreations</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d5">31</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="cocreation_session:31">
+  <data key="d1">cocreation_session</data>
+  <data key="d0">Grupo Focal Comunitario 4. Ruta 2 Agropecuario Agroindustria Turismo</data>
+  <data key="d8">31</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:session-cocreations:32">
+  <data key="d0">session-cocreations 32</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">session-cocreations</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d5">32</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">7.0</data>
+</node>
+<node id="cocreation_session:32">
+  <data key="d1">cocreation_session</data>
+  <data key="d0">Grupo Focal Comunitario 5. Asociaciones</data>
+  <data key="d8">32</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:session-cocreations:33">
+  <data key="d0">session-cocreations 33</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">session-cocreations</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d5">33</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="cocreation_session:33">
+  <data key="d1">cocreation_session</data>
+  <data key="d0">Grupo Focal Comunitario 6. Jóvenes urbanos Agropecuario Agroindustria Turismo</data>
+  <data key="d8">33</data>
+  <data key="d4">session-cocreations</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">03_cocreation</data>
+  <data key="d7">1.0</data>
+</node>
+<edge source="hyperedge:contrast-sessions:18" target="contrast_session:18">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="zone:37">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="network:63">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="w4p_entity:175">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="w4p_entity:201">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="w4p_entity:178">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="w4p_entity:258">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="w4p_entity:202">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="w4p_entity:176">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="w4p_entity:203">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:52">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:53">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:51">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:70">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:75">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:72">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:82">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:76">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:57">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:67">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:77">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:55">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="external_entity:63">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="topic:75">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="topic:70">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="topic:68">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:18" target="topic:51">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:contrast-sessions:20">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:session-cocreations:22">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:session-cocreations:23">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:session-cocreations:24">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:session-cocreations:25">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:session-cocreations:26">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:session-cocreations:27">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:session-cocreations:28">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:session-cocreations:29">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:session-cocreations:30">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:session-cocreations:31">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:session-cocreations:32">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:session-cocreations:33">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:session-cocreations:22">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:session-cocreations:23">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:session-cocreations:24">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:session-cocreations:25">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:session-cocreations:26">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:session-cocreations:27">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:session-cocreations:24">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:session-cocreations:25">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:session-cocreations:26">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:session-cocreations:27">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:session-cocreations:28">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:session-cocreations:29">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:session-cocreations:30">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:session-cocreations:31">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:session-cocreations:32">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:session-cocreations:33">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:201" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:201" target="hyperedge:session-cocreations:22">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:178" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:178" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:258" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:202" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:176" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:176" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:203" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:203" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:52" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:53" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:53" target="hyperedge:session-cocreations:24">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:53" target="hyperedge:session-cocreations:25">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:53" target="hyperedge:session-cocreations:26">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:53" target="hyperedge:session-cocreations:27">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:51" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:75" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:82" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:76" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:57" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:55" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:55" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:75" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:75" target="hyperedge:contrast-sessions:20">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:75" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:75" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:75" target="hyperedge:session-cocreations:22">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:75" target="hyperedge:session-cocreations:28">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:75" target="hyperedge:session-cocreations:29">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:75" target="hyperedge:session-cocreations:30">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:75" target="hyperedge:session-cocreations:31">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:75" target="hyperedge:session-cocreations:32">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:75" target="hyperedge:session-cocreations:33">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:session-cocreations:24">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:session-cocreations:25">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:session-cocreations:26">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:session-cocreations:27">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:session-cocreations:30">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:session-cocreations:31">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:session-cocreations:33">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:68" target="hyperedge:contrast-sessions:19">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:68" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:51" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:51" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:51" target="hyperedge:session-cocreations:25">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:19" target="contrast_session:19">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:19" target="network:52">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:19" target="w4p_entity:177">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:19" target="external_entity:78">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:19" target="external_entity:83">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:19" target="external_entity:56">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:19" target="external_entity:54">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:19" target="external_entity:81">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:19" target="external_entity:79">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:session-cocreations:28">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:session-cocreations:29">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:session-cocreations:30">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:session-cocreations:31">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:session-cocreations:32">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:session-cocreations:33">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:78" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:83" target="hyperedge:session-cocreations:32">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:56" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:56" target="hyperedge:session-cocreations:24">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:56" target="hyperedge:session-cocreations:25">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:56" target="hyperedge:session-cocreations:26">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:56" target="hyperedge:session-cocreations:27">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:81" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:81" target="hyperedge:session-cocreations:32">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:79" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:20" target="contrast_session:20">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:20" target="network:95">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:20" target="w4p_entity:255">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:20" target="topic:76">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:95" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:255" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:76" target="hyperedge:contrast-sessions:21">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:76" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="contrast_session:21">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="external_entity:80">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="external_entity:86">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="external_entity:93">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="external_entity:92">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="topic:47">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="topic:48">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="topic:49">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="topic:50">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="topic:59">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="topic:58">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="topic:61">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="topic:72">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:21" target="topic:74">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:49" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:58" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:61" target="hyperedge:contrast-sessions:22">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:61" target="hyperedge:session-cocreations:23">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:72" target="hyperedge:session-cocreations:26">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:22" target="contrast_session:22">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:22" target="w4p_entity:259">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:22" target="topic:53">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:contrast-sessions:22" target="topic:54">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:54" target="hyperedge:session-cocreations:27">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:session-cocreations:22" target="cocreation_session:22">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:session-cocreations:23" target="cocreation_session:23">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:session-cocreations:24" target="cocreation_session:24">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:session-cocreations:24" target="external_entity:69">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:69" target="hyperedge:session-cocreations:25">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:69" target="hyperedge:session-cocreations:26">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:69" target="hyperedge:session-cocreations:27">
+  <data key="d11">incidence</data>
+  <data key="d12">participant</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:session-cocreations:25" target="cocreation_session:25">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:session-cocreations:26" target="cocreation_session:26">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:session-cocreations:27" target="cocreation_session:27">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:session-cocreations:28" target="cocreation_session:28">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:session-cocreations:29" target="cocreation_session:29">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:session-cocreations:30" target="cocreation_session:30">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:session-cocreations:31" target="cocreation_session:31">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:session-cocreations:32" target="cocreation_session:32">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:session-cocreations:33" target="cocreation_session:33">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+</graph></graphml>

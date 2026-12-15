@@ -1,0 +1,2336 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d13" for="edge" attr.name="evidence_type" attr.type="string"/>
+<key id="d12" for="edge" attr.name="role" attr.type="string"/>
+<key id="d11" for="edge" attr.name="edge_type" attr.type="string"/>
+<key id="d10" for="node" attr.name="is_inferred" attr.type="string"/>
+<key id="d9" for="node" attr.name="is_observed" attr.type="string"/>
+<key id="d8" for="node" attr.name="native_id" attr.type="string"/>
+<key id="d7" for="node" attr.name="degree" attr.type="double"/>
+<key id="d6" for="node" attr.name="view" attr.type="string"/>
+<key id="d5" for="node" attr.name="source_record_id" attr.type="string"/>
+<key id="d4" for="node" attr.name="source_endpoint" attr.type="string"/>
+<key id="d3" for="node" attr.name="hyperedge_type" attr.type="string"/>
+<key id="d2" for="node" attr.name="node_kind" attr.type="string"/>
+<key id="d1" for="node" attr.name="node_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="hyperedge:external-entitities:51">
+  <data key="d0">external-entitities 51</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">51</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:51">
+  <data key="d1">external_entity</data>
+  <data key="d0">Secretaría de agricultura y medio ambiente de Necoclí SAMA</data>
+  <data key="d8">51</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="zone:37">
+  <data key="d1">zone</data>
+  <data key="d0">Necoclí</data>
+  <data key="d8">37</data>
+  <data key="d4">zones</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">49.0</data>
+</node>
+<node id="network:52">
+  <data key="d1">network</data>
+  <data key="d0">Codespa Colombia 2023</data>
+  <data key="d8">52</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">23.0</data>
+</node>
+<node id="hyperedge:external-entitities:52">
+  <data key="d0">external-entitities 52</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">52</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:52">
+  <data key="d1">external_entity</data>
+  <data key="d0">Secretaría de Turismo, Productividad y Desarrollo Económico</data>
+  <data key="d8">52</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="network:63">
+  <data key="d1">network</data>
+  <data key="d0">Interactuar 2023</data>
+  <data key="d8">63</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">22.0</data>
+</node>
+<node id="hyperedge:external-entitities:53">
+  <data key="d0">external-entitities 53</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">53</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:53">
+  <data key="d1">external_entity</data>
+  <data key="d0">SENA- Complejo Tecnológico Agroindustrial, Pecuario y Turístico</data>
+  <data key="d8">53</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:54">
+  <data key="d0">external-entitities 54</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">54</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:54">
+  <data key="d1">external_entity</data>
+  <data key="d0">Cesde – Educación para el trabajo y el desarrollo humano</data>
+  <data key="d8">54</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:55">
+  <data key="d0">external-entitities 55</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">55</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:55">
+  <data key="d1">external_entity</data>
+  <data key="d0">Caja de compensación Familiar Comfenalco Antioquia</data>
+  <data key="d8">55</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:56">
+  <data key="d0">external-entitities 56</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">56</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:56">
+  <data key="d1">external_entity</data>
+  <data key="d0">Caja de compensación familiar de Antioquia - Comfama</data>
+  <data key="d8">56</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:57">
+  <data key="d0">external-entitities 57</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">57</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:57">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación Mundial de la Mujer-De Mis Manos</data>
+  <data key="d8">57</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:6">
+  <data key="d0">external-entitities 6</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">6</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="external_entity:6">
+  <data key="d1">external_entity</data>
+  <data key="d0">Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.</data>
+  <data key="d8">6</data>
+  <data key="d4">external-entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:external-entitities:61">
+  <data key="d0">external-entitities 61</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">61</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:61">
+  <data key="d1">external_entity</data>
+  <data key="d0">Universidad de Antioquia</data>
+  <data key="d8">61</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:62">
+  <data key="d0">external-entitities 62</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">62</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:62">
+  <data key="d1">external_entity</data>
+  <data key="d0">Cámara de Comercio de Urabá</data>
+  <data key="d8">62</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:63">
+  <data key="d0">external-entitities 63</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">63</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:63">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asohofrucol Urabá</data>
+  <data key="d8">63</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:64">
+  <data key="d0">external-entitities 64</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">64</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:64">
+  <data key="d1">external_entity</data>
+  <data key="d0">Comité de ganaderos de Necoclí</data>
+  <data key="d8">64</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:65">
+  <data key="d0">external-entitities 65</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">65</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:65">
+  <data key="d1">external_entity</data>
+  <data key="d0">Cooperativa Integral Agropecuaria De Ganaderos Técnicos Y Profesionales De Urabá Norte - ATUN</data>
+  <data key="d8">65</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:66">
+  <data key="d0">external-entitities 66</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">66</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:66">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación Fomentamos</data>
+  <data key="d8">66</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:67">
+  <data key="d0">external-entitities 67</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">67</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:67">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación de Desarrollo y Paz de Córdoba y Urabá - Cordupaz</data>
+  <data key="d8">67</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:68">
+  <data key="d0">external-entitities 68</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">68</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:68">
+  <data key="d1">external_entity</data>
+  <data key="d0">Banco Agrario</data>
+  <data key="d8">68</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:69">
+  <data key="d0">external-entitities 69</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">69</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:69">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asociación de Empresarios Turísticos y Comerciantes de Necoclí Asotunec</data>
+  <data key="d8">69</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:70">
+  <data key="d0">external-entitities 70</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">70</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:70">
+  <data key="d1">external_entity</data>
+  <data key="d0">CRIIE - Centro Regional de Investigación, Innovación y Emprendimiento</data>
+  <data key="d8">70</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:71">
+  <data key="d0">external-entitities 71</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">71</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:71">
+  <data key="d1">external_entity</data>
+  <data key="d0">Fundación CFA - Cooperativa Financiera de Antioquia.</data>
+  <data key="d8">71</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:72">
+  <data key="d0">external-entitities 72</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">72</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:72">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación Turística Urabá Darién Caribe</data>
+  <data key="d8">72</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:73">
+  <data key="d0">external-entitities 73</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">73</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:73">
+  <data key="d1">external_entity</data>
+  <data key="d0">Fundación Bancolombia - Bancolombia</data>
+  <data key="d8">73</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:74">
+  <data key="d0">external-entitities 74</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">74</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:74">
+  <data key="d1">external_entity</data>
+  <data key="d0">Federación Nacional de Comerciantes en la zona de Urabá - Fenalco</data>
+  <data key="d8">74</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:75">
+  <data key="d0">external-entitities 75</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">75</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:75">
+  <data key="d1">external_entity</data>
+  <data key="d0">Cotumar - Asociación Agropecuaria y de Turismo Rural</data>
+  <data key="d8">75</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:76">
+  <data key="d0">external-entitities 76</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">76</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:76">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación Solo-Arte Uraba</data>
+  <data key="d8">76</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:77">
+  <data key="d0">external-entitities 77</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">77</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:77">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación Cultural Totumo Encantado</data>
+  <data key="d8">77</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:78">
+  <data key="d0">external-entitities 78</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">78</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:78">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asociación Agrícola y Pecuaria Torres y Amigos - Asitapur</data>
+  <data key="d8">78</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:79">
+  <data key="d0">external-entitities 79</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">79</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:79">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asociación Agropecuaria Ecológica Sostenible Cativo ECOSOSTENIBLE CATIVO</data>
+  <data key="d8">79</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:80">
+  <data key="d0">external-entitities 80</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">80</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:80">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asociación de Campesinos Cosechas de Paz ACAMCOPAZ</data>
+  <data key="d8">80</data>
+  <data key="d4">external-entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:external-entitities:81">
+  <data key="d0">external-entitities 81</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">81</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:81">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asociación Agropecuaria y Lechera de Necoclí ASOALNEC</data>
+  <data key="d8">81</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:82">
+  <data key="d0">external-entitities 82</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">82</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:82">
+  <data key="d1">external_entity</data>
+  <data key="d0">Corporación Necoclí Tiene Magia</data>
+  <data key="d8">82</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:83">
+  <data key="d0">external-entitities 83</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">83</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:83">
+  <data key="d1">external_entity</data>
+  <data key="d0">Asociación De Productores Cacao Del Municipio De Necoclí Asoprone</data>
+  <data key="d8">83</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:85">
+  <data key="d0">external-entitities 85</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">85</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:85">
+  <data key="d1">external_entity</data>
+  <data key="d0">Colectivo Necoclí Joven</data>
+  <data key="d8">85</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:86">
+  <data key="d0">external-entitities 86</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">86</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:86">
+  <data key="d1">external_entity</data>
+  <data key="d0">Catifrut</data>
+  <data key="d8">86</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:87">
+  <data key="d0">external-entitities 87</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">87</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="external_entity:87">
+  <data key="d1">external_entity</data>
+  <data key="d0">Consejo municipal de Desarrollo rural - CMDR</data>
+  <data key="d8">87</data>
+  <data key="d4">external-entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:external-entitities:88">
+  <data key="d0">external-entitities 88</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">88</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="external_entity:88">
+  <data key="d1">external_entity</data>
+  <data key="d0">Fedecacao - Urabà</data>
+  <data key="d8">88</data>
+  <data key="d4">external-entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:external-entitities:90">
+  <data key="d0">external-entitities 90</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">90</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:90">
+  <data key="d1">external_entity</data>
+  <data key="d0">Secretaría de Agricultura y Desarrollo Rural de Antioquia</data>
+  <data key="d8">90</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:92">
+  <data key="d0">external-entitities 92</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">92</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:92">
+  <data key="d1">external_entity</data>
+  <data key="d0">Empresa Pulmóvil S.A.S</data>
+  <data key="d8">92</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:93">
+  <data key="d0">external-entitities 93</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">93</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:93">
+  <data key="d1">external_entity</data>
+  <data key="d0">Colectivo Necoclí Joven</data>
+  <data key="d8">93</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:94">
+  <data key="d0">external-entitities 94</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">94</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:94">
+  <data key="d1">external_entity</data>
+  <data key="d0">Catifrut</data>
+  <data key="d8">94</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:external-entitities:95">
+  <data key="d0">external-entitities 95</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">external-entitities</data>
+  <data key="d4">external-entitities</data>
+  <data key="d5">95</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="external_entity:95">
+  <data key="d1">external_entity</data>
+  <data key="d0">Gobernación de Antioquia - Programa Antójate de Antioquia</data>
+  <data key="d8">95</data>
+  <data key="d4">external_entitities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:networks:52">
+  <data key="d0">networks 52</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">networks</data>
+  <data key="d4">networks</data>
+  <data key="d5">52</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">25.0</data>
+</node>
+<node id="zone:38">
+  <data key="d1">zone</data>
+  <data key="d0">Bogotá</data>
+  <data key="d8">38</data>
+  <data key="d4">zones</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">9.0</data>
+</node>
+<node id="w4p_entity:175">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Codespa Colombia</data>
+  <data key="d8">175</data>
+  <data key="d4">leader_entity</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="w4p_entity:176">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Fundación Uniminuto</data>
+  <data key="d8">176</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="w4p_entity:177">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Octopus Force</data>
+  <data key="d8">177</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="w4p_entity:178">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Asociación Agropecuaria Ecológica Sostenible Cativo</data>
+  <data key="d8">178</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="hyperedge:networks:63">
+  <data key="d0">networks 63</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">networks</data>
+  <data key="d4">networks</data>
+  <data key="d5">63</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">24.0</data>
+</node>
+<node id="w4p_entity:201">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Corporación Interactuar</data>
+  <data key="d8">201</data>
+  <data key="d4">leader_entity</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="w4p_entity:202">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Fundación Luker</data>
+  <data key="d8">202</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="w4p_entity:203">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Luker Chocolate</data>
+  <data key="d8">203</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="hyperedge:networks:94">
+  <data key="d0">networks 94</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">networks</data>
+  <data key="d4">networks</data>
+  <data key="d5">94</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">5.0</data>
+</node>
+<node id="network:94">
+  <data key="d1">network</data>
+  <data key="d0">Conviventia 2025</data>
+  <data key="d8">94</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="zone:47">
+  <data key="d1">zone</data>
+  <data key="d0">Cartagena</data>
+  <data key="d8">47</data>
+  <data key="d4">zones</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="w4p_entity:256">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Conviventia</data>
+  <data key="d8">256</data>
+  <data key="d4">leader_entity</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="w4p_entity:258">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Corporación Universitaria Minuto de Dios - UNIMINUTO</data>
+  <data key="d8">258</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="hyperedge:networks:95">
+  <data key="d0">networks 95</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">networks</data>
+  <data key="d4">networks</data>
+  <data key="d5">95</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">7.0</data>
+</node>
+<node id="network:95">
+  <data key="d1">network</data>
+  <data key="d0">Uniban 2025</data>
+  <data key="d8">95</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="w4p_entity:255">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Fundación Uniban</data>
+  <data key="d8">255</data>
+  <data key="d4">leader_entity</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="w4p_entity:259">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Puerto Antioquia</data>
+  <data key="d8">259</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="w4p_entity:260">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Universidad de Antioquia - UdeA</data>
+  <data key="d8">260</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:networks:96">
+  <data key="d0">networks 96</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">networks</data>
+  <data key="d4">networks</data>
+  <data key="d5">96</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="network:96">
+  <data key="d1">network</data>
+  <data key="d0">Codespa Colombia 2025</data>
+  <data key="d8">96</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="w4p_entity:261">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Beneficial Returns LLC Colombia</data>
+  <data key="d8">261</data>
+  <data key="d4">w4p_entities</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:175">
+  <data key="d0">w4-p-entities 175</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">175</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">5.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:176">
+  <data key="d0">w4-p-entities 176</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">176</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:177">
+  <data key="d0">w4-p-entities 177</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">177</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:178">
+  <data key="d0">w4-p-entities 178</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">178</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">5.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:201">
+  <data key="d0">w4-p-entities 201</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">201</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:202">
+  <data key="d0">w4-p-entities 202</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">202</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">5.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:203">
+  <data key="d0">w4-p-entities 203</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">203</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">5.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:255">
+  <data key="d0">w4-p-entities 255</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">255</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:256">
+  <data key="d0">w4-p-entities 256</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">256</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:258">
+  <data key="d0">w4-p-entities 258</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">258</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:259">
+  <data key="d0">w4-p-entities 259</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">259</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:260">
+  <data key="d0">w4-p-entities 260</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">260</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:w4-p-entities:261">
+  <data key="d0">w4-p-entities 261</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">w4-p-entities</data>
+  <data key="d4">w4-p-entities</data>
+  <data key="d5">261</data>
+  <data key="d6">01_governance</data>
+  <data key="d7">2.0</data>
+</node>
+<edge source="hyperedge:external-entitities:51" target="external_entity:51">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:51" target="zone:37">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:51" target="network:52">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:51" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:52">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:53">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:54">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:55">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:56">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:57">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:6">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:61">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:62">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:63">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:64">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:65">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:66">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:67">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:68">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:69">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:70">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:71">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:72">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:73">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:74">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:75">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:76">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:77">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:78">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:79">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:81">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:82">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:83">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:85">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:86">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:88">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:90">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:92">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:93">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:94">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:external-entitities:95">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:networks:95">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:networks:96">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:w4-p-entities:175">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:w4-p-entities:176">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:w4-p-entities:177">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:w4-p-entities:178">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:w4-p-entities:201">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:w4-p-entities:202">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:w4-p-entities:203">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:54">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:55">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:56">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:57">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:68">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:75">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:76">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:77">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:78">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:79">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:81">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:82">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:85">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:86">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:92">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:93">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:external-entitities:94">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="network:52" target="hyperedge:w4-p-entities:175">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:w4-p-entities:176">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:w4-p-entities:177">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:w4-p-entities:178">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:52" target="external_entity:52">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:52" target="network:63">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:52" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:53">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:61">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:62">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:63">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:64">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:65">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:66">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:67">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:69">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:70">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:71">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:72">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:73">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:74">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:83">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:90">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:external-entitities:95">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="network:63" target="hyperedge:w4-p-entities:201">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:w4-p-entities:202">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:w4-p-entities:203">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:53" target="external_entity:53">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:53" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:54" target="external_entity:54">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:54" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:55" target="external_entity:55">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:55" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:56" target="external_entity:56">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:56" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:57" target="external_entity:57">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:57" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:6" target="external_entity:6">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:external-entitities:61" target="external_entity:61">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:61" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:62" target="external_entity:62">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:62" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:63" target="external_entity:63">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:63" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:64" target="external_entity:64">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:64" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:65" target="external_entity:65">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:65" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:66" target="external_entity:66">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="external_entity:66" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:67" target="external_entity:67">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="external_entity:67" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:68" target="external_entity:68">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:68" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:69" target="external_entity:69">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:69" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:70" target="external_entity:70">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:70" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:71" target="external_entity:71">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:71" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:72" target="external_entity:72">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:72" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:73" target="external_entity:73">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:73" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:74" target="external_entity:74">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:74" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:75" target="external_entity:75">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:75" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:76" target="external_entity:76">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:76" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:77" target="external_entity:77">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:77" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:78" target="external_entity:78">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:78" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:79" target="external_entity:79">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:79" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:80" target="external_entity:80">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:81" target="external_entity:81">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:81" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:82" target="external_entity:82">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:82" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:83" target="external_entity:83">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:83" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:85" target="external_entity:85">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:85" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:86" target="external_entity:86">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:86" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:87" target="external_entity:87">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:88" target="external_entity:88">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:90" target="external_entity:90">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:90" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:92" target="external_entity:92">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:92" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:93" target="external_entity:93">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:93" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:94" target="external_entity:94">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:94" target="hyperedge:networks:52">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:external-entitities:95" target="external_entity:95">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="external_entity:95" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:networks:52" target="zone:38">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:networks:52" target="w4p_entity:175">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:networks:52" target="w4p_entity:176">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:networks:52" target="w4p_entity:177">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:networks:52" target="w4p_entity:178">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:38" target="hyperedge:networks:63">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:38" target="hyperedge:w4-p-entities:175">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:38" target="hyperedge:w4-p-entities:176">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:38" target="hyperedge:w4-p-entities:177">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:38" target="hyperedge:w4-p-entities:178">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:38" target="hyperedge:w4-p-entities:201">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:38" target="hyperedge:w4-p-entities:202">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:38" target="hyperedge:w4-p-entities:203">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:networks:94">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:networks:96">
+  <data key="d11">incidence</data>
+  <data key="d12">leader</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:w4-p-entities:175">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="w4p_entity:176" target="hyperedge:w4-p-entities:176">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="w4p_entity:177" target="hyperedge:w4-p-entities:177">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="w4p_entity:178" target="hyperedge:networks:96">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:178" target="hyperedge:w4-p-entities:178">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:networks:63" target="w4p_entity:201">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:networks:63" target="w4p_entity:202">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:networks:63" target="w4p_entity:203">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:201" target="hyperedge:w4-p-entities:201">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="w4p_entity:202" target="hyperedge:networks:95">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:202" target="hyperedge:w4-p-entities:202">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="w4p_entity:203" target="hyperedge:networks:95">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:203" target="hyperedge:w4-p-entities:203">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:networks:94" target="network:94">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:networks:94" target="zone:47">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:networks:94" target="w4p_entity:256">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:networks:94" target="w4p_entity:258">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:94" target="hyperedge:w4-p-entities:175">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:94" target="hyperedge:w4-p-entities:256">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:94" target="hyperedge:w4-p-entities:258">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:256" target="hyperedge:w4-p-entities:256">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="w4p_entity:258" target="hyperedge:networks:96">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:258" target="hyperedge:w4-p-entities:258">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:networks:95" target="network:95">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:networks:95" target="w4p_entity:255">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:networks:95" target="w4p_entity:259">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:networks:95" target="w4p_entity:260">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:95" target="hyperedge:w4-p-entities:202">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:95" target="hyperedge:w4-p-entities:203">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:95" target="hyperedge:w4-p-entities:255">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:95" target="hyperedge:w4-p-entities:259">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:95" target="hyperedge:w4-p-entities:260">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:255" target="hyperedge:w4-p-entities:255">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="w4p_entity:259" target="hyperedge:w4-p-entities:259">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="w4p_entity:260" target="hyperedge:w4-p-entities:260">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:networks:96" target="network:96">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:networks:96" target="w4p_entity:261">
+  <data key="d11">incidence</data>
+  <data key="d12">member</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:96" target="hyperedge:w4-p-entities:178">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:96" target="hyperedge:w4-p-entities:258">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:96" target="hyperedge:w4-p-entities:261">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:261" target="hyperedge:w4-p-entities:261">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+</graph></graphml>

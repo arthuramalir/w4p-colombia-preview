@@ -1,0 +1,1046 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d13" for="edge" attr.name="evidence_type" attr.type="string"/>
+<key id="d12" for="edge" attr.name="role" attr.type="string"/>
+<key id="d11" for="edge" attr.name="edge_type" attr.type="string"/>
+<key id="d10" for="node" attr.name="is_inferred" attr.type="string"/>
+<key id="d9" for="node" attr.name="is_observed" attr.type="string"/>
+<key id="d8" for="node" attr.name="native_id" attr.type="string"/>
+<key id="d7" for="node" attr.name="degree" attr.type="double"/>
+<key id="d6" for="node" attr.name="view" attr.type="string"/>
+<key id="d5" for="node" attr.name="source_record_id" attr.type="string"/>
+<key id="d4" for="node" attr.name="source_endpoint" attr.type="string"/>
+<key id="d3" for="node" attr.name="hyperedge_type" attr.type="string"/>
+<key id="d2" for="node" attr.name="node_kind" attr.type="string"/>
+<key id="d1" for="node" attr.name="node_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="hyperedge:protots:250">
+  <data key="d0">protots 250</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">protots</data>
+  <data key="d4">protots</data>
+  <data key="d5">250</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">12.0</data>
+</node>
+<node id="prototype:250">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Vitrina Turística</data>
+  <data key="d8">250</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="zone:37">
+  <data key="d1">zone</data>
+  <data key="d0">Necoclí</data>
+  <data key="d8">37</data>
+  <data key="d4">zones</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">11.0</data>
+</node>
+<node id="network:52">
+  <data key="d1">network</data>
+  <data key="d0">Codespa Colombia 2023</data>
+  <data key="d8">52</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="w4p_entity:175">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Codespa Colombia</data>
+  <data key="d8">175</data>
+  <data key="d4">leader_entity</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="topic:48">
+  <data key="d1">topic</data>
+  <data key="d0">Business services</data>
+  <data key="d8">48</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="topic:51">
+  <data key="d1">topic</data>
+  <data key="d0">Commercialization</data>
+  <data key="d8">51</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="topic:68">
+  <data key="d1">topic</data>
+  <data key="d0">Services</data>
+  <data key="d8">68</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:70">
+  <data key="d1">topic</data>
+  <data key="d0">Tourism</data>
+  <data key="d8">70</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">5.0</data>
+</node>
+<node id="sdg:SDG-15">
+  <data key="d1">sdg</data>
+  <data key="d0">SDG-15</data>
+  <data key="d8">SDG-15</data>
+  <data key="d4">sdgs</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="sdg:SDG-13">
+  <data key="d1">sdg</data>
+  <data key="d0">SDG-13</data>
+  <data key="d8">SDG-13</data>
+  <data key="d4">sdgs</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="sdg:SDG-11">
+  <data key="d1">sdg</data>
+  <data key="d0">SDG-11</data>
+  <data key="d8">SDG-11</data>
+  <data key="d4">sdgs</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">5.0</data>
+</node>
+<node id="sdg:SDG-08">
+  <data key="d1">sdg</data>
+  <data key="d0">SDG-08</data>
+  <data key="d8">SDG-08</data>
+  <data key="d4">sdgs</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">7.0</data>
+</node>
+<node id="hyperedge:protots:251">
+  <data key="d0">protots 251</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">protots</data>
+  <data key="d4">protots</data>
+  <data key="d5">251</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">11.0</data>
+</node>
+<node id="prototype:251">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Rutas y Senderos Turísticos</data>
+  <data key="d8">251</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="sdg:SDG-17">
+  <data key="d1">sdg</data>
+  <data key="d0">SDG-17</data>
+  <data key="d8">SDG-17</data>
+  <data key="d4">sdgs</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="hyperedge:protots:252">
+  <data key="d0">protots 252</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">protots</data>
+  <data key="d4">protots</data>
+  <data key="d5">252</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">12.0</data>
+</node>
+<node id="prototype:252">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Sabores que conectan</data>
+  <data key="d8">252</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:58">
+  <data key="d1">topic</data>
+  <data key="d0">Food products processing</data>
+  <data key="d8">58</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="sdg:SDG-03">
+  <data key="d1">sdg</data>
+  <data key="d0">SDG-03</data>
+  <data key="d8">SDG-03</data>
+  <data key="d4">sdgs</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="sdg:SDG-01">
+  <data key="d1">sdg</data>
+  <data key="d0">SDG-01</data>
+  <data key="d8">SDG-01</data>
+  <data key="d4">sdgs</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">7.0</data>
+</node>
+<node id="sdg:SDG-02">
+  <data key="d1">sdg</data>
+  <data key="d0">SDG-02</data>
+  <data key="d8">SDG-02</data>
+  <data key="d4">sdgs</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="sdg:SDG-12">
+  <data key="d1">sdg</data>
+  <data key="d0">SDG-12</data>
+  <data key="d8">SDG-12</data>
+  <data key="d4">sdgs</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="hyperedge:protots:253">
+  <data key="d0">protots 253</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">protots</data>
+  <data key="d4">protots</data>
+  <data key="d5">253</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">10.0</data>
+</node>
+<node id="prototype:253">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Sistema de Abastecimiento y Distribución de Insumos</data>
+  <data key="d8">253</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:75">
+  <data key="d1">topic</data>
+  <data key="d0">Agriculture</data>
+  <data key="d8">75</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="topic:49">
+  <data key="d1">topic</data>
+  <data key="d0">Circular economy</data>
+  <data key="d8">49</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:protots:254">
+  <data key="d0">protots 254</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">protots</data>
+  <data key="d4">protots</data>
+  <data key="d5">254</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">6.0</data>
+</node>
+<node id="prototype:254">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Promotoría Técnica Veredal</data>
+  <data key="d8">254</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:47">
+  <data key="d1">topic</data>
+  <data key="d0">Animal husbandry</data>
+  <data key="d8">47</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:protots:255">
+  <data key="d0">protots 255</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">protots</data>
+  <data key="d4">protots</data>
+  <data key="d5">255</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">9.0</data>
+</node>
+<node id="prototype:255">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Inversión inteligente</data>
+  <data key="d8">255</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:56">
+  <data key="d1">topic</data>
+  <data key="d0">Financial</data>
+  <data key="d8">56</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:protots:258">
+  <data key="d0">protots 258</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">protots</data>
+  <data key="d4">protots</data>
+  <data key="d5">258</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">11.0</data>
+</node>
+<node id="prototype:258">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Laboratorio Impulsando Oportunidades</data>
+  <data key="d8">258</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="network:63">
+  <data key="d1">network</data>
+  <data key="d0">Interactuar 2023</data>
+  <data key="d8">63</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="w4p_entity:201">
+  <data key="d1">w4p_entity</data>
+  <data key="d0">Corporación Interactuar</data>
+  <data key="d8">201</data>
+  <data key="d4">leader_entity</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="sdg:SDG-04">
+  <data key="d1">sdg</data>
+  <data key="d0">SDG-04</data>
+  <data key="d8">SDG-04</data>
+  <data key="d4">sdgs</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="sdg:SDG-10">
+  <data key="d1">sdg</data>
+  <data key="d0">SDG-10</data>
+  <data key="d8">SDG-10</data>
+  <data key="d4">sdgs</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:protots:259">
+  <data key="d0">protots 259</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">protots</data>
+  <data key="d4">protots</data>
+  <data key="d5">259</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">9.0</data>
+</node>
+<node id="prototype:259">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Escuela Agroempresarial Sostenible</data>
+  <data key="d8">259</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:protots:260">
+  <data key="d0">protots 260</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">protots</data>
+  <data key="d4">protots</data>
+  <data key="d5">260</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">8.0</data>
+</node>
+<node id="prototype:260">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Red Colaborativa de Turismo</data>
+  <data key="d8">260</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="sdg:SDG-14">
+  <data key="d1">sdg</data>
+  <data key="d0">SDG-14</data>
+  <data key="d8">SDG-14</data>
+  <data key="d4">sdgs</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:protots:267">
+  <data key="d0">protots 267</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">protots</data>
+  <data key="d4">protots</data>
+  <data key="d5">267</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">8.0</data>
+</node>
+<node id="prototype:267">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Mesa agroempresarial sostenible de Necoclí</data>
+  <data key="d8">267</data>
+  <data key="d4">protots</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:protots:268">
+  <data key="d0">protots 268</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">protots</data>
+  <data key="d4">protots</data>
+  <data key="d5">268</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">10.0</data>
+</node>
+<node id="prototype:268">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Mesa de Articulación Turística de Necoclí</data>
+  <data key="d8">268</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="network:96">
+  <data key="d1">network</data>
+  <data key="d0">Codespa Colombia 2025</data>
+  <data key="d8">96</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="topic:73">
+  <data key="d1">topic</data>
+  <data key="d0">Water and infrastructures</data>
+  <data key="d8">73</data>
+  <data key="d4">topics</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">04_prototyping</data>
+  <data key="d7">1.0</data>
+</node>
+<edge source="hyperedge:protots:250" target="prototype:250">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:250" target="zone:37">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:250" target="network:52">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:250" target="w4p_entity:175">
+  <data key="d11">incidence</data>
+  <data key="d12">responsible</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:250" target="topic:48">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:250" target="topic:51">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:250" target="topic:68">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:250" target="topic:70">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:250" target="sdg:SDG-15">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="hyperedge:protots:250" target="sdg:SDG-13">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="hyperedge:protots:250" target="sdg:SDG-11">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="hyperedge:protots:250" target="sdg:SDG-08">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="zone:37" target="hyperedge:protots:251">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:protots:252">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:protots:253">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:protots:254">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:protots:255">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:protots:258">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:protots:259">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:protots:260">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:protots:267">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="zone:37" target="hyperedge:protots:268">
+  <data key="d11">incidence</data>
+  <data key="d12">location</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:protots:251">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:protots:252">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:protots:253">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:protots:254">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:protots:255">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:protots:251">
+  <data key="d11">incidence</data>
+  <data key="d12">responsible</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:protots:252">
+  <data key="d11">incidence</data>
+  <data key="d12">responsible</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:protots:253">
+  <data key="d11">incidence</data>
+  <data key="d12">responsible</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:protots:254">
+  <data key="d11">incidence</data>
+  <data key="d12">responsible</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:175" target="hyperedge:protots:255">
+  <data key="d11">incidence</data>
+  <data key="d12">responsible</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:48" target="hyperedge:protots:251">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:51" target="hyperedge:protots:251">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:51" target="hyperedge:protots:252">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:51" target="hyperedge:protots:253">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:51" target="hyperedge:protots:254">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:51" target="hyperedge:protots:258">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:protots:251">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:protots:258">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:protots:260">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:70" target="hyperedge:protots:268">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="sdg:SDG-15" target="hyperedge:protots:251">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-13" target="hyperedge:protots:251">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-11" target="hyperedge:protots:251">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-11" target="hyperedge:protots:252">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-11" target="hyperedge:protots:253">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-11" target="hyperedge:protots:255">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-08" target="hyperedge:protots:252">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-08" target="hyperedge:protots:258">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-08" target="hyperedge:protots:259">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-08" target="hyperedge:protots:260">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-08" target="hyperedge:protots:267">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-08" target="hyperedge:protots:268">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="hyperedge:protots:251" target="prototype:251">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:251" target="sdg:SDG-17">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-17" target="hyperedge:protots:253">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-17" target="hyperedge:protots:255">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="hyperedge:protots:252" target="prototype:252">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:252" target="topic:58">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:252" target="sdg:SDG-03">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="hyperedge:protots:252" target="sdg:SDG-01">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="hyperedge:protots:252" target="sdg:SDG-02">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="hyperedge:protots:252" target="sdg:SDG-12">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-01" target="hyperedge:protots:255">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-01" target="hyperedge:protots:258">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-01" target="hyperedge:protots:259">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-01" target="hyperedge:protots:260">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-01" target="hyperedge:protots:267">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-01" target="hyperedge:protots:268">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-02" target="hyperedge:protots:258">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-02" target="hyperedge:protots:259">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-02" target="hyperedge:protots:267">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-12" target="hyperedge:protots:253">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-12" target="hyperedge:protots:255">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-12" target="hyperedge:protots:259">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-12" target="hyperedge:protots:267">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-12" target="hyperedge:protots:268">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="hyperedge:protots:253" target="prototype:253">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:253" target="topic:75">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:253" target="topic:49">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:75" target="hyperedge:protots:267">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="topic:49" target="hyperedge:protots:267">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:254" target="prototype:254">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:254" target="topic:47">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:255" target="prototype:255">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:255" target="topic:56">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:258" target="prototype:258">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:258" target="network:63">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:258" target="w4p_entity:201">
+  <data key="d11">incidence</data>
+  <data key="d12">responsible</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:258" target="sdg:SDG-04">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="hyperedge:protots:258" target="sdg:SDG-10">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="network:63" target="hyperedge:protots:259">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:protots:260">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:201" target="hyperedge:protots:259">
+  <data key="d11">incidence</data>
+  <data key="d12">responsible</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="w4p_entity:201" target="hyperedge:protots:260">
+  <data key="d11">incidence</data>
+  <data key="d12">responsible</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="sdg:SDG-04" target="hyperedge:protots:268">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-10" target="hyperedge:protots:259">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="hyperedge:protots:259" target="prototype:259">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:260" target="prototype:260">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:260" target="sdg:SDG-14">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="sdg:SDG-14" target="hyperedge:protots:268">
+  <data key="d11">incidence</data>
+  <data key="d12">alignment</data>
+  <data key="d13">direct_structured_field</data>
+</edge>
+<edge source="hyperedge:protots:267" target="prototype:267">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:268" target="prototype:268">
+  <data key="d11">incidence</data>
+  <data key="d12">interconnection</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:268" target="network:96">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:protots:268" target="topic:73">
+  <data key="d11">incidence</data>
+  <data key="d12">topic</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+</graph></graphml>

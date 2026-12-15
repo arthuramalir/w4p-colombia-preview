@@ -1,0 +1,34 @@
+- Permitir a los usuarios "navegar" por los mockups como si fuera la web 
+real. 
+Fase 3: Validación con mockups interactivos 
+Se centra en obtener feedback de los beneficiarios antes de desarrollar la 
+plataforma funcional. 
+• Pruebas con beneficiarios: 
+- Mostrar el mockup interactivo a un grupo pequeño de proveedores y 
+turistas. 
+- Pedirles que "usen" la plataforma y compartan su experiencia. 
+• Recopilar feedback: para obtener la retroalimentación de los usuarios se 
+pueden realizar las siguientes preguntas claves: 
+- ¿Es fácil de usar? 
+     
+ - ¿La información presentada es clara y útil? 
+  
+- ¿Falta alguna funcionalidad importante? 
+- ¿Qué les gusta y qué no les gusta del diseño? 
+• Iterar y mejorar: 
+    
+- Ajustar el diseño del mockup en base al feedback. 
+- Repetir el proceso de validación hasta que los beneficiarios estén 
+satisfechos. 
+Fase 4: Desarrollo del prototipo funcional 
+Se busca crear una versión inicial de la vitrina web basada en el diseño validado. 
+• Buscar un proveedor de desarrollo: 
+    
+- Contratar a un proveedor externo especializado en desarrollo web. 
+- Asegurarse de que el proveedor tenga experiencia en proyectos similares 
+y pueda trabajar dentro del plazo de 5 a 6 meses. 
+• Desarrollar el MVP (Producto Mínimo Viable): 
+    
+- Página principal con información general y enlaces a micrositios. 
+- Micrositios personalizables para cada servicio (hoteles, restaurantes, 
+etc.).

@@ -1,0 +1,121 @@
+candidate_id,decision,note,decided_by,decided_utc,source_file,merged_utc
+cand_001,accept," Validation and Counterfactual Testing  • Sensitivity Sweep: In your simulation runs, sweep the financial_skill variable from 0 to 1 across the agent population. Track the system-wide macro outcomes: Total Jobs Created vs. Agent Bankruptcy Rates. • Policy Counterfactuals: Run a scenario simulating Colombia’s current push toward Open Finance (Law 2294 of 2023), which aggressively expands credit data. Test whether a massive influx of credit to low-skill agents spikes business failures or successfully creates stable employment.. Important question: , mapping how micro-producers interact with debt is highly critical. More than half of Colombia’s workforce operates in the informal sector, and microbusinesses face severe constraints transitioning from basic financial inclusion (having a deposit account) to safely utilizing formal credit.",arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_002,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_003,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_004,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_005,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_006,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_007,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_008,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_009,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_010,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_011,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_012,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_013,reject,idk wtf this is ,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_014,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_015,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_016,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_017,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_018,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_019,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_020,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_021,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_022,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_023,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_024,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_025,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_026,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_027,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_028,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_029,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_030,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_031,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_032,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_033,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_034,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_035,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_036,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_037,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_038,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_039,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_040,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_041,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_042,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_043,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_044,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_045,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_046,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_047,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_048,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_049,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_050,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_051,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_052,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_053,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_054,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_055,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_056,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_057,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_058,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_059,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_060,accept,,arthur,2026-10-28 19:29 UTC,arthur_skeleton_candidates_adjudication_2026-10-28.csv,2026-10-28 19:36 UTC
+cand_001,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_002,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_003,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_004,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_005,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_006,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_007,reject,Is not recorded as a context,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_008,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_009,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_010,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_011,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_012,reject,It makes a conditional relation,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_013,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_014,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_015,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_016,reject,Not limited to context,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_017,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_018,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_019,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_020,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_021,reject,Is not related to context alone,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_022,reject,not related only to context,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_023,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_024,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_025,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_026,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_027,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_028,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_029,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_030,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_031,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_032,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_033,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_034,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_035,reject,afirmation ,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_036,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_037,reject,"creating new information, no context",Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_038,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_039,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_040,reject,The extracted relationship does not represent the content of the excerpt,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_041,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_042,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_043,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_044,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_045,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_046,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_047,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_048,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_049,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_050,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_051,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_052,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_053,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_054,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_055,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_056,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_057,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_058,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_059,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC
+cand_060,accept,,Julen Larrañaga,2026-10-30 15:12 UTC,skeleton_candidates_adjudication_2026-10-30.csv,2026-10-30 19:49 UTC

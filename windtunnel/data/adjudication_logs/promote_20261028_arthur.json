@@ -1,0 +1,91 @@
+{
+  "step": "apply_variable_mapping (skeleton v1 promotion)",
+  "mapping_file": "adjudication\\variable_mapping_2026-10-28_amended.csv",
+  "mapping_sha256": "e58dc99f6e542145d73a63c932d7517a5c42e0fd768e14de0be757739d1536e4",
+  "mapping_rows": [
+    {
+      "relation": "candidate:care_burden_participation",
+      "choice": "new",
+      "target_variable_id": "v_care_burden",
+      "note": "5 corpus claims — the strongest new relation; care/transport burden gates women's time for sessions",
+      "decided_by": "arthur",
+      "decided_utc": "2026-10-28 20:41 UTC"
+    },
+    {
+      "relation": "candidate:community_validation_legitimacy",
+      "choice": "existing",
+      "target_variable_id": "v_trust_zone",
+      "note": "community validation of ventures reads as zone trust in the current variable set",
+      "decided_by": "arthur",
+      "decided_utc": "2026-10-28 20:41 UTC"
+    },
+    {
+      "relation": "candidate:finance_governance_capacity",
+      "choice": "leave out",
+      "target_variable_id": "",
+      "note": "LEAVE OUT — Arthur verbal override 2026-10-28 (session): belongs as CIB condition (no credit without financial skills) + Law 2294/2023 Open Finance scenario; wrong actor for v_org_capacity (org delivery capacity, not producers' financial skills)",
+      "decided_by": "arthur (verbal override)",
+      "decided_utc": "2026-10-28 20:41 UTC"
+    },
+    {
+      "relation": "candidate:gender_constraints_participation",
+      "choice": "new",
+      "target_variable_id": "v_gender_constraints",
+      "note": "2 claims + 1 qualifier; structural constraints gate participation independently of trust",
+      "decided_by": "arthur",
+      "decided_utc": "2026-10-28 20:41 UTC"
+    },
+    {
+      "relation": "candidate:key_person_capacity",
+      "choice": "existing",
+      "target_variable_id": "v_org_capacity",
+      "note": "single-person dependency is org capacity concentration",
+      "decided_by": "arthur",
+      "decided_utc": "2026-10-28 20:41 UTC"
+    }
+  ],
+  "registry": {
+    "version_before": 2,
+    "version_after": 2,
+    "new_parameters": [],
+    "hash": "23d569e7b617d3df",
+    "n_parameters": 30
+  },
+  "warrant_after": [
+    {
+      "object_id": "candidate:finance_governance_capacity",
+      "n_support": 1,
+      "n_qualify": 0,
+      "verdict": "proposed"
+    },
+    {
+      "object_id": "L6",
+      "n_support": 4,
+      "n_qualify": 1,
+      "verdict": "corroborated"
+    },
+    {
+      "object_id": "L7",
+      "n_support": 1,
+      "n_qualify": 1,
+      "verdict": "partial"
+    },
+    {
+      "object_id": "M_demonstration",
+      "n_support": 1,
+      "n_qualify": 0,
+      "verdict": "partial"
+    },
+    {
+      "object_id": "M_key_person",
+      "n_support": 1,
+      "n_qualify": 0,
+      "verdict": "partial"
+    }
+  ],
+  "a05_owner_set_signs": [
+    "L6"
+  ],
+  "pool_rows_updated": 0,
+  "ran_utc": "2026-10-28T21:19:20Z"
+}

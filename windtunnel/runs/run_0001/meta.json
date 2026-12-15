@@ -1,0 +1,12 @@
+{
+  "run_id": "run_0001",
+  "created_utc": "2026-10-20T18:01:01Z",
+  "purpose": "M0 smoke test - registry plumbing only, no engine",
+  "n_sims": 0,
+  "registry_version": 1,
+  "registry_hash": "30b55b0fc74c9d28",
+  "status": "planned",
+  "sealed_utc": null,
+  "verdicts": null,
+  "notes": "demonstration run"
+}

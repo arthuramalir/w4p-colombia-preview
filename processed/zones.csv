@@ -1,0 +1,4 @@
+id,name,location_json
+37,Necoclí,"{""id"": 66, ""name"": ""Necoclí"", ""lat"": 8.4272, ""long"": -76.7877, ""address"": null}"
+38,Bogotá,"{""id"": 67, ""name"": ""Bogotá"", ""lat"": 4.7109, ""long"": -74.0721, ""address"": null}"
+47,Cartagena,"{""id"": 85, ""name"": ""Cartagena de Indias"", ""lat"": 10.3932277, ""long"": -75.4832311, ""address"": ""Cartagena de Indias, Bolívar, Colombia""}"

@@ -1,0 +1,67 @@
+{
+  "run_id": "run_20261110T212038_199743Z",
+  "status": "interrupted_memory_pressure",
+  "started_utc": "2026-11-10T21:20:38.199743+00:00",
+  "contract": {
+    "sample_sha256": "0c93fe2bd875c08a8c7cc8a978ea41331da488979e0195dc9c65aea264907a34",
+    "provider": {
+      "provider": "ollama_loopback",
+      "ollama_version": "0.40.15",
+      "model": "qwen3:8b",
+      "model_digest": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+      "base_url": "http://127.0.0.1:11434",
+      "options": {
+        "temperature": 0,
+        "seed": 20261110,
+        "num_predict": 900,
+        "num_ctx": 8192,
+        "num_thread": 4
+      },
+      "prompt_version": "spanish_propositions_v2_compact",
+      "prompt_sha256": "3bb72b021096dc833c1020472946472c9703c5b3fc5903cc37a567bb91413278"
+    },
+    "code_hashes": {
+      "extract.py": "b482d70bf2d3e7ceff9364df4d78a29e6256089aaaf9ed31289421520cff130e",
+      "extraction.py": "9d7b02c82a8acdfe8cd7bf05e5c53ec090aeed9b9907af1129abdcd6c740f251",
+      "extraction_schema.py": "14d70c9c2170f14d90871a3bec6a7c8b61046cabae30aed4ed85aee06230f178",
+      "proposition.schema.json": "0eedf9c7f24cb1a585abe636e4d1dd66b1ae346c0d7dccb3c4372c240c10d0ed",
+      "hyperbase_converter.py": "e017220d599a7a878d145479954592c8fc0c66c96b4e6b2ede8a541f9b728590",
+      "schema.py": "be00942185ae7916cdb1456d602d01ca3ef9a9af92b032f39f4a7f1fa7afd644",
+      "methods.py": "95d312641403c67858f2b2177df37fde518182703606062966e4f795808e4b77"
+    },
+    "saved_hyperbase_sha256": "8e3457682cec1d48954897cea8d99fe18f2f55e0b09101012995f9408dbbaa0e",
+    "runtime_versions": {
+      "hyperbase": "0.10.0",
+      "hyperbase-parser-ab": "0.3.0",
+      "spacy": "3.8.14",
+      "es_core_news_sm": "unavailable"
+    },
+    "prompt_sha256": "3bb72b021096dc833c1020472946472c9703c5b3fc5903cc37a567bb91413278",
+    "hyperbase_mode": "parse_all"
+  },
+  "sample_size": 80,
+  "progress": 1,
+  "methods": [
+    "lexical",
+    "llm",
+    "hyperbase"
+  ],
+  "semantic_accuracy": null,
+  "working_status": "automatic_unreviewed_drafts",
+  "assessment_scope": "Development/exploratory run, including prior held-out examples; no independent performance estimate",
+  "converter_progress": 80,
+  "counts": {
+    "lexical": {
+      "partial": 80
+    },
+    "llm": {
+      "completed": 1
+    },
+    "hyperbase": {
+      "partial": 16,
+      "failed": 64
+    }
+  },
+  "updated_utc": "2026-11-10T21:23:16.577672+00:00",
+  "interruption_reason": "Local 8B CPU inference caused severe system memory pressure; preserve valid pilot outputs and use compact 3B run for full sample."
+}

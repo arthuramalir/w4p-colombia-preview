@@ -1,0 +1,43 @@
+{
+  "built_at_utc": "2026-10-28T19:37:04+00:00",
+  "builder": "build_skeleton_candidates.py",
+  "inputs": {
+    "semantic_evidence.csv": "a3e5e769917cb7c3",
+    "claim_link_map.csv": "e9773aff3af9877c",
+    "skeleton_warrant.csv": "25bb56bc0551a06c"
+  },
+  "stats": {
+    "adjudication_rows_reapplied": 60,
+    "candidates": 60,
+    "checks_direction:sign_stated": 21,
+    "checks_direction:sign_unstated": 39,
+    "contradiction_groups": 0,
+    "corroborated_by_2plus_pdfs": 0,
+    "incomplete_triple": 1,
+    "lag_phrases_found": 0,
+    "manual_context_excluded": 89,
+    "modality:actual": 18,
+    "modality:conditional": 32,
+    "modality:negated": 10,
+    "pairs_with_2plus_propositions": 0,
+    "proposed_status:assumed_conditional": 32,
+    "proposed_status:candidate_relation": 8,
+    "proposed_status:negated_evidence": 10,
+    "proposed_status:single_source_candidate": 10,
+    "propositions": 149,
+    "role:candidate": 9,
+    "role:qualifies": 2,
+    "role:supports": 8,
+    "role:unclassified": 41,
+    "rows_in_mixed_sign_groups": 0
+  },
+  "outputs": {
+    "skeleton_candidates_links.csv": 60
+  },
+  "rules": [
+    "staging only: nothing written to skeleton_links.csv / skeleton_variables.csv",
+    "sign/direction from stated verbs only (A-05); no co-occurrence inference",
+    "manual 2026-10-20 roles preserved; context claims excluded from candidates",
+    "all rows review_status=pending; accept requires registry.bump() with rationale"
+  ]
+}

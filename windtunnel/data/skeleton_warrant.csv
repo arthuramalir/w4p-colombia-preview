@@ -1,0 +1,21 @@
+object_id,object_type,n_support,n_contradict,n_qualify,verdict,modality_actual,modality_conditional,claim_ids,description
+candidate:finance_governance_capacity,candidate,1,0,0,proposed,0,1,batch_01_p54-64:28,MISSING from skeleton — evidence present in corpus
+E1,links,0,0,0,floating,0,0,,
+E2,links,0,0,0,floating,0,0,,
+E3,links,0,0,0,floating,0,0,,
+E4,links,0,0,0,floating,0,0,,
+L1,links,0,0,0,floating,0,0,,
+L2,links,4,0,0,corroborated,4,0,batch_02:55;batch_03_p00-11:24;batch_03_p00-11:25;batch_03_p00-11:26,
+L3,links,0,0,0,floating,0,0,,
+L4,links,2,0,1,corroborated,3,0,batch_05:24;batch_05:92;batch_12:51,
+L5,links,0,0,0,floating,0,0,,
+L6,links,4,0,1,corroborated,5,0,batch_02:19;batch_02:21;batch_02:39;batch_03_p24-35:74;batch_16a:9,
+L7,links,1,0,1,partial,2,0,batch_07:35;batch_15a:33,
+B1_paperwork_trap,loops,0,0,0,floating,0,0,,reporting strangles delivery while dashboards stay green
+R1_trust_participation,loops,0,0,0,floating,0,0,,the growth engine; tipping point where gain product crosses 1
+R2_success_trust,loops,0,0,0,floating,0,0,,prototypes -> visible success -> trust -> participation
+R3_documentation_funding,loops,1,0,0,partial,1,0,batch_04:25,what gets recorded gets funded gets recorded
+M_demonstration,mechanisms,1,0,0,partial,1,0,batch_03_p12-23:135,seeing peers succeed
+M_fatigue,mechanisms,0,0,0,floating,0,0,,meeting fatigue
+M_key_person,mechanisms,1,0,0,partial,1,0,batch_18:70,single-promoter dependency
+M_trust_presence,mechanisms,1,0,0,partial,1,0,batch_03_p00-11:51,trust via repeated presence

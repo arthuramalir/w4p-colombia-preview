@@ -1,0 +1,41 @@
+Ejemplos 
+1. La Ruta del Vino Ribera del Duero ha implementado una innovadora 
+estrategia de señalización turística inteligente, desarrollada por Sismotur, 
+que integra tecnología Beacon (es un dispositivo basado en tecnología 
+Bluetooth de baja energía que permite detectar la proximidad de las 
+personas y activa acciones preestablecidas que brindan experiencias 
+informativas y contextuales a los viajeros) y la plataforma Inventrip. Esta 
+iniciativa crea un canal de información dual: físico, mediante señalización 
+turística tradicional, y digital, conectando con los smartphones de los 
+visitantes. Cada señal funciona como una oficina de turismo digital, 
+proporcionando información contextualizada y actualizada sobre los 80 
+pueblos y 151 establecimientos asociados a la ruta, ofreciendo más de 190 
+opciones de ocio (eSmartCity, 2017). 
+2. La Ruta Mutis es un recorrido turístico en el departamento del Tolima que 
+sigue los pasos de la expedición botánica liderada por José Celestino Mutis 
+entre 1783 y 1813. Este itinerario inicia en Ambalema, reconocido en el siglo 
+XVIII por su producción de tabaco, donde se pueden visitar edificaciones 
+históricas como la factoría La Patria, la casa amurallada y la casa inglesa. 
+El recorrido continúa por Mariquita, donde se ofrecen visitas guiadas al 
+Bosque Municipal, área en la que Mutis descubrió más de 80 especies de 
+plantas y animales. En este municipio también se encuentra la Casa de la 
+Segunda Expedición Botánica, un centro cultural que rinde homenaje a la 
+labor científica de Mutis. La ruta prosigue hacia Honda, destacando la Calle 
+de las Trampas, un conjunto de pasillos en zigzag y caminos de piedra 
+utilizados en la época colonial para el transporte de minerales. Finalmente, 
+el trayecto culmina en el Valle de San Juan, ofreciendo a los visitantes una 
+experiencia que combina historia, cultura y naturaleza, siguiendo el legado 
+de la expedición botánica en el Tolima (Cambio, 2023). 
+3. El Parque Nacional Natural Utría ha implementado una estrategia de 
+ecoturismo comunitario en alianza con la Corporación Mano Cambiada, una 
+organización sin ánimo de lucro conformada por miembros de las 
+comunidades locales afrocolombianas e indígenas. A través de esta 
+alianza, se ofrecen servicios ecoturísticos que incluyen guianza, 
+interpretación ambiental y actividades recreativas, promoviendo un 
+turismo sostenible y responsable en la región. Además, el parque cuenta 
+con infraestructura para recibir visitantes, como el centro de visitantes 
+Jaibaná, que dispone de alojamiento y servicios básicos. Las actividades 
+ecoturísticas disponibles en Utría permiten a los visitantes explorar 
+senderos interpretativos, disfrutar de playas prístinas y participar en 
+experiencias culturales con las comunidades locales (Parque Nacionales, 
+2024).

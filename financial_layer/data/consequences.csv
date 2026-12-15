@@ -1,0 +1,25 @@
+package_id,indicator_id,indicator_name,unit,low,base,high,definition,provenance_class,causal_status
+A1,women_completers,Women completing at least two sessions,unique people,18,30,40,Unique participants meeting the two-session threshold within this synthetic package,synthetic_demo,not_a_causal_effect
+A1,prototype_milestones,Teams reaching a defined prototype milestone,teams,0,1,2,Operational milestone such as tested prototype or customer validation; not jobs or income,synthetic_demo,not_a_causal_effect
+A1,followup_records,Cohort follow-up records,cohort records,0,1,1,Distinct cohort record with a completed follow-up; de-duplication is assumed in this example,synthetic_demo,not_a_causal_effect
+A2,women_completers,Women completing at least two sessions,unique people,12,24,36,Unique participants meeting the two-session threshold within this synthetic package,synthetic_demo,not_a_causal_effect
+A2,prototype_milestones,Teams reaching a defined prototype milestone,teams,0,0,1,Operational milestone such as tested prototype or customer validation; not jobs or income,synthetic_demo,not_a_causal_effect
+A2,followup_records,Cohort follow-up records,cohort records,0,1,1,Distinct cohort record with a completed follow-up; de-duplication is assumed in this example,synthetic_demo,not_a_causal_effect
+A3,women_completers,Women completing at least two sessions,unique people,15,24,35,Unique participants meeting the two-session threshold within this synthetic package,synthetic_demo,not_a_causal_effect
+A3,prototype_milestones,Teams reaching a defined prototype milestone,teams,1,2,4,Operational milestone such as tested prototype or customer validation; not jobs or income,synthetic_demo,not_a_causal_effect
+A3,followup_records,Cohort follow-up records,cohort records,0,1,1,Distinct cohort record with a completed follow-up; de-duplication is assumed in this example,synthetic_demo,not_a_causal_effect
+A4,women_completers,Women completing at least two sessions,unique people,8,16,26,Unique participants meeting the two-session threshold within this synthetic package,synthetic_demo,not_a_causal_effect
+A4,prototype_milestones,Teams reaching a defined prototype milestone,teams,1,3,5,Operational milestone such as tested prototype or customer validation; not jobs or income,synthetic_demo,not_a_causal_effect
+A4,followup_records,Cohort follow-up records,cohort records,0,1,1,Distinct cohort record with a completed follow-up; de-duplication is assumed in this example,synthetic_demo,not_a_causal_effect
+A5,women_completers,Women completing at least two sessions,unique people,8,18,30,Unique participants meeting the two-session threshold within this synthetic package,synthetic_demo,not_a_causal_effect
+A5,prototype_milestones,Teams reaching a defined prototype milestone,teams,1,3,5,Operational milestone such as tested prototype or customer validation; not jobs or income,synthetic_demo,not_a_causal_effect
+A5,followup_records,Cohort follow-up records,cohort records,0,1,1,Distinct cohort record with a completed follow-up; de-duplication is assumed in this example,synthetic_demo,not_a_causal_effect
+A6,women_completers,Women completing at least two sessions,unique people,4,12,22,Unique participants meeting the two-session threshold within this synthetic package,synthetic_demo,not_a_causal_effect
+A6,prototype_milestones,Teams reaching a defined prototype milestone,teams,2,5,8,Operational milestone such as tested prototype or customer validation; not jobs or income,synthetic_demo,not_a_causal_effect
+A6,followup_records,Cohort follow-up records,cohort records,0,1,1,Distinct cohort record with a completed follow-up; de-duplication is assumed in this example,synthetic_demo,not_a_causal_effect
+A7,women_completers,Women completing at least two sessions,unique people,10,20,32,Unique participants meeting the two-session threshold within this synthetic package,synthetic_demo,not_a_causal_effect
+A7,prototype_milestones,Teams reaching a defined prototype milestone,teams,0,0,1,Operational milestone such as tested prototype or customer validation; not jobs or income,synthetic_demo,not_a_causal_effect
+A7,followup_records,Cohort follow-up records,cohort records,0,1,1,Distinct cohort record with a completed follow-up; de-duplication is assumed in this example,synthetic_demo,not_a_causal_effect
+M1,women_completers,Women completing at least two sessions,unique people,0,0,0,Measurement package has no assumed direct delivery consequence,synthetic_demo,not_a_causal_effect
+M1,prototype_milestones,Teams reaching a defined prototype milestone,teams,0,0,0,Measurement package has no assumed direct delivery consequence,synthetic_demo,not_a_causal_effect
+M1,followup_records,Cohort follow-up records,cohort records,0,4,5,Four distinct existing cohorts followed; one additional record is possible in the high scenario,synthetic_demo,not_a_causal_effect

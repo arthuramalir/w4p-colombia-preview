@@ -1,0 +1,9 @@
+timing_profile,quarter,share
+delivery_standard,Q1,0.4
+delivery_standard,Q2,0.3
+delivery_standard,Q3,0.2
+delivery_standard,Q4,0.1
+measurement_followup,Q1,0.1
+measurement_followup,Q2,0.2
+measurement_followup,Q3,0.3
+measurement_followup,Q4,0.4

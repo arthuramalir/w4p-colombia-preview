@@ -1,0 +1,245 @@
+passage_id,document_id,leakage_group_id,split,source_kind,source_record_key,source_pdf,source_page,source_field,gloss_en,text_es
+passage_a1eccd28270def6567e0c7680017f0dbc54ede44a4a0831c9082b75e6dfd2854,doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60,group_7265d3e9a32d3c81864d686a5633a4fd46cb409721159cf4ba02187cd5b9565c,development,document,session-listenings:172,Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf,5,pdf_text,"milk quality improved through better milking practices, but the gain is not reflected in the sale price because no standard is negotiated with buyers","ASOALNEC mejoró la calidad de la leche con buenas prácticas de ordeño, pero esta 
+mejora no se refleja en el precio de venta porque no existe un estándar negociado con los 
+compradores."
+passage_0f081bf8f05c43133793c48cb645640b49a63d4369fdb705b1f8b00d5af61477,doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60,group_7265d3e9a32d3c81864d686a5633a4fd46cb409721159cf4ba02187cd5b9565c,development,document,session-listenings:172,Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf,11,pdf_text,"ASITAPUR bought a motor cargo cart with revolving-fund resources, showing the mechanism now responds to logistics and productive infrastructure needs","ASITAPUR adquirió un motocarguero para el transporte de productos con recursos del 
+fondo rotatorio, lo que muestra cómo el mecanismo trasciende los insumos y empieza a 
+responder a necesidades de logística e infraestructura productiva."
+passage_0aa9221717f53105d5a3ad4756e6a32cf17f4d9dcf5a43f08b253167c7fea462,doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60,group_7265d3e9a32d3c81864d686a5633a4fd46cb409721159cf4ba02187cd5b9565c,development,document,session-listenings:172,Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf,11,pdf_text,"fund deadlines are not aligned with producers' harvest cycles, making payments difficult","Los tiempos y plazos no están alineados con el ciclo de cosecha de los productores(as), 
+dificultando los pagos"
+passage_e7d1d5f5759cb618861b230b6137f3bdca6f8111a08469dd6b71ca2b09b368ae,doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60,group_7265d3e9a32d3c81864d686a5633a4fd46cb409721159cf4ba02187cd5b9565c,development,document,session-listenings:172,Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf,30,pdf_text,the burden of domestic work and childcare remains a barrier to women's participation in training and workshops,"La carga del trabajo doméstico y el cuidado de los hijos sigue siendo una barrera para la 
+participación femenina en capacitaciones y talleres (ASITAPUR, ACAMCOPAZ, 
+ECOSOSTENIBLE)"
+passage_1978d517c5392aee0e826b66485daeaa4daa0dc9fbd58da9ef63cabbef062381,doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60,group_7265d3e9a32d3c81864d686a5633a4fd46cb409721159cf4ba02187cd5b9565c,development,document,session-listenings:172,Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf,31,pdf_text,"analyse alternatives to reduce care-work barriers, one of the most recurrent limitations reported","Analizar alternativas que reduzcan las barreras asociadas a las labores de cuidado, 
+especialmente 
+durante actividades de formación, 
+participación comunitaria y 
+fortalecimiento organizacional, considerando que esta fue una de las limitaciones más 
+recurrentes identificadas por las participantes."
+passage_263a8eb9f9b913d71fb6475a769b1a94955c72dba2d8da6c0f4802af2e72ad24,doc_9a750f17bd7964b7369dba97a86db58213574fa37589df88c3395e7d8e2ac680,group_0679b473f98092bf133dfbd58261fbd9628268709665f4b025517f57bb9f511c,development,document,session-cocreations:33,Narrativas_grupos_focales_Red_Codespa_17bda52816.pdf,3,pdf_text,provide affordable childcare so women and young workers can balance work and family,"Proporcion
+ar servicios 
+de cuidado 
+infantil y 
+familiar 
+asequibles 
+y 
+accesibles 
+para 
+mujeres 
+emprended
+oras y 
+jóvenes 
+trabajadora
+s, para que 
+puedan 
+equilibrar 
+sus 
+responsabil
+idades 
+laborales y 
+familiares."
+passage_4f27eb9fcb9b940f6977559bc532bead082f109f44ab76c7ac9d8768b06589a4,doc_9c380a3a587cccf21cc8bd91c8fe3191dc6408bc7f0e2eb99eec6c68e326edb6,group_2470853fc277604eafddbba2632fc0d50b8d58c27c5db0f73f98aaa409213239,held_out,document,session-listenings:175,Informe_Fase_Escucha_W4_P_Cartagena_Red_Conviventia_15072026_f213be8a51.pdf,17,pdf_text,family and community support networks were key to overcoming care and emotional barriers,"También se identificó que las redes de apoyo familiar y comunitario fueron fundamentales para 
+superar barreras asociadas al cuidado infantil, disponibilidad horaria y sostenimiento emocional 
+durante el proceso de búsqueda de empleo."
+passage_3243dcc9420862e9fd4153b8ebefb93e9764a526cb7badf31b77fbea9d15305e,doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60,group_7265d3e9a32d3c81864d686a5633a4fd46cb409721159cf4ba02187cd5b9565c,development,document,session-listenings:172,Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf,13,pdf_text,create permanent alliances for collective purchasing,Crear alianzas permanentes para compra colectiva.
+passage_02ff81412abd1c5107bd712880ab9cec19ab706d0c1ce2ca07525f08fd485346,doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60,group_7265d3e9a32d3c81864d686a5633a4fd46cb409721159cf4ba02187cd5b9565c,development,document,session-listenings:172,Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf,8,pdf_text,"producers received training on causes, treatment and prevention of bovine mastitis and manual-milking practices","Se capacitó en identificación, causa, tratamiento y prevención de la mastitis bovina y 
+manejo del despunte en vacas lecheras con extracción manual"
+passage_2013c94ccc35d880b8e1dc90e15b20893b707798f715f7f4593edb27144192cc,doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60,group_7265d3e9a32d3c81864d686a5633a4fd46cb409721159cf4ba02187cd5b9565c,development,document,session-listenings:172,Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf,32,pdf_text,"the association has trained in organic fertiliser production, building knowledge for community input production","La asociación ha desarrollado procesos de formación en elaboración de 
+abonos orgánicos, identificando una base de conocimiento que puede 
+fortalecerse para la producción comunitaria de insumos agrícolas 
+sostenibles."
+passage_0ddcc0476a60194ef27985013124b4ad5d5b3a333608001595823c1eb9017da7,doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60,group_7265d3e9a32d3c81864d686a5633a4fd46cb409721159cf4ba02187cd5b9565c,development,document,session-listenings:172,Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf,2,pdf_text,"second listening phase (Mar-Jun 2026) involved over 132 participants across six workshops, three new communities and one tourism-mesa session","La segunda fase de escucha del proyecto Work for Progress (W4P) en Necoclí se desarrolló entre 
+marzo y junio de 2026, involucrando a más de 132 participantes en seis talleres con 
+organizaciones beneficiarias de la Fase 1, tres comunidades nuevas y una sesión con los actores 
+de la mesa de turismo."
+passage_c4bd843be2df9899b0a1b298e27d308dbabc4ed1f05f17c221703cee2b8c08a2,doc_bf73b37a2e1102c86ecd603d4fd9963cd8a3320eed8915846bd639633e6e95ba,group_1377e7505f17f9e975680c4aa0aa423a10c31f0d93f76c90c1d8f2034db23447,held_out,document,events:3,uploads_2024_04_Avances_plataforma_W4_P_Colombia_Necocli_2024_1_5c9fd4b52c.pdf,21,pdf_text,Proposal: organise study and training groups with educational institutions.,"Organizar grupos de estudio y capacitación en colaboración con 
+instituciones educativas."
+passage_44417153969bf5f9df7cf87017514e0007a66bd4a3c81a2e3bcc4fd9fe3c76c1,doc_9436888f467c202672237e4a1b7ad8f2eb8a4650239f64a48744bffd84bce81c,group_808ff8d344c083c4ae0c76eea337d2d821e83bf713ec7c2c2ee0ab7aa779e215,development,document,session-listenings:169,Fase_de_escucha_sesion_10_9d1ca97d01.pdf,0,pdf_text,"women need training tools to take on planning, management and tour-guide roles","Capacitación y liderazgo: Brindar 
+herramientas formativas para que
+las 
+mujeres 
+asuman 
+roles 
+de
+planificación, 
+gestión 
+y 
+guía
+turística.  "
+provisional_passage_1f7f42a271d3f9ba76b4746a175d76b2dfb7f7eccc6f7948f0394c686867e882,doc_b5185fce00d077aee1d6bbe4b7c812cab0ae88c25a43f252b3fe81a3e558de47,group_4b075068f9b57e0d30fe7fd253e9006b9af13201e0023f93dc5af7b6f5700118,development,document,protots:255,REGLAMENTO_FONDO_ROTATORIO_ASITAPUR_277a5e4a7e.pdf,7,pdf_text,"the technical committee has at least three experienced, trained producers","Estará conformado mínimo por (3) 
+productores, que tengan experiencia y formación en la actividad productiva y reconocimiento 
+y prestigio por parte de la Asociación."
+provisional_passage_3b1c8947499902bb0ad76c4f21b619f336f263ad3cc56f2075cfee8a86399694,doc_9973e6ea45d747d460d561f7c9c7c38393d895bc7c6edbcdf7cca0a2fcee5c77,group_81a35bd6f3fe0edf2ece1f9defd9db15ad1817f4fd39f77ce8e4502f1dc87299,development,document,protots:267,Mesa_Agroempresarial_Sostenible_de_Necocli_8ab520a529.pdf,3,pdf_text,indicator (not yet measured): number of actors linked to the table,"Participación: número de actores vinculados en la mesa 
+(instituciones, empresas, comunidad)."
+passage_c082d3cf3bf20f0d36da3f22f0814a518f8afd2a39193980102a7da38f4c599e,doc_ea2bee58a97641b4545cdb3246044084f28d930afa2a3c025adde81e6b52456d,group_62274d2cfcb84338ac9e8d76fb0d08ab81383a5d58ac36d8c36187e97015cbd7,development,document,session-listenings:161,Fase_de_escucha_sesion_2_1a34a75eec.pdf,0,pdf_text,achieve productive chaining for a broader business vision with more beneficiaries,"-Logar un encadenamiento productivo 
+que permita una visión de negocio más
+amplia, con más beneficiados.   "
+passage_0d4612cb69939530afaa0a34c0b8aeed81741d74c1befa2f0e8a27e3dfdd5b64,doc_ffb689af6af4545f8abc0804478aa9285f7b5671c039c8e49a3ee4174ed07cbc,group_3530817bc6b0c33aab9ba38cbaf5c7edebd0b69f6676bd7dd9a204bc2d23e4f7,held_out,document,session-listenings:153,Ficha_de_registro_Mesa_Agroempresarial_27_de_marzo_docx_c626d842ac.pdf,9,pdf_text,meet quality standards,Cumplir estándares de calidad
+passage_3d7521a4a555ed7507dc2c2d7138a235ce72cbd8751e2d3416f69a97583ea0b3,doc_f817cb7fc0379d9bae27246f98556a6f066dd9aaf13e88d029fcd0fb4d9c0090,group_fcca47365114a3fae2a028e4467affb2d32e5d7229ecd6b6cc40d6484f595f12,development,document,session-listenings:156,Uniban_Escucha_Informe_Version_Final_12_06_159e1fa0ef.pdf,51,pdf_text,opportunity for the Lab to strengthen capabilities for business consolidation,"Esta situación representa una oportunidad para que el Laboratorio fortalezca 
+capacidades orientadas a la consolidación empresarial."
+passage_ae0711f38e04b4232e9c1ca8224179b0962edf62b12a09d76e5739de850617c1,doc_7234de82e62462031915160f79d3fb90e63c4dffd3776cf720b574a07234619f,group_cc31dcc017b40fa7dbf4592018333f4e307f3aaefb33f271eca9319f45cc7d44,development,document,newsletters:39,Boletin_interno_W4_P_No_01_1_65fb4d9de8.pdf,0,pdf_text,"the social innovation platform aims to raise income generation, especially for women and youth in Necoclí","Esta plataforma de innovación social busca mejorar la generación de ingresos, espe-
+cialmente en mujeres y jóvenes de Necoclí, a partir de la implementación de prototipos 
+en los sectores agro, agroindustria y turismo para el empleo y el emprendimiento, 
+fortaleciendo las ideas de negocio y contribuyendo al crecimiento de la región."
+passage_7dfd9fa820208e93c7e79ec439ed91603a96c369f6b56104fac4f7ea2b2097d0,doc_431ad3b74d164ad6905168e2ddada65440b8320fb1a293f2483d761e4da9ac9b,group_daa27b4df31ed9246da03f9a578e7a8b7c9b1c0fc55a0b1f2aeca854ffeec3bd,development,document,session-listenings:151,Ficha_de_registro_V_Limoncito_4_de_marzo_docx_ae72622e1e.pdf,2,pdf_text,improve land through better canals and drainage,"Adecuación de los terrenos 
+mediante el mejoramiento 
+de canales y drenajes."
+passage_a1cb10ae5a1d8a5d3f35bdbb925a2e2bf74ded042418f03f74c991864f1c5d7e,doc_95cd2b900acbe54238ad18274df1b63a93e092d4bd8e7f4e7c58bac7f5e6a4b6,group_6288ff4f5ce02695ee95b53c65d31b01521d617f415075bf3491f6737156dfa1,development,document,session-listenings:162,Fase_de_escucha_sesion_3_e67232e011.pdf,1,pdf_text,the municipal administration should lead road and air infrastructure improvement,"La administración municipal debe liderara   la mejora de la infraestructura vial y aérea para 
+conectar los destinos emergentes."
+passage_e46dcf9c333493c83c3f916adadf0515bb55b1434d7e0d1d53c8f3192998f323,doc_95cb6ad79df75b59055016bd33a12bdeea1f974bcc7f82bb367b976bd2ac916e,group_b308cad8d756ee04449d600931cfe3b0afa3fa4906ef02926205c205024af2bd,held_out,document,protots:252,Sabores_que_Conectan_2_45272007bc.pdf,1,pdf_text,packaging of the Necoclí Joven and Catifrut associations already contains a QR code,"Los empaques de los productos de las 
+asociaciones Necoclí Joven y Catifrut,
+contienen un código QR."
+passage_5e703c6ea79a51e42de4a512c50accc74d3caf662ea8356b910fbe0bebc844c8,doc_c0855bf6781ee1665065358d9598d256757132b3cfff08478aec93bd2d58f102,group_0397cc58ba726b0247143145ac143693ebcfc2bdbbff423a422dd141659b5591,held_out,document,workshops:4,uploads_2024_04_Analisis_fase_de_escucha_Codespa_Interactuar_COMENTARIOS_fde431ecd4.pdf,10,pdf_text,Document review completed; context document in preparation (milestone February 26).,"Culminada la revisión documental y 
+documento contexto en proceso de 
+elaboración."
+passage_266dc1c26bd86f30cc80cdc4c24fa233c5b0154b072bfa622dc8bf5cbf33fa12,doc_befee9ba09c5e1e542492dbdbade24a15652972449bd2ea16acfaae4e87b7d44,group_464b35f553cdfa8a079411072ed9515a6d20233eb2d80dc5cc2931c96a64bb2d,development,document,contrast-sessions:19,Resumen_resultados_Fase_de_escucha_W4_P_Colombia_f760295e9d.pdf,5,pdf_text,152 interviews were conducted: 127 women and 25 men,"Entrevistas
+Total
+Femenino
+127
+Masculino
+25
+Total
+152"
+passage_912498afaa962aef619f4d85280b19543f3cd0040e0e17596b5213af72c87a60,doc_ac83d5e06e94cc8eeea550c40400b097eff7ff5c143460f92f65cbfc0e486c08,group_0bf77b144b21d3b8948a04a00b7656948629babf3bb92631e3ee3514d2af3f9b,held_out,document,guides:29,ARTICULOS_INICIATIVAS_COMUNITARIAS_5275924dd0.pdf,4,pdf_text,"to date 80 houses have been turned into murals, each designed through dialogue with the family","Hasta hoy, ya son 80 
+casas transformadas en murales vivos, cada uno de ellos diseñado a partir del 
+diálogo con la familia que la habita, convirtiendo el proceso en una experiencia 
+comunitaria profunda."
+passage_a34b12af3cb72403270603a30317f3a7dcdc7dd2bb715c1b41a39d7818ab8424,doc_c20589dc8237d9b6f0225a23dbfe52c31edd8bd176b3c2eda2d8fe992dda14a7,group_f778daad1cd3e89f402169e64330a04358bd1a2fc0faf36f59fa979ef1839078,development,document,protots:250,MODELO_DE_NEGOCIO_PARA_LA_VITRINA_TURISTICA_EN_NECOCLI_1_e14d8bae43.pdf,1,pdf_text,a digital showcase contributes to local economic development by linking tourists and service providers,"Además de mejorar la visibilidad del destino, una vitrina digital contribuye al 
+desarrollo económico local, fortaleciendo la conexión entre turistas y prestadores 
+de servicios."
+passage_fc1d714136acaa9cd6ebc508aadea83a1b633d8c3f3f7a4e0bac2e9fb4589728,doc_1ca80739baac06ed13cf9b7338d424c106b1438a954ddd1695ea52a71e355997,group_47c7d69dbbfc60241744371a69fcbaf84a2834958bb106b364a8d50905cb487f,held_out,document,session-listenings:164,Fase_de_escucha_sesion_5_2739ae4174.pdf,3,pdf_text,women's leadership is identified as essential for heritage preservation and responsible tourism,"Se identifica que el liderazgo femenino es esencial para la preservación del patrimonio y el 
+desarrollo de un turismo responsable."
+passage_46c56a7d2634e4d614378c34925f71a4ce79d1a7a4d8618e06ec2f785134f043,doc_9f4ebc2d4dcb94c533a429c9d669c6f3b98a74ea03938df11705c77a399b66c5,group_53d6afe80fc6ad91246583b64974d2e32c1ee253178e24035845162fb3361c23,held_out,document,session-listenings:165,Fase_de_escucha_sesion_6_b7daa77dc2.pdf,2,pdf_text,needs stronger productive infrastructure and capital for agricultural inputs,"Sin embargo, se evidencia la necesidad de fortalecer la infraestructura 
+productiva y contar con capital para la adquisición de agroinsumos que permitan una mejor 
+adaptación a estas variaciones climáticas."
+passage_808cb5d13d34fb855bd00936a0c982db430bde6af1fa89df5caae83280141a4e,doc_d5e6af2fbbc8ee6c79a9d32cfcf4d875e09f6736b0c7fede795e67ac2e67fdab,group_7ebde4cdcf7671391761b1b600ca9677acb455d78957a3d36ebfdd431743e33d,development,document,session-listenings:170,Fase_escucha_sesion_10_96c297d824.pdf,1,pdf_text,need to improve permanent coordination among tourism ecosystem actors,"Necesidad de mejorar la coordinación permanente entre los diferentes actores del 
+ecosistema turístico."
+passage_bc96836b4f0295b4d44941a940618ad69eca5af5e8b78823d1503c3bac916e4d,doc_dd80e32ce341ff280b9559de0b7ffb114570ba69a40cd79cfe55d65c2e60cc23,group_dc6b1f57315a70f660d6336dd6dc9588d78803be0eea3459ba4a671b1e4e88fd,development,document,session-listenings:166,Fase_de_escucha_sesion_7_d597220bca.pdf,1,pdf_text,orders piling up at the same time limit response capacity due to insufficient labour,"Otro desafío importante es la coincidencia de múltiples pedidos en la misma fecha y horario, 
+situación que limita la capacidad de respuesta debido a la falta de mano de obra suficiente."
+passage_4ff105cbcc79f6dba7f25dd8bd229cb053bbd662f7300c9273607cf8516aca81,doc_7fed3b6f831952566d423124ed6a0a739faca778f92f26baa94bd1d01685fa1d,group_424b5c7e309ebc7cf917348126962e06f1a954fb203945bcb8c7f5b37029d5e5,development,document,contrast-sessions:21,Fase_de_escucha_sesion_12_Taller_de_contraste_b94ca90de8.pdf,4,pdf_text,unstable and limited road access,Infraestructura: Acceso vial inestable y limitado (trocha/barro).
+passage_7ff9284d14ba4d2ca136f1f2594902e1cc6095312b3a7ae95d1e907e7f80a34e,doc_082d09cb888fd4f273b80c7099e2582866c34d6be878d54103cec269d8d577e6,group_04b7862990b3f2e79ee6ee55839f6a2bc8b66c997165bf6515ce807b1c68abca,development,document,communication-materials:54,14_07_3_2025_PLAN_DE_COMUNICACIONES_W4_P_Colombia_20a6d072ab.pdf,4,pdf_text,lead entities coordinate and monitor execution of the communications plan,"Las Entidades Líderes de las redes son quienes definen la coordinación para llevar a 
+cabo el desarrollo de las acciones comunicativas, las responsabilidades y así mismo 
+el seguimiento interno de la ejecución del plan de comunicaciones."
+passage_6bbf10d8f1b3c4af9b5ea7d6cfb9299287717c1b4f33df4be163e9530518350e,doc_75b50f011d7d734931de44e54bc829cd67cbc59a1ac9b16764d71e28f869824d,group_81965264bd3dd6ad1e7a1d0f39d001d4cadd72df89d74dbbf9e61fcd0f52a359,development,document,protots:251,Customer_Journey_Map_Ruta_Turistica_El_Totumo_Encantado_b774fd0015.pdf,0,pdf_text,the pistolitas historical narrative has potential as a symbolic thread,Narrativa histórica (pistolitas): Potencial como hilo conductor simbólico
+passage_e13dab7fdc29a637be4f646e4dd79c112964c8c0c7aaee4d01cebea35759d8c5,doc_b7620f2e2fa1183b200ce2974b76794fe87f37f72dd5084fccfe96836fd8309e,group_66ad98412ccb8df803b2beb58920458575f0ddf2131773e18e8777e04c6429db,development,document,guides:29,cartilla_BPA_98d8f4f3da.pdf,31,pdf_text,triple-rinse empty pesticide containers and hand them to the Campolimpio representative,"• Hacemos el triple lavado de los envases de plaguicidas cuando están vacíos, además se perforan 
+sin destruir la etiqueta y se guardan en un sitio aparte y restringido hasta entregarlos al 
+representante de la empresa Campolimpio, que promueve esta actividad en el país."
+passage_87584817be1a70b3726cc5afa66871e7783713e458bb8de5b7c7638f3eceb40f,doc_4ddf9cb9571b17a3282404515180d8f73443ef1fffe71ff8ef2367f1ff4ff802,group_6f79a65b68496fa290470cf1d6e2ff87327cc84b5d7bb1527b0571d688ee6634,development,document,contrast-sessions:22,Ficha_de_registro_Contraste_Mesa_Agro_1e75df2482.pdf,3,pdf_text,the facilitation team committed to producing the final 2026 action plan including a governance model,"Por parte del equipo facilitador del espacio (Fundación Grupo Social y Fundación UNIBAN) se estableció el
+compromiso de generar el documento final del plan de acción de la Mesa Agroempresarial sostenible para el
+año 2026, incluyendo, además, un modelo de gobernanza en tanto recurso técnico-conceptual encaminado a
+fortalecer los procesos de sostenibilidad y autonomía dentro del territorio."
+passage_75b356b5fdce99e03137e488d83b8de31f9a9c415b030a61ccd28cf6a79bb58f,doc_0c12b4ed4500eb8fbc7ed5e3481c4c3aebc26f69352d3130790d07c7afe0f8fd,group_5cf9bf7cb666eb0b2f3c99208f8c9b154c1c10502787f6bc7ac85002cee5ee57,development,document,session-listenings:152,Ficha_de_registro_V_Alto_Rosario_12_de_marzo_docx_29977e0d1c.pdf,7,pdf_text,"implement training and technical assistance on pests, fertilization, drainage, pruning and weeds","Implementar procesos de capacitación y asistencia técnica enfocados en el mejoramiento de las prácticas 
+agrícolas, incluyendo el manejo de plagas y enfermedades (como fitoftora y moniliasis), fertilización de 
+suelos, drenaje, poda y control de malezas."
+passage_8bb970581bffd26184373d3d172bc3ea386b62b5040a5177f236cd3b755cca03,doc_72ee89231fe704d2c56aa66ce542b62a6327a6f0a8a38f2b1328fe4c23cd840c,group_de0b45a53e51970c4acf9c76e7aa336285152da84b89e5331264628bebc791e7,development,document,session-listenings:167,Fase_de_escucha_sesion_8_191f4c0107.pdf,3,pdf_text,proposes a space called Voces en movimiento to highlight women's collectives,"Como 
+oportunidad, se propone la creación de un espacio denominado “Voces en movimiento”, que 
+permita visibilizar colectivos de mujeres dentro del territorio."
+passage_9ba1fc5f9ed7ca8f8ce2e4472d6ca7e01cec2308a08ece40594d9d6d5f24aab0,doc_1faee3924bcf7db0ebd4ee86609fb52add015b072a9b635c2848090f0202c082,group_3757ad236372368e6c786aa69612ee0411ae293828c751d4465767896a2c91ad,development,document,protots:253,Sistema_de_Abastecimiento_de_Insumos_y_Materias_Primas_f266c41f29.pdf,1,pdf_text,optimised routes with geolocation are being designed and local transport rates negotiated,"Se están diseñando rutas 
+optimizadas con 
+herramientas de 
+geolocalización, 
+negociando tarifas con 
+transportistas locales y 
+explorando la adquisición 
+de un vehículo 
+comunitario."
+passage_49788694dd9ae9b05ec84d8bea526d24202f27e20c029c361b5aa98009a62935,doc_fb113627ead3d2d0101456087858dcd9d31f83d78107ee10949b6eef2a04b095,group_81a35bd6f3fe0edf2ece1f9defd9db15ad1817f4fd39f77ce8e4502f1dc87299,development,document,protots:268,Mesa_de_Articulacion_Turistica_de_Necocli_004bc5f32e.pdf,3,pdf_text,indicator (not yet measured): families and ventures improving incomes thanks to tourism,"Beneficio comunitario: número de familias y 
+emprendimientos que mejoran ingresos gracias al turismo."
+passage_0681969803f4e5184228898f913a6e3ca087df42a1fd6e3f0c3e1ea6fc69806f,doc_7aa3f020285935b6e4d00686d511421125c9a8778545bdadb3891a215d8ba441,group_05b980d4cb3447e34686ebad0f681144a2d974e539f388b7cb140a67ec4555a6,development,document,perceptions:82,Perfil_etnografico_Mesa_Agro_1_b010568422.pdf,1,pdf_text,figure out how to harmonize actions benefiting as many producers as possible given their breadth and diversity,"Comprender de qué manera se pueden
+armonizar acciones puntuales que
+beneficien e impacten positivamente a la
+mayor cantidad de productores y
+productoras como sea posible, teniendo en
+cuenta su amplitud y diversidad."
+passage_d1025598f045b4f8d4d5ee3939d0a8034fd067bba1a20ee3cccd4634d6c2d7dc,doc_399a909d3ebc5b58f3997ed863d84eab3d2984403727521b2a10e52f7dab15eb,group_c9ff8e122952f30fc3e1ebe7c7355888563b3ea4146b40156f6b73cfbdbe2074,held_out,document,session-listenings:163,Fase_de_escucha_sesion_4_d0bcf61b98.pdf,3,pdf_text,the community has the initiative to reactivate community tourism,La comunidad tiene la iniciativa para reactivar el proceso de turismo comunitario.
+passage_75739d0a5f7fdbe3c7306abf51f10f5111d9d42dbbdc8d3d08de31993de39d19,doc_bbddb3e5151d89fc82eaf1e2455b8600dcdeb3bde373ac64b27743d890c83c73,group_27ec0e7771dfe7cca2548c283637c8ed0b5682a631de546b878b148ce9d4bcb0,held_out,document,session-listenings:168,Fase_de_escucha_sesion_9_e145869717.pdf,2,pdf_text,no strategies defined to mitigate climate change,"No tienen definido 
+estrategias 
+que 
+mitiguen el cambio 
+climático."
+passage_b6ac8465c280ab61405d581a4782adbaff08fb13a9e40097e546a82932a68340,doc_830c8490a80df517b076fdffe077d243f23f855232f5248f4e1e250871872fd7,group_0f82e701d366019b53a54457d9ed4258a4d3c62ee04532d4a277c5ea5f18c335,development,document,session-listenings:155,Ficha_de_registro_Laboratorio_24_de_abril_docx_48a63bf601.pdf,3,pdf_text,"market acceptance exists but limits in marketing, scaling, formalisation and business networks restrict growth","En términos de mercado, existe una oportunidad clara dada la aceptación de los productos ofrecidos; sin 
+embargo, persisten limitaciones en comercialización, escalabilidad productiva, formalización y acceso a redes 
+de negocio, lo que restringe su crecimiento."
+passage_ac67418c177c8e51d268423ab9e6d201e4bb919252605e9ba33c8ff2e5b5e7a6,doc_84d0eba89e56f184483b0a2fb2a983bff5a5be864c218ce6da487e6692635dc1,group_8f21987b2567c50f714d880d12e5fbc8e8356ff7039ecc97e36c837cb6126ed5,development,document,protots:254,Promotoria_Tecnica_Veredal_edb0e21b91.pdf,2,pdf_text,technical assistance should increase producers' incomes so they perceive its economic value,"Asegurar que la asistencia técnica 
+incremente los ingresos de los 
+productores, de manera que perciban el 
+valor económico del acompañamiento."
+passage_56b785cc6b60ce27198c39aeed8513a957e878c0a55e64fe5d505bbb91cd45e1,doc_eb233e0f04ff488d43cd782d056c131a3c2707a16b905861cf5d2a552dedc44b,group_1c958af9f8735fa6a8da30989df5988cc7cdcf83ad57fb6165ba8c5f6fc43912,development,document,newsletters:40,Boletin_No_1_W4p_Colombia_presentacion_en_Antioquia_a97351de40.pdf,1,pdf_text,the programme aims to foster quality jobs for vulnerable women and youth and accelerate new business ideas,"se verán beneficiados por este programa que busca fomentar el empleo de calidad entre 
+mujeres y jóvenes vulnerables, acelerando la creación de nuevas ideas de negocio a través 
+de redes y plataformas de innovación"
+passage_443d9ea59eebf9a8ab82fc1f38fc94d76962ede04453409d442f12c839a4d467,doc_79521f8676e67a0611b77ed80c35eaf025bb0b0b5f88286a87d63770dbcb0721,group_84d265814e46091f94b631438d52edc8b5639a6242e1875f21dc21d7b12bd2ab,development,document,session-listenings:157,Fase_de_escucha_sesion_1_9760eff15a.pdf,0,pdf_text,implement a handbook or forms for records and traceability,"Se 
+debe 
+implementar una
+cartilla, 
+guía 
+o
+formatos 
+para
+hacer registros y
+trazabilidad 
+al
+proceso."
+passage_a5be55ece2913d5aa0e4a8cb78cdf54f138ffe3678bea74dcaa8719d9d91e167,doc_a4223162864e2109362d33716d3016cb40e2db65d0de763f621ebc270a9f627d,group_d9e782357f37a98a3baf1b5f694d77512df397488b81cc6182ab259af0c9fc19,development,document,guides:29,Anexo_29_informe_Relatoria_y_Resultados_Tejiendo_territorio_84637d9b9b.pdf,16,pdf_text,"by 2030 they aim to position Necoclí as a reference for community, cultural, nature, sun and beach tourism generating local benefits","Para el 2030 buscamos posicionar a Necoclí como un 
+referente en turismo comunitario, cultural, de naturaleza, sol y playa, 
+que genere beneficios económicos y sociales para la comunidad local, 
+mientras se preserva y valora el patrimonio natural y cultural del"
+passage_dac1b446e3c7342323faaff0bd64731a9c5fc1885aa4cfc3f8975cd759bad584,doc_333d7f37c2275290b142cbdf64db2d974d6c65a715b32c32df244078de353ed4,group_fd9a171bb94fd5885176ca05943d4e37bc53b7273c9d2a919a08aea0cfa642f5,held_out,document,events:3,uploads_2024_04_Presentacion_W4_P_CO_marzo_19_1_cobando_b27490260c.pdf,2,pdf_text,82% of Necoclí's population are victims,82% víctimas
+passage_be84db935ab38b79bb1a78cd96e01eca10d5958883f4217846dc42de511ba5f7,doc_66b0b1bac63e66c0e910c0212118ffbfd2207ff7d6a2798555f0ac52027e61b1,group_d7edd96b3e26c16fdea97e93c5101f30486525454468034bd8a474c812dcaccc,held_out,document,contrast-sessions:20,Ficha_de_registro_Contraste_Limoncito_68c95fd4db.pdf,1,pdf_text,validated idea: prioritize improving drains and canales as a non-negotiable condition,Priorizar el mejoramiento de drenajes y canales como condición no negociable.
+passage_95e01b5740d6ece218db16f74cc77c5bdeac84242446bc747c97495f38e00070,doc_324077119ae16e62be8c4ba07846baa628b4bb92bcdc7fab4917a2619edc5ed7,group_e55c834e0d6c307047f34a71a3c265e0f90f8fa1177ed0bd249c3c9eff1bd84e,held_out,document,protots:253,Sistema_de_abastecimiento_insumos_y_materiales_3a7933bf90.pdf,7,pdf_text,success indicator: 20-30% reduction in input and transport costs,"Reducción de Costos: Obtener una reducción de 20-30% en los costos de 
+insumos y transporte para los campesinos."
+passage_b97abb4384b971e94da7695dad27d03f5b828751b00ad62052fcab389cc54c1f,doc_0f11a5739ad6146f862a23bf7857c1c1e7bc1b476cb54a91a5cbd1c799a5ce97,group_f09a41b7b265e4f0ad53642e8488727dd19640a4e54cf3f5d9a803d9ddba7bbf,development,document,protots:251,Rutas_y_senderos_turisticos_a7b7877007.pdf,0,pdf_text,little integrated tourism supply that fails to use territorial resources or position Necoclí,"Poca oferta 
+integral que aproveche los recursos turísticos del territorio y 
+posicione a Necoclí en contextos regionales y nacionales."
+passage_7d8537945954f2a71b13889d9e1519fac1c0e0fcbcf27db97da4de61fb3238ee,doc_e9813040b4462f51b69d29a636476cd4ee3ae89fd7a42a55c80b3da95891f6fb,group_5db4b7a5159039ecf85c96d656bdc284127ca7fd443972d8fbbe9cbe00cdbaa0,development,document,events:27,Registro_fotografico_del_evento_gestion_del_conocimiento_W4_P_37a66614f7.pdf,0,pdf_text,the knowledge-management event had 6 screen banners,6 banner para la pantalla  
+passage_1af52ac33b03bbce05861293ffd4cf8c55f8addbf807c018f01b14f57a4f74f7,doc_e0b9750cdb16590baa86e1ea5873300597ef21cb420df9788658d7bfa9842106,group_c45eba23757c4f37eeeb09e2d4adf4f4612aec8d14747769af37ad1c9390274d,development,document,session-listenings:154,Ficha_de_registro_I_E_R_Las_Changas_docx_9d98543b25.pdf,2,pdf_text,"more tools in deal closing, marketing, accounting, pricing and processing would allow higher incomes, quality and production","En cuanto a los requerimientos o vacíos de conocimientos, manifiestan que el contar con mayores 
+herramientas para el cierre de negocios, la comercialización, la contabilidad,  el establecimiento de 
+precios y la transformación de los productos primarios les permitiría alcanzar mayores niveles de 
+ingresos, igualmente, refieren que, uno de los aspectos a fortalecer tiene que ver con la tecnificación de 
+las etapas del proceso productivo, a fin de alcanzar mayores niveles de calidad y producción."
+passage_315ced988c43096c7d223f03a43f282e6bdc93e9c467e3c16a4390614f2b547e,doc_1d24abcc3bb1314e1910d39566c6cc4cc018687deeb545a3993b708a019af206,group_76b4030ad97aaccf5a1e2d1741b97ab0ce2d8bc2036cf5dba6420ab00be6f1d4,development,document,communication-materials:56,Pendones_work4progress_compressed_127bea14cd.pdf,0,pdf_text,the livestock and agriculture association has 320 members and affiliates,320 socios y afiliados
+passage_5f8fa60484abc147edb1d7476655de032dd9b9e27f0a7c4881e564af330d8c4d,doc_00e4a42f49f303a1867642f860920be40a01f70b2033eb830d12601464f1644c,group_4c75680d25608a7c62f3eb79a977ce3245b8aa73b299470b582f315a129a1567,development,document,protots:250,Prototipo_vitrina_turistica_2_caaf9981e6.pdf,2,pdf_text,"challenge: make the platform generate real, sustainable sales rather than stay a mere information repository","Lograr que Necoclí Tiene Magia genere ventas 
+reales y sostenibles para los emprendedores 
+turísticos, evitando que se limite a ser un 
+repositorio de información."
+passage_0b558a5832f348d8f2c634bf18a1387b3e5cbbd9e7fb8d784123511962ae079d,doc_b8aa579379fbc5d8d96a74150be91f64068619ff1b15ef419a162b9510e07d61,group_ef7858a08c9737e0c28b84a6268cb958d47bfa4471f88a5652a36b80215cb8c9,development,document,guides:29,Anexo_36_Plan_de_accion_Red_1_cf2c59bcb3.pdf,18,pdf_text,implement monitoring and evaluation systems to measure tourism impact,"Implementar sistemas de monitoreo y evaluación para medir el
+impacto del turismo y tomar decisiones informadas."
+passage_68fd733d18cc9f1d1cd920ef8ee8fb42b93e2c9f13c28cc37a50dcbcf6155562,doc_4c797c036561990b579f40ba36b37166d5aa736e647950cf4dc2fdca7e987399,group_ea7e01eda9c7bd6365d60be44b80185a031713ed4e5fedc43bce9c955411f9a3,development,document,perceptions:82,Perfil_etnografico_Mesa_agro_2_76604fd63e.pdf,0,pdf_text,"guilds and associations of the agro-industrial sector seeking coordination, productive upgrading and market expansion","Miembros y representantes de diversos
+gremios y asociaciones vinculadas al sector
+agroindustrial del municipio de Necoclí,
+interesados en afianzar y dinamizar los
+procesos de articulación, cualificación
+productiva, adquisición de herramientas
+técnicas, fortalecimiento de los ejercicios de
+comercialización y ampliación de los
+mercados, promoviendo así el desarrollo
+económico local. "
+passage_db7440bde34b3eeff475660b52c651339465182e569506b5c2f5630c4d0249bd,doc_aecefa4269fecce5d9fb947a71b64e5136f9464f5f16b19bf8e886b93d0a6d6b,group_a03886edcb6ff298647f2cd5718dcd13e188d4744be548fc4d1230735bbfddfc,development,document,protots:258,Laboratorio_Impulsando_Oportunidades_f891f67cf2.pdf,2,pdf_text,consolidate a post-laboratory accompaniment model for youth to reduce dropout and support the leap to running businesses,"Consolidar un modelo de acompañamiento a 
+jóvenes post-laboratorio, que reduzca la 
+deserción y acompañe el salto de prototipo 
+básico a negocio en funcionamiento."
+passage_5520d8f18d993b2b5f590a4bc98391a0a610f9189da2a017dd55091fb4eff507,doc_ed08fea50aa403638d668c0ec56cd9fbb406413ea64b4deb149937f253fa3506,group_a6db02522ab2953872236383846fe2677d3ce461012462154ed4670886c50a36,development,document,protots:260,Red_Colaborativa_de_Turismo_288817092f.pdf,0,pdf_text,"tourism services and attractions are scattered and unconnected, weakening the destination","Los servicios y atractivos turísticos de Necoclí 
+están dispersos y poco conectados, cada 
+prestador turístico trabaja por su lado, lo que resta 
+fuerza al destino."
+passage_9ccfbf97636eb21ecd66d54ad5ad3ee296c073a28b459273ed19acd38464d474,doc_9c3d2a4c5fb263bc5928f9b2a9becbf68ca80695797e0611796ea41ec3615855,group_739d03b024de83e2c7b903190174e2e1e83cc3a7c0ee6ef96f7715023c97b2f0,development,document,session-listenings:5,uploads_2023_12_TALLER_PREPARACION_FASE_DE_ESCUCHA_W4_P_Colombia_fc2f791f7b.pdf,19,pdf_text,"goal: improve income generation, especially for women and youth in Necoclí, by implementing prototypes in agriculture and tourism","Mejorar la generación de ingresos, especialmente en las mujeres y jóvenes de Necoclí, a partir de la 
+implementación de prototipos en los sectores agropecuario y turismo."
+passage_3f158856cb5e90de2e4808b53bfb7ccc12b9439b469b7731212106ee9aa56389,record_64cb602b118ace0d6a6750870ad47a0dfedf6d4caced77b01dbecc4d18ce3a2e,group_569268cd115477b5ecf1877face5d9e8ac89564557cc5a9fc3da17c014550c80,held_out,listening_account,perceptions:25,,,retos,"Resources, a portfolio of services, digital marketing. Digital marketing, finance. Charging for services.","Recursos, portafolio de servicios, marketing digital Marketing digital, finanzas Cobrar los servicios"
+passage_652d10c6dc99346bf535e4415420e0de16415b7838e1b4462cc22e7ff09aaa1b,record_5d69566863c25d59f89442f690f233a4b9f3960afcba7d283eb27e11cdb51312,group_30dc4e0b6e41ebe07e69c3e5322b3ffba7ab1ac8820e08e64ee04ba2a3be0714,held_out,listening_account,perceptions:81,,,retos,Lacks solid tools to strengthen and make use of a network map that would expand opportunities to interact with potential customers and present the initiative. Has not significantly increased production because of limited financial resources and difficulties selling products at prices that would increase income.,"Carece de herramientas sólidas para el fortalecimiento y viabilización de un mapa de redes que le permita ampliar sus posibilidad de interacción y presentación de su iniciativa ante clientes potenciales. No ha logrado escalar sus niveles de producción de manera significativa debido la falta de recursos económicos, ya que ha encontrado dificultades a la hora de comercializar sus productos a precios que le permitan aumentar sus ingresos."
+passage_16707eb5ee0101dfd6e2945a7024de278028e2193b18dfd24dad0efdcee6e4ee,record_8d69609f491e8d9cfb6be8ade254ca5d4dab78d084d54ce0a4928b0c1acb2e93,group_93f8398cfb401ad2d885b402fb69780c65123b331d34ca3422b9a7fea1596d91,development,listening_account,perceptions:51,,,retos,"Cannot provide services in other municipalities, although there is demand. Customer service, accounting, logistics, finance, marketing and sales. Not having money for the project.","No tiene capacidad para prestar los servicios en otros municipios, aunque los solicitan Servicio al cliente, contabilidad, logística, finanzas, mercadeo y ventas No tener dinero para el proyecto"
+passage_1a52a3b57ecf02c5db5a5b68a21a46f413ce725596870c12d39e30638202ca20,record_d9aace71febd3521e3df054c6714e0087e480bdfedd2d49ec6cd8912e6b7a5a2,group_386701dbb2a973334f67e9ccbedf176def7e9b64bf3832869e5532a3621cbcc0,development,listening_account,perceptions:33,,,retos,"The large investment in advertising; improving brand positioning. Strategic planning, leadership, international tourist destinations, customer service, community processes, SEO positioning, costing tourism experiences, applying for and attracting international resources. Limited resources when starting the project; frequent copying of the brand.","La gran inversión en publicidad, mejorar el posicionamiento de la marca Planeación estratégica, liderazgo, destinos turísticos internacionales, servicio al clienteprocesos comunitarios, posicionamiento SEO, Costoe de experiencias turísticas, postulación y captación de recursos internacionales Escasés re cursos al iniciar el proyecto, mucho plagio de marca"
+passage_bf5acc1289a0ca28dccac65098e7b03dc6c13f9e861f63bdf1a193a58340a8f5,record_a2565189501d9f416dc0a4ce31f5b40600aac1cd02fd66a9fb2f0a4f958e719f,group_d4745c0de5aa37df48f57655db18097fc57bbe9da12767af2a0c8ed94c9476a0,development,listening_account,perceptions:20,,,retos,"Volume and commercialisation. Production facility. Marketing, production and administration. Expanding production and sales.","Volumen y comercialización Planta productiva Mercadeo, producción y administración Ampliar la producción y la venta"
+passage_22d814eacd5f36b7a26af5402d598c1e538c2f617efd347d2de70fd25ebb0b6b,record_048d5f255899118d2ca4992963429964e7535812aeab465279ebcc6d105c5386,group_cf5a357039411e76aa3055b83363a857faf8de993ee34224ce41e78cf595637c,held_out,listening_account,perceptions:27,,,retos,"None. Collective organisation, finance. Collective organisation.","Ninguna Asociatividad, finanzas Asociatividad"
+passage_405d52edc30ed77a42e08a5b902eebd5a403bc47505ba582ea1115ce2b615b04,record_99b169d736ccb60b91119b3b5822ed70f3baf0ba7c981b4d2782db9a1929b73f,group_231ab21c1d075282203f79103d3e2a3eba8b488983372d5ea6c68ad2ceefbea9,development,listening_account,perceptions:23,,,retos,"Low tourist numbers due to migration-related problems and the municipality's poor image. Tourist guiding, a business plan. Becoming known among tourists and the hotel sector.","Baja afluencia de turistas, debido a los problemas de migración y mala imagen del municipio Guianza turística, plan de negocios Darse a conocer entre turistas y sector hotelero"
+passage_77b3e7584ac362e539445debf73fb3b5f002b756efe9b6264ce3e0047ea73846,record_e48cb6c9e34d70e8c226138d974e3119236b86b3725b19d5bcf64fddb10f020f,group_c7386e2078ea88c74a14fbc74811504088acc69eefc96e9fbb820c9895746365,development,listening_account,perceptions:15,,,retos,"Difficulties include commercialisation because of the lack of an external warehouse, selling products at a fair price, limited working capital, connectivity for using new technologies in production processes, lack of municipal support described as centralisation and favouritism, and poor road access.","Sus dificultades radican en la dificultad de comercialización por falta de bodega externa, vender los productos a un precio justo, escasez de capital de trabajo, conectividad para el uso de nuevas tecnologías en procesos, falta de apoyo municipal evidenciada en centralismo y favoritismo, y el mal acceso de las vías."
+passage_4ad997de13646d61323c6f3141a4a2ddcd97621e5c1962c47b5aff2bdee3fabe,record_addb12aabb36fb996e5be86fe39217f7dc084bf8bd39b1a0339ee29aa8a77882,group_60a5f481018e225800882c3b322d0022756280bc90bf529bc6564cef17f5c7c6,held_out,listening_account,perceptions:79,,,retos,"Formalisation procedures tend to be complex, with requirements that are difficult to understand. Without support, an entrepreneur may give up. Still lacks a formal, up-to-date network map to expand commercialisation activities.","Los procesos de formalización suelen ser complejos y caracterizados por requerimientos de difícil comprensión, si no se cuenta con acompañamiento, el emprendedor puede llegar a desistir. Aún carece de un mapeo formal y actualizado de redes que le permitan ampliar sus ejercicios de comercialización."
+passage_230693b9990d447f7bd3b3e83fbba12f05c3e522a867d63d757140abbc35b84b,record_14c97db3df7f6992eb49e8ad797da7c352d8937ac47363a5a566e85fb5dab8f4,group_916e304fa7dd5c282d792340dcbd0e4b17c2b9316be2c6f464f1f4a274e409f9,development,listening_account,perceptions:40,,,retos,"Product prices fall sharply when production is high. Technical advice for crops. Technical advice, production processes, costs, sales. There was no money for planting and maintenance during the work.","El precio de los productos bajan mucho cuando hay gran productividad Asesoría técnica en los cultivos Asesoría técnica, procesos productivos, costos, ventas NO había dinero para la siembra y sostenimiento durante las labores"
+passage_2aa3fc55d47887a42296baf98902d7f7eb02cf00372357609e63eaaec48e0f08,record_04431d0a876a1aba73808523ad3a00ecf4527a5702e03d3dce5579bcf31978c1,group_c589bc2183d6ee6799d27032775fb86a1b286a7f58243129b917511c71713ab9,held_out,listening_account,perceptions:70,,,oportunidades,"Trademark registration, logo design and registering an exclusive garment.","Registro de marca, diseño del loga y registrar un prenda exclusiva."
+passage_1df638c1d9e3c01762f366f33e78495ffcee24911527fcbbf6ae8667f3da503e,record_b1a628603ddd68280c1e3ede7271278e8097c011357e88a7cbef9e172dce6c80,group_f4050a6dff22bcbd76522f531bf52290366bc77c8fae6f043a1566c2b981e33e,development,listening_account,perceptions:77,,,oportunidades,"They are interested and willing to participate in certification processes and acquire technical tools to improve crop quality for an export product. A main objective is to actively involve young people from the families in every stage of the production chain. They seek technical tools to improve crop health, pest control and soil preparation, and to expand and diversify commercialisation.","Cuentan con interés y disposición por participar en procesos de certificación y adquisición de herramientas técnicas para el mejoramiento del cultivo en términos de calidad para lograr un producto de exportación. Uno de sus principales objetivos es el Involucrar de manera activa a los y las jóvenes de los núcleos familiares en cada una de las etapas de la cadena productiva. Buscan adquirir herramientas técnicas para la cualificación de los procesos de sanidad, control de plagas y adecuación de suelos. Buscan ampliar y diversificar los procesos de comercialización del producto."
+passage_dcb9fb237d23cbb11ea33d9d78e5ca338710e5a3ec044965995d0a2e3c1b78ba,record_c7413fa3d65bd450c6a41ce8a0af5007145c2fa2d90532d8ce7e48598f413c86,group_2cbfbfe011c0e111210cc47ba72e9b039ea156df714cfb3a736abd699fa0c267,development,listening_account,perceptions:64,,,oportunidades,Use the good commercial location to improve the building and the business's appearance.,Aprovechar la buena ubucación comercial para mejorar la construcción y dar una mejor vista del negocio
+passage_38c90f6498418e2c8977e8a970b64b9a3121eff24583158774f5db75858957e2,record_f4c2d79fc130331956a3bd60b354c88f7b16374152735a98e0fd2f68f8206b5c,group_772179d23364b165168311112ad9144b8cb06cfd724464770e0997b54670a69d,development,listening_account,perceptions:26,,,oportunidades,A means of transport to sell directly.,Medio de transporte para vender de manera directa
+passage_a328db6c1786a6673e845cbe95df3cd864b0fa6e9a6f46eb9c8ce3c2ff789fa3,record_3028c130ad62e609beaba777f203fc5bc27323163c0efd7fc4e2673dd72625d8,group_227d4af2486736c1584d9440e09d3cdda5872ffc226b96dd0a4502445b589e3e,development,listening_account,perceptions:62,,,oportunidades,"Financial support, training and ongoing support.","Apoyo económica, capcitaciones y acompañamiento"
+passage_abf59894729d6c7c0301772778af33de0784125a1f9055a00b2ae89bd29a9c11,record_d68472c0c4dd1fe59d48eb5accd6f24befe753c0653b10a1471dc04fd04332bc,group_6d603623fbb9e8cb07ca3be307304dc61818a343cd6c2740aa6e6b1d0b7a817f,development,listening_account,perceptions:31,,,oportunidades,Financial strengthening and training.,Fortalecimiento económico y capacitación
+passage_4dfc4eb45888c140e770e016285ae55fe2eb981ffe08c83e160e48dc409cb8b1,record_939e422d5cf41e1ba0b32e7cfb47bba65fb7a704eaeec81cb8f1f712dc7ed814,group_df9945fd17b96207bf419317d1df92a52a4ec15b58f4b7477dd5f1e2ea1492c7,development,listening_account,perceptions:52,,,oportunidades,Financial resources and training.,Recuersos económicos y capacitaciones
+passage_cec0fcae57523f2c3709fe5c2ee374f81a8aa741cb1e34e5db425f11157a8b07,record_a6bba143ab207349af71ae6a051edbd2e9fbdf1b6bb3ebd7ef5864431fa22610,group_cb8178e069db53c695f21da7cf4ef008df75feca4c072fee514eb58af0070c62,development,listening_account,perceptions:72,,,oportunidades,"Financial support to improve stands and adapt sales points, including purchasing raw materials.","Apoyo económicos para mejorar estanes y adecuación de los puntos de ventas, cpn compra de materia prima."
+passage_c121bb383c5ac85d80f7d369c2df9de0e24a1de1fb67d676ddbdab88923cbb9a,record_d4356d0c881bc78a45d28fba9e4d8a6d8d0cbffc9f854d4344f9e44a85867983,group_20e8b8e43d167bed67f5f1326ba42a16dd05876d959a7e190abc877bd2f578a9,development,listening_account,perceptions:46,,,oportunidades,Financial support and ongoing support.,Apoyo económico y acompañamiento
+passage_d257784ab6b7a3cacd7b7f26bd7867921e03b9e0b5aeb6a357726b328ca08067,record_219fdd0d04052cb662454335bdef88d51a2b626e9d354b2b28491081d98e938d,group_476fefe492d3f627edec3f47e7911fb60190acc705557fd0a5f203fb51474593,development,listening_account,perceptions:30,,,oportunidades,Promoting the product.,Impulso del producto

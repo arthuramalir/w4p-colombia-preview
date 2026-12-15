@@ -1,0 +1,108 @@
+endpoint,record_id,record_name,field,value,metric_class,is_standardized_outcome
+evaluation-kpis,64,Stage Indicators S1 2024 Colombia,listening_all_entities,30,numeric measure (review definition),False
+evaluation-kpis,64,Stage Indicators S1 2024 Colombia,listening_activities,161,activity/input,False
+evaluation-kpis,91,Medición KPIS II trimestre 2025,listening_all_entities,0,numeric measure (review definition),False
+evaluation-kpis,91,Medición KPIS II trimestre 2025,cocreation_all_entities,15,numeric measure (review definition),False
+evaluation-kpis,91,Medición KPIS II trimestre 2025,cocreation_activities,29,activity/input,False
+evaluation-kpis,91,Medición KPIS II trimestre 2025,cocreation_generated_ideas,0,activity/input,False
+evaluation-kpis,91,Medición KPIS II trimestre 2025,prototyping_systemic_prototypes,4,output/stage progression,False
+evaluation-kpis,91,Medición KPIS II trimestre 2025,prototyping_enterprises_prototypes,2,output/stage progression,False
+evaluation-kpis,91,Medición KPIS II trimestre 2025,prototyping_started_enterprises,11,output/stage progression,False
+evaluation-kpis,145,Medición KPIS I trimestre 2025,listening_all_entities,0,numeric measure (review definition),False
+evaluation-kpis,145,Medición KPIS I trimestre 2025,cocreation_all_entities,10,numeric measure (review definition),False
+evaluation-kpis,145,Medición KPIS I trimestre 2025,cocreation_activities,3,activity/input,False
+evaluation-kpis,145,Medición KPIS I trimestre 2025,cocreation_generated_ideas,6,activity/input,False
+evaluation-kpis,146,Medición KPIS III trimestre 2025,prototyping_systemic_prototypes,0,output/stage progression,False
+evaluation-kpis,146,Medición KPIS III trimestre 2025,prototyping_enterprises_prototypes,0,output/stage progression,False
+evaluation-kpis,146,Medición KPIS III trimestre 2025,prototyping_started_enterprises,0,output/stage progression,False
+evaluation-kpis,148,KPI's W4P Red Interactuar trim 1-2025 ,prototyping_systemic_prototypes,-2,output/stage progression,False
+evaluation-kpis,148,KPI's W4P Red Interactuar trim 1-2025 ,prototyping_enterprises_prototypes,1,output/stage progression,False
+evaluation-kpis,148,KPI's W4P Red Interactuar trim 1-2025 ,prototyping_started_enterprises,26,output/stage progression,False
+evaluation-kpis,150,Trimestre III 2025-kpi's W4P Red Interactuar ,prototyping_systemic_prototypes,2,output/stage progression,False
+evaluation-kpis,150,Trimestre III 2025-kpi's W4P Red Interactuar ,prototyping_enterprises_prototypes,0,output/stage progression,False
+evaluation-kpis,150,Trimestre III 2025-kpi's W4P Red Interactuar ,prototyping_started_enterprises,63,output/stage progression,False
+evaluation-kpis,151,KPIs W4P Red Codespa trim 4   12 - 2025 ,prototyping_enterprises_prototypes,0,output/stage progression,False
+evaluation-kpis,151,KPIs W4P Red Codespa trim 4   12 - 2025 ,prototyping_started_enterprises,0,output/stage progression,False
+evaluation-kpis,165,KPIS W4P RED CONVIVENTIA Q1-2026,listening_all_entities,0,numeric measure (review definition),False
+evaluation-kpis,165,KPIS W4P RED CONVIVENTIA Q1-2026,listening_activities,11,activity/input,False
+evaluation-kpis,168,KPIS W4P Red Uniban Fundación Q1 - 2026,listening_all_entities,5,numeric measure (review definition),False
+evaluation-kpis,168,KPIS W4P Red Uniban Fundación Q1 - 2026,listening_activities,12,activity/input,False
+evaluation-kpis,169,KPIs RED CODESPA Q1 -2026,listening_activities,5,activity/input,False
+evaluation-kpis,178,KPIs RED CODESPA T2 -2026,listening_all_entities,6,numeric measure (review definition),False
+evaluation-kpis,178,KPIs RED CODESPA T2 -2026,listening_activities,6,activity/input,False
+evaluation-kpis,181,KPIS W4P Red Uniban Fundación Q2 - 2026,listening_all_entities,5,numeric measure (review definition),False
+evaluation-kpis,181,KPIS W4P Red Uniban Fundación Q2 - 2026,listening_activities,1,activity/input,False
+evaluation-kpis,181,KPIS W4P Red Uniban Fundación Q2 - 2026,cocreation_all_entities,5,numeric measure (review definition),False
+evaluation-kpis,181,KPIS W4P Red Uniban Fundación Q2 - 2026,cocreation_activities,3,activity/input,False
+evaluation-kpis,181,KPIS W4P Red Uniban Fundación Q2 - 2026,cocreation_generated_ideas,2,activity/input,False
+evaluation-kpis,183,KPIS W4P RED CONVIVENTIA Q2 - 2026,listening_all_entities,45,numeric measure (review definition),False
+evaluation-kpis,183,KPIS W4P RED CONVIVENTIA Q2 - 2026,listening_activities,13,activity/input,False
+evaluation-kpis,199,KPIS W4P Red Uniban Fundacion Q3 - 2026,cocreation_all_entities,8,numeric measure (review definition),False
+evaluation-kpis,199,KPIS W4P Red Uniban Fundacion Q3 - 2026,cocreation_activities,4,activity/input,False
+evaluation-kpis,199,KPIS W4P Red Uniban Fundacion Q3 - 2026,cocreation_generated_ideas,5,activity/input,False
+evaluator-kpi-term-briefings,47,Medición KPIS I trimestre 2025,coordination_meetings_between_network_actors,10,numeric measure (review definition),False
+evaluator-kpi-term-briefings,47,Medición KPIS I trimestre 2025,coordination_meetings_between_networks,8,numeric measure (review definition),False
+evaluator-kpi-term-briefings,47,Medición KPIS I trimestre 2025,coordination_meetings_between_countries,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,47,Medición KPIS I trimestre 2025,communication_newsletter_published,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,47,Medición KPIS I trimestre 2025,communication_events,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,47,Medición KPIS I trimestre 2025,communication_third_party_events_participations,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,47,Medición KPIS I trimestre 2025,communication_actions,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,47,Medición KPIS I trimestre 2025,evolutive_evaluation_strategy_modifications,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,47,Medición KPIS I trimestre 2025,evolutive_evaluation_identified_and_solved_threats,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,47,Medición KPIS I trimestre 2025,evolutive_evaluation_collab_opportunities,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,48,Medición KPIS II trimestre 2025,coordination_meetings_between_network_actors,8,numeric measure (review definition),False
+evaluator-kpi-term-briefings,48,Medición KPIS II trimestre 2025,coordination_meetings_between_networks,12,numeric measure (review definition),False
+evaluator-kpi-term-briefings,48,Medición KPIS II trimestre 2025,coordination_meetings_between_countries,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,48,Medición KPIS II trimestre 2025,communication_newsletter_published,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,48,Medición KPIS II trimestre 2025,communication_events,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,48,Medición KPIS II trimestre 2025,communication_third_party_events_participations,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,48,Medición KPIS II trimestre 2025,evolutive_evaluation_strategy_modifications,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,48,Medición KPIS II trimestre 2025,evolutive_evaluation_identified_and_solved_threats,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,48,Medición KPIS II trimestre 2025,evolutive_evaluation_collab_opportunities,7,numeric measure (review definition),False
+evaluator-kpi-term-briefings,49,Medición KPIS III trimestre 2025,coordination_meetings_between_network_actors,9,numeric measure (review definition),False
+evaluator-kpi-term-briefings,49,Medición KPIS III trimestre 2025,coordination_meetings_between_networks,10,numeric measure (review definition),False
+evaluator-kpi-term-briefings,49,Medición KPIS III trimestre 2025,coordination_meetings_between_countries,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,49,Medición KPIS III trimestre 2025,communication_newsletter_published,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,49,Medición KPIS III trimestre 2025,communication_events,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,49,Medición KPIS III trimestre 2025,communication_third_party_events_participations,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,49,Medición KPIS III trimestre 2025,communication_actions,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,49,Medición KPIS III trimestre 2025,evolutive_evaluation_strategy_modifications,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,49,Medición KPIS III trimestre 2025,evolutive_evaluation_identified_and_solved_threats,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,49,Medición KPIS III trimestre 2025,evolutive_evaluation_collab_opportunities,5,numeric measure (review definition),False
+evaluator-kpi-term-briefings,50,Medición KPIS IV trimestre 2025,coordination_meetings_between_network_actors,10,numeric measure (review definition),False
+evaluator-kpi-term-briefings,50,Medición KPIS IV trimestre 2025,coordination_meetings_between_networks,8,numeric measure (review definition),False
+evaluator-kpi-term-briefings,50,Medición KPIS IV trimestre 2025,coordination_meetings_between_countries,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,50,Medición KPIS IV trimestre 2025,communication_newsletter_published,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,50,Medición KPIS IV trimestre 2025,communication_events,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,50,Medición KPIS IV trimestre 2025,communication_third_party_events_participations,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,50,Medición KPIS IV trimestre 2025,communication_actions,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,50,Medición KPIS IV trimestre 2025,evolutive_evaluation_strategy_modifications,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,50,Medición KPIS IV trimestre 2025,evolutive_evaluation_identified_and_solved_threats,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,50,Medición KPIS IV trimestre 2025,evolutive_evaluation_collab_opportunities,3,numeric measure (review definition),False
+evaluator-kpi-term-briefings,52,KPI's W4P- Red Interactuar trim 1-2025,coordination_meetings_between_network_actors,8,numeric measure (review definition),False
+evaluator-kpi-term-briefings,52,KPI's W4P- Red Interactuar trim 1-2025,coordination_meetings_between_networks,8,numeric measure (review definition),False
+evaluator-kpi-term-briefings,52,KPI's W4P- Red Interactuar trim 1-2025,communication_events,2,numeric measure (review definition),False
+evaluator-kpi-term-briefings,52,KPI's W4P- Red Interactuar trim 1-2025,communication_third_party_events_participations,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,52,KPI's W4P- Red Interactuar trim 1-2025,evolutive_evaluation_identified_and_solved_threats,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,52,KPI's W4P- Red Interactuar trim 1-2025,evolutive_evaluation_collab_opportunities,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,53,Kpi's W4P Red Interactuar trim 2-2025,coordination_meetings_between_network_actors,7,numeric measure (review definition),False
+evaluator-kpi-term-briefings,53,Kpi's W4P Red Interactuar trim 2-2025,coordination_meetings_between_networks,12,numeric measure (review definition),False
+evaluator-kpi-term-briefings,53,Kpi's W4P Red Interactuar trim 2-2025,coordination_meetings_between_countries,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,53,Kpi's W4P Red Interactuar trim 2-2025,communication_events,2,numeric measure (review definition),False
+evaluator-kpi-term-briefings,53,Kpi's W4P Red Interactuar trim 2-2025,communication_third_party_events_participations,0,numeric measure (review definition),False
+evaluator-kpi-term-briefings,53,Kpi's W4P Red Interactuar trim 2-2025,evolutive_evaluation_collab_opportunities,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,54,Kpi's W4P Red Interactuar Trim III - 2025,coordination_meetings_between_network_actors,13,numeric measure (review definition),False
+evaluator-kpi-term-briefings,54,Kpi's W4P Red Interactuar Trim III - 2025,coordination_meetings_between_networks,8,numeric measure (review definition),False
+evaluator-kpi-term-briefings,54,Kpi's W4P Red Interactuar Trim III - 2025,coordination_meetings_between_countries,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,54,Kpi's W4P Red Interactuar Trim III - 2025,communication_events,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,54,Kpi's W4P Red Interactuar Trim III - 2025,communication_third_party_events_participations,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,54,Kpi's W4P Red Interactuar Trim III - 2025,evolutive_evaluation_identified_and_solved_threats,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,54,Kpi's W4P Red Interactuar Trim III - 2025,evolutive_evaluation_collab_opportunities,4,numeric measure (review definition),False
+evaluator-kpi-term-briefings,55, Kpi's W4P Red Interactuar Trimestre IV - 2025,coordination_meetings_between_network_actors,10,numeric measure (review definition),False
+evaluator-kpi-term-briefings,55, Kpi's W4P Red Interactuar Trimestre IV - 2025,coordination_meetings_between_networks,8,numeric measure (review definition),False
+evaluator-kpi-term-briefings,55, Kpi's W4P Red Interactuar Trimestre IV - 2025,coordination_meetings_between_countries,3,numeric measure (review definition),False
+evaluator-kpi-term-briefings,55, Kpi's W4P Red Interactuar Trimestre IV - 2025,communication_newsletter_published,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,55, Kpi's W4P Red Interactuar Trimestre IV - 2025,communication_events,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,55, Kpi's W4P Red Interactuar Trimestre IV - 2025,communication_third_party_events_participations,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,55, Kpi's W4P Red Interactuar Trimestre IV - 2025,evolutive_evaluation_identified_and_solved_threats,1,numeric measure (review definition),False
+evaluator-kpi-term-briefings,55, Kpi's W4P Red Interactuar Trimestre IV - 2025,evolutive_evaluation_collab_opportunities,2,numeric measure (review definition),False

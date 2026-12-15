@@ -1,0 +1,91 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "w4p_windtunnel/decision_output.schema.json",
+  "title": "DecisionOutput (L3)",
+  "description": "Illustrative decision object contract: envelopes, decision hinges, measurement options (the legacy value_of_information field is not EVPI/EVSI unless separately computed), storylines, early warning. Current example values are placeholders, not engine output. Forbidden by guardrails (§8): ROI-per-zone, job-count forecasts, impact multiples.",
+  "type": "object",
+  "required": ["run_set_id", "input_hash", "parameter_registry_version", "skeleton_version", "envelopes", "decision_hinges", "value_of_information", "storylines", "early_warning", "warnings"],
+  "additionalProperties": false,
+  "properties": {
+    "run_set_id": {"type": "string", "pattern": "^run_[0-9]{4}$"},
+    "input_hash": {"type": "string"},
+    "parameter_registry_version": {"type": "integer", "minimum": 1},
+    "parameter_registry_hash": {"type": "string"},
+    "skeleton_version": {"type": "string"},
+    "envelopes": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["objective_id", "p10", "p50", "p90", "verdict"],
+        "additionalProperties": false,
+        "properties": {
+          "objective_id": {"type": "string", "pattern": "^obj_[a-z0-9_]+$"},
+          "p10": {"type": "number"},
+          "p50": {"type": "number"},
+          "p90": {"type": "number"},
+          "baseline_delta_p50": {"type": "string", "description": "human-readable delta vs baseline, e.g. '+0.08'"},
+          "verdict": {
+            "enum": ["robust_improvement", "robust_no_change", "robust_deterioration",
+                     "contingent", "indistinguishable", "artifact"]
+          }
+        }
+      }
+    },
+    "decision_hinges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["parameter_id", "swing", "status"],
+        "additionalProperties": false,
+        "properties": {
+          "parameter_id": {"type": "string"},
+          "swing": {"type": "string", "description": "what flips if this parameter moves"},
+          "status": {"enum": ["calibrated", "free", "assumed"]}
+        }
+      }
+    },
+    "value_of_information": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["unknown", "cheap_test", "test_cost_cop", "resolves"],
+        "additionalProperties": false,
+        "properties": {
+          "unknown": {"type": "string", "description": "uncertainty the proposed measurement may inform; not necessarily resolve"},
+          "cheap_test": {"type": "string"},
+          "test_cost_cop": {"type": "number", "minimum": 0, "description": "illustrative or sourced cost estimate; not a VOI calculation"},
+          "resolves": {"type": "string", "description": "decision question the measurement may inform; avoid implying that uncertainty is fully resolved"}
+        }
+      }
+    },
+    "storylines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "frequency_in_ensemble", "causal_chain", "early_signal"],
+        "additionalProperties": false,
+        "properties": {
+          "name": {"type": "string"},
+          "frequency_in_ensemble": {"type": "string", "pattern": "^[0-9]+%$"},
+          "causal_chain": {"type": "string"},
+          "early_signal": {"type": "string"}
+        }
+      }
+    },
+    "early_warning": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["signal", "tipping_point_detection_auc", "lead_quarters"],
+        "additionalProperties": false,
+        "properties": {
+          "signal": {"type": "string"},
+          "tipping_point_detection_auc": {"type": "number", "minimum": 0.5, "maximum": 1},
+          "lead_quarters": {"type": "integer", "minimum": 0}
+        }
+      }
+    },
+    "warnings": {"type": "array", "items": {"type": "string"}}
+  }
+}

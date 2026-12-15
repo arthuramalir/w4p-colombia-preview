@@ -1,0 +1,624 @@
+Id,Label,node_type,node_kind,is_observed,is_inferred,degree,betweenness
+cocreation_session:22,Mesa Co-Creación Agro Reto: Fuentes de Financiación,cocreation_session,source_node,True,False,1.0,0.0
+cocreation_session:23,Mesa Co-Creación Agro Reto: Procesos técnicos y tecnológicos,cocreation_session,source_node,True,False,1.0,0.0
+cocreation_session:24,Mesa Co-Creación Turismo Reto: Infraestructura,cocreation_session,source_node,True,False,1.0,0.0
+cocreation_session:25,Mesa Co-Creación Turismo Reto: Mercadeo y comercialización,cocreation_session,source_node,True,False,1.0,0.0
+cocreation_session:26,Mesa Co-Creación Turismo Reto: Apoyo institucional y trabajo colectivo,cocreation_session,source_node,True,False,1.0,0.0
+cocreation_session:27,Mesa Co-Creación Turismo Reto: Capacitación,cocreation_session,source_node,True,False,1.0,0.0
+cocreation_session:28,Grupo Focal Comunitario 1. Ruta 1. Agropecuario Agroindustria,cocreation_session,source_node,True,False,1.0,0.0
+cocreation_session:29,Grupo Focal Comunitario 2. Ruta 1. Agropecuario Agroindustria,cocreation_session,source_node,True,False,1.0,0.0
+cocreation_session:30,Grupo Focal Comunitario 3. Ruta 2 Agropecuario Agroindustria Turismo,cocreation_session,source_node,True,False,1.0,0.0
+cocreation_session:31,Grupo Focal Comunitario 4. Ruta 2 Agropecuario Agroindustria Turismo,cocreation_session,source_node,True,False,1.0,0.0
+cocreation_session:32,Grupo Focal Comunitario 5. Asociaciones,cocreation_session,source_node,True,False,1.0,0.0
+cocreation_session:33,Grupo Focal Comunitario 6. Jóvenes urbanos Agropecuario Agroindustria Turismo,cocreation_session,source_node,True,False,1.0,0.0
+communication_material:54,Plan de comunicaciones Work4Progress Colombia 2024-2025,communication_material,source_node,True,False,1.0,0.0
+communication_material:55,Key visual de Work4Progress Colombia,communication_material,source_node,True,False,1.0,0.0
+communication_material:56,Pendones  del evento Conexiones que transforman,communication_material,source_node,True,False,1.0,0.0
+communication_material:57,Video Work4Progress 2024,communication_material,source_node,True,False,1.0,0.0
+communication_material:58,Video Work4Progress 2025,communication_material,source_node,True,False,1.0,0.0
+communication_material:59,Laboratorio de oportunidades_jóvenes,communication_material,source_node,True,False,1.0,0.0
+communication_material:60,laboratorio de oportunidades_mujeres,communication_material,source_node,True,False,1.0,0.0
+communication_material:61,Qué significa asociarse,communication_material,source_node,True,False,1.0,0.0
+communication_material:62,Testimonio Imbana Arte,communication_material,source_node,True,False,1.0,0.0
+communication_material:63,Testimonio Asitapur,communication_material,source_node,True,False,1.0,0.0
+communication_material:64,Testimonio Colectivo Necoclí Joven,communication_material,source_node,True,False,1.0,0.0
+communication_material:65,Testimonio Mateo Burgos,communication_material,source_node,True,False,1.0,0.0
+communication_material:66,Tetimonio Necofrut,communication_material,source_node,True,False,1.0,0.0
+communication_material:67,Testimonio Lácteos del Campo,communication_material,source_node,True,False,1.0,0.0
+contrast_session:18,Sesión constraste,contrast_session,source_node,True,False,1.0,0.0
+contrast_session:19,Jornada de Contraste - Mesa económica Plataforma W4P,contrast_session,source_node,True,False,1.0,0.0
+contrast_session:20,"Jornada de Contraste, V. Limoncito, Agroinnova-Necoclí",contrast_session,source_node,True,False,1.0,0.0
+contrast_session:21,Sesión de contraste W4P Necocli fase 2,contrast_session,source_node,True,False,1.0,0.0
+contrast_session:22,"Jornada de contraste, Mesa Agroempresarial Sostenible, Agroinnova-Necoclí",contrast_session,source_node,True,False,1.0,0.0
+event:27,Evento: ¨Conexiones que transforman¨ en Medellín,event,source_node,True,False,1.0,0.0
+event:28,"Evento de cierre Work4Progress: Feria Agroturística, tejiendo conexiones entre el campo y el turismo.",event,source_node,True,False,1.0,0.0
+event:29,Evento clausura prototipo Laboratorio de Oportunidades -jóvenes,event,source_node,True,False,1.0,0.0
+event:3,"Evento : ""INNOVACIÓN SOCIAL PARA EL EMPRENDIMIENTO Y EL EMPLEO"" Medellín, 19 y 20 de marzo de 2024",event,source_node,True,False,1.0,0.0
+event:30,Evento clausura del Laboratorio de Oportunidades -mujeres,event,source_node,True,False,1.0,0.0
+event:31,Evento clausura de la Escuela Agroempresarial Sostenible,event,source_node,True,False,1.0,0.0
+event:40,Encuentro de las redes _Cocreación,event,source_node,True,False,1.0,0.0
+event:42,Mercado Campesino de la Alcaldía de Necoclí,event,source_node,True,False,1.0,0.0
+event:43,Socialización de la segunda convocatoria #Work4Progress,event,source_node,True,False,1.0,0.0
+event:44,Micro_rueda de negocios,event,source_node,True,False,1.0,0.0
+external_entity:51,Secretaría de agricultura y medio ambiente de Necoclí SAMA,external_entity,source_node,True,False,4.0,0.0001195161182032192
+external_entity:52,"Secretaría de Turismo, Productividad y Desarrollo Económico",external_entity,source_node,True,False,4.0,0.00017517327045462176
+external_entity:53,"SENA- Complejo Tecnológico Agroindustrial, Pecuario y Turístico",external_entity,source_node,True,False,8.0,0.0005289288054651913
+external_entity:54,Cesde – Educación para el trabajo y el desarrollo humano,external_entity,source_node,True,False,3.0,5.926012364058133e-05
+external_entity:55,Caja de compensación Familiar Comfenalco Antioquia,external_entity,source_node,True,False,5.0,0.00035533853693706536
+external_entity:56,Caja de compensación familiar de Antioquia - Comfama,external_entity,source_node,True,False,8.0,0.0006950971387090007
+external_entity:57,Corporación Mundial de la Mujer-De Mis Manos,external_entity,source_node,True,False,4.0,0.0001270524651352449
+external_entity:6,"Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.",external_entity,source_node,True,False,1.0,0.0
+external_entity:61,Universidad de Antioquia,external_entity,source_node,True,False,2.0,2.4698483570621395e-05
+external_entity:62,Cámara de Comercio de Urabá,external_entity,source_node,True,False,2.0,2.2599181857503925e-05
+external_entity:63,Asohofrucol Urabá,external_entity,source_node,True,False,3.0,8.170816751720189e-05
+external_entity:64,Comité de ganaderos de Necoclí,external_entity,source_node,True,False,2.0,2.3180557766307372e-05
+external_entity:65,Cooperativa Integral Agropecuaria De Ganaderos Técnicos Y Profesionales De Urabá Norte - ATUN,external_entity,source_node,True,False,2.0,2.346385161807615e-05
+external_entity:66,Corporación Fomentamos,external_entity,source_node,True,False,2.0,2.6718770330383213e-05
+external_entity:67,Corporación de Desarrollo y Paz de Córdoba y Urabá - Cordupaz,external_entity,source_node,True,False,3.0,0.00010817019535202033
+external_entity:68,Banco Agrario,external_entity,source_node,True,False,2.0,2.3737336226399593e-05
+external_entity:69,Asociación de Empresarios Turísticos y Comerciantes de Necoclí Asotunec,external_entity,source_node,True,False,6.0,0.00021970819817918228
+external_entity:70,"CRIIE - Centro Regional de Investigación, Innovación y Emprendimiento",external_entity,source_node,True,False,3.0,8.855715737613107e-05
+external_entity:71,Fundación CFA - Cooperativa Financiera de Antioquia.,external_entity,source_node,True,False,2.0,2.7354804688606787e-05
+external_entity:72,Corporación Turística Urabá Darién Caribe,external_entity,source_node,True,False,3.0,8.063830913033497e-05
+external_entity:73,Fundación Bancolombia - Bancolombia,external_entity,source_node,True,False,2.0,2.7305738506917397e-05
+external_entity:74,Federación Nacional de Comerciantes en la zona de Urabá - Fenalco,external_entity,source_node,True,False,2.0,2.2240744682870212e-05
+external_entity:75,Cotumar - Asociación Agropecuaria y de Turismo Rural,external_entity,source_node,True,False,4.0,0.00021603055503460476
+external_entity:76,Corporación Solo-Arte Uraba,external_entity,source_node,True,False,4.0,0.00016719084480916355
+external_entity:77,Corporación Cultural Totumo Encantado,external_entity,source_node,True,False,3.0,7.650889160299786e-05
+external_entity:78,Asociación Agrícola y Pecuaria Torres y Amigos - Asitapur,external_entity,source_node,True,False,4.0,0.00013655323291025467
+external_entity:79,Asociación Agropecuaria Ecológica Sostenible Cativo ECOSOSTENIBLE CATIVO,external_entity,source_node,True,False,4.0,0.00013655323291025467
+external_entity:80,Asociación de Campesinos Cosechas de Paz ACAMCOPAZ,external_entity,source_node,True,False,2.0,6.009130460977306e-05
+external_entity:81,Asociación Agropecuaria y Lechera de Necoclí ASOALNEC,external_entity,source_node,True,False,5.0,0.00022383736376542767
+external_entity:82,Corporación Necoclí Tiene Magia,external_entity,source_node,True,False,4.0,0.00016719084480916355
+external_entity:83,Asociación De Productores Cacao Del Municipio De Necoclí Asoprone,external_entity,source_node,True,False,4.0,0.00019729057156679593
+external_entity:85,Colectivo Necoclí Joven,external_entity,source_node,True,False,2.0,2.3101837690377867e-05
+external_entity:86,Catifrut,external_entity,source_node,True,False,3.0,7.662281028586895e-05
+external_entity:87,Consejo municipal de Desarrollo rural - CMDR,external_entity,source_node,True,False,1.0,0.0
+external_entity:88,Fedecacao - Urabà,external_entity,source_node,True,False,1.0,0.0
+external_entity:89,Programa Antójate Antioquia_Gobernación de Antioquia,external_entity,source_node,True,False,1.0,0.0
+external_entity:90,Secretaría de Agricultura y Desarrollo Rural de Antioquia,external_entity,source_node,True,False,2.0,2.2848806512914015e-05
+external_entity:92,Empresa Pulmóvil S.A.S,external_entity,source_node,True,False,3.0,0.00010469307537408101
+external_entity:93,Colectivo Necoclí Joven,external_entity,source_node,True,False,3.0,8.035768088144612e-05
+external_entity:94,Catifrut,external_entity,source_node,True,False,2.0,2.3322147671130954e-05
+external_entity:95,Gobernación de Antioquia - Programa Antójate de Antioquia,external_entity,source_node,True,False,2.0,2.2240744682870212e-05
+guide:29,Prototipo Agroempresarial - Necoclí,guide,source_node,True,False,1.0,0.0
+kpi_briefing:47,Medición KPIS I trimestre 2025,kpi_briefing,source_node,True,False,1.0,0.0
+kpi_briefing:48,Medición KPIS II trimestre 2025,kpi_briefing,source_node,True,False,1.0,0.0
+kpi_briefing:49,Medición KPIS III trimestre 2025,kpi_briefing,source_node,True,False,1.0,0.0
+kpi_briefing:50,Medición KPIS IV trimestre 2025,kpi_briefing,source_node,True,False,1.0,0.0
+kpi_briefing:52,KPI's W4P- Red Interactuar trim 1-2025,kpi_briefing,source_node,True,False,1.0,0.0
+kpi_briefing:53,Kpi's W4P Red Interactuar trim 2-2025,kpi_briefing,source_node,True,False,1.0,0.0
+kpi_briefing:54,Kpi's W4P Red Interactuar Trim III - 2025,kpi_briefing,source_node,True,False,1.0,0.0
+kpi_briefing:55,Kpi's W4P Red Interactuar Trimestre IV - 2025,kpi_briefing,source_node,True,False,1.0,0.0
+kpi_period:145,Medición KPIS I trimestre 2025,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:146,Medición KPIS III trimestre 2025,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:148,KPI's W4P Red Interactuar trim 1-2025,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:149,kpi's w4p Red Interactuar trim 2-2025,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:150,Trimestre III 2025-kpi's W4P Red Interactuar,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:151,KPIs W4P Red Codespa trim 4   12 - 2025,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:152,Trimestre IV 2025 -KPI's W4P Red Interactuar,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:165,KPIS W4P RED CONVIVENTIA Q1-2026,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:167,167,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:168,KPIS W4P Red Uniban Fundación Q1 - 2026,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:169,KPIs RED CODESPA Q1 -2026,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:178,KPIs RED CODESPA T2 -2026,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:181,KPIS W4P Red Uniban Fundación Q2 - 2026,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:183,KPIS W4P RED CONVIVENTIA Q2 - 2026,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:199,KPIS W4P Red Uniban Fundacion Q3 - 2026,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:64,Stage Indicators S1 2024 Colombia,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:91,Medición KPIS II trimestre 2025,kpi_period,source_node,True,False,1.0,0.0
+listening_session:100,Entrevista a KELLY MENDOSA SUAREZ,listening_session,source_node,True,False,1.0,0.0
+listening_session:101,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,1.0,0.0
+listening_session:102,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:103,Entrevista a ALEJANDRINA SANTACRUZ MONTOYA,listening_session,source_node,True,False,1.0,0.0
+listening_session:104,Entrevista NEIDER CHANTACA POLO,listening_session,source_node,True,False,1.0,0.0
+listening_session:105,Entrevista a EBELI YESENIA MONTOYA TORRES,listening_session,source_node,True,False,1.0,0.0
+listening_session:106,Grupo Focal Necoclí,listening_session,source_node,True,False,1.0,0.0
+listening_session:107,Grupo Focal Comunitario 2. Ruta 1,listening_session,source_node,True,False,1.0,0.0
+listening_session:108,Grupo Focal Comunitario 3. Ruta 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:109,Grupo Focal Comunitario 4. Ruta 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:110,Grupo Focal Comunitario 5. Asociaciones,listening_session,source_node,True,False,1.0,0.0
+listening_session:111,Grupo Focal Comunitario 6. Jóvenes urbanos,listening_session,source_node,True,False,1.0,0.0
+listening_session:112,Devolución Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:113,Devolución Codespa El Hoyito,listening_session,source_node,True,False,1.0,0.0
+listening_session:114,Devolución Marimonda,listening_session,source_node,True,False,1.0,0.0
+listening_session:115,Devolución El Cativo,listening_session,source_node,True,False,1.0,0.0
+listening_session:116,Devolución Resguardo El Volao,listening_session,source_node,True,False,1.0,0.0
+listening_session:117,Devolución Asociaciones,listening_session,source_node,True,False,1.0,0.0
+listening_session:151,"Jornada de escucha V. Limoncito, Agroinnova-Necoclí",listening_session,source_node,True,False,1.0,0.0
+listening_session:152,"Jornada de escucha, V. Alto Rosario, Agroinnova-Necoclí",listening_session,source_node,True,False,1.0,0.0
+listening_session:153,"Jornada de escucha, Mesa Agroempresarial Sostenible, Agroinnova-Necoclí.",listening_session,source_node,True,False,1.0,0.0
+listening_session:154,"Jornada de escucha, I.E.R Las Changas, Agroinnova-Necoclí",listening_session,source_node,True,False,1.0,0.0
+listening_session:155,"Jornada de escucha, Laboratorio Impulsando oportunidades, Agroinnova-Necoclí.",listening_session,source_node,True,False,1.0,0.0
+listening_session:156,Compilado final Fase de Escucha-Agroinnova Necoclí.,listening_session,source_node,True,False,1.0,0.0
+listening_session:157,Sesión escucha 1 W4P Fase 2 Necoclí,listening_session,source_node,True,False,1.0,0.0
+listening_session:161,Sesión escucha 2 W4P Necocli fase 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:162,Sesión escucha 3 W4P Necoclí fase 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:163,Sesión escucha 4 W4P Necoclí fase 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:164,Sesión escucha 5 W4P fase 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:165,Sesión escucha 6 W4P Necoclí fase 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:166,Sesión escucha 7 W4P Necoclí fase 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:167,Sesión escucha 8 Fase W4P Necoclí fase 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:168,Sesión escucha 9 W4P Necoclí fase 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:169,Sesión escucha 11 W4P Necoclí Fase 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:170,Sesion escucha 10 W4P Necoclí fase 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:172,Informe consolidado Fase Escucha W4P Necocli Fase 2,listening_session,source_node,True,False,1.0,0.0
+listening_session:175,Informe consolidado Fase Escucha W4P Cartagena,listening_session,source_node,True,False,1.0,0.0
+listening_session:5,Taller preparación fase de escucha W4P Colombia,listening_session,source_node,True,False,1.0,0.0
+listening_session:55,Entrevista Individual - Asotriamor,listening_session,source_node,True,False,1.0,0.0
+listening_session:56,Entrevista CORPORACIÓN SOLOARTE URABÁ,listening_session,source_node,True,False,1.0,0.0
+listening_session:57,Entrevista IST ENLACES DARIÉN SAS,listening_session,source_node,True,False,1.0,0.0
+listening_session:58,Entrevista ASITAPUR,listening_session,source_node,True,False,1.0,0.0
+listening_session:59,Entrevista Agencia de Turismo Mi Huella en el Planeta,listening_session,source_node,True,False,1.0,0.0
+listening_session:60,Entrevista NECOTUR,listening_session,source_node,True,False,1.0,0.0
+listening_session:61,Entrevista YOCOTOURS,listening_session,source_node,True,False,1.0,0.0
+listening_session:62,Entrevista Asociación de Pezca Pez Dorado,listening_session,source_node,True,False,1.0,0.0
+listening_session:63,Entrevista Corporación Cultural El Totomo Encantado,listening_session,source_node,True,False,1.0,0.0
+listening_session:64,Entrevista Agencia Operadora de Turismo TAKNAKUÉT,listening_session,source_node,True,False,1.0,0.0
+listening_session:65,Entrevista ASOPLUN (Asociación de Plataneros de Pueblo Nuevo Unidos),listening_session,source_node,True,False,1.0,0.0
+listening_session:66,Entrevista Empresa de Motocarros Pulmovil SAS,listening_session,source_node,True,False,1.0,0.0
+listening_session:67,Entrevista CORPORACIÓN PLAYA EL PESCADOR,listening_session,source_node,True,False,1.0,0.0
+listening_session:68,Entrevista individual,listening_session,source_node,True,False,1.0,0.0
+listening_session:69,Entrevista individual ESTEFANIA VASQUEZ GIRALDO,listening_session,source_node,True,False,1.0,0.0
+listening_session:70,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,1.0,0.0
+listening_session:71,Sesiones de entrevista Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:72,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,1.0,0.0
+listening_session:73,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:74,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,1.0,0.0
+listening_session:75,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:76,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:77,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,1.0,0.0
+listening_session:78,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:79,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,1.0,0.0
+listening_session:80,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,1.0,0.0
+listening_session:81,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,1.0,0.0
+listening_session:82,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:83,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:84,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:85,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:86,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:87,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:88,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:89,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:90,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:91,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,1.0,0.0
+listening_session:92,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,1.0,0.0
+listening_session:93,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:94,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:95,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,1.0,0.0
+listening_session:96,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:97,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,1.0,0.0
+listening_session:98,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+listening_session:99,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,1.0,0.0
+network:52,Codespa Colombia 2023,network,source_node,True,False,84.0,0.06499364678954961
+network:63,Interactuar 2023,network,source_node,True,False,97.0,0.0780645667293413
+network:94,Conviventia 2025,network,source_node,True,False,7.0,0.016172805165253615
+network:95,Uniban 2025,network,source_node,True,False,17.0,0.02690305534416055
+network:96,Codespa Colombia 2025,network,source_node,True,False,18.0,0.018270272442878592
+newsletter:39,Boletín interno No1. Conexiones que transforman,newsletter,source_node,True,False,1.0,0.0
+newsletter:40,Boletín externo No 1: Presentación de Work4Progress plataforma Colombia,newsletter,source_node,True,False,1.0,0.0
+newsletter:41,Boletín externo No. 2 Llega a Cartagena Work4Progress: una alianza internacional para transformar la vida de mujeres y jóvenes emprendedores,newsletter,source_node,True,False,1.0,0.0
+perception:15,Mulatos,perception,source_node,True,False,1.0,0.0
+perception:16,Caribia,perception,source_node,True,False,1.0,0.0
+perception:17,Orlidis Montes Plaza,perception,source_node,True,False,1.0,0.0
+perception:18,Ximena Narvaez Nuñez,perception,source_node,True,False,1.0,0.0
+perception:19,Liduvina García Martínez,perception,source_node,True,False,1.0,0.0
+perception:20,Sonia Narvaez,perception,source_node,True,False,1.0,0.0
+perception:21,Delis Maria Guzmán Diaz,perception,source_node,True,False,1.0,0.0
+perception:22,Ana Isabel García,perception,source_node,True,False,1.0,0.0
+perception:23,Álvaro García Martínez,perception,source_node,True,False,1.0,0.0
+perception:24,Luz Marina Sarabria,perception,source_node,True,False,1.0,0.0
+perception:25,Matilde Mercado Márquez,perception,source_node,True,False,1.0,0.0
+perception:26,Celia Cruz Diaz Primera,perception,source_node,True,False,1.0,0.0
+perception:27,Carlos Ávila,perception,source_node,True,False,1.0,0.0
+perception:28,Sebastián Sotero Mercado,perception,source_node,True,False,1.0,0.0
+perception:29,Elsy Herrera Perez,perception,source_node,True,False,1.0,0.0
+perception:30,Linoris  Pérez Manchego,perception,source_node,True,False,1.0,0.0
+perception:31,ALBA LUCIA CORDOBA VELEZ,perception,source_node,True,False,1.0,0.0
+perception:32,MÓNICA HERRERA CÓRDOBA,perception,source_node,True,False,1.0,0.0
+perception:33,EYLIN JOHANA ROJAS HERNANDEZ,perception,source_node,True,False,1.0,0.0
+perception:34,MARIA GLORIA LONDOÑO BARRIENTOS,perception,source_node,True,False,1.0,0.0
+perception:35,Omar Suárez Argumedo,perception,source_node,True,False,1.0,0.0
+perception:36,MIRNA CABADIAS ALTAMIRANDA,perception,source_node,True,False,1.0,0.0
+perception:37,MARINA ESPITIA LOPEZ,perception,source_node,True,False,1.0,0.0
+perception:38,NAUDITH CELINA ALVAREZ DE HOYOS,perception,source_node,True,False,1.0,0.0
+perception:39,CARMEN ALICIA PEREZ GOMEZ,perception,source_node,True,False,1.0,0.0
+perception:40,LILIBETH ROQUEME REGINO,perception,source_node,True,False,1.0,0.0
+perception:41,ELENA PATRICIA SIERRA RAMOS,perception,source_node,True,False,1.0,0.0
+perception:42,PIEDAD SIERRA RAMOS,perception,source_node,True,False,1.0,0.0
+perception:43,ADALBERTO CHARRASQUIEL MARTINEZ,perception,source_node,True,False,1.0,0.0
+perception:44,[redacted],perception,source_node,True,False,1.0,0.0
+perception:45,[redacted],perception,source_node,True,False,1.0,0.0
+perception:46,DELFINA DEL CARMEN MARTINEZ LLORENTE,perception,source_node,True,False,1.0,0.0
+perception:47,JUAN DIEGO CHARRASQUIEL MARTINEZ,perception,source_node,True,False,1.0,0.0
+perception:48,RUBIELA DE JESUS OQUENDO ALVAREZ,perception,source_node,True,False,1.0,0.0
+perception:49,SUSANA SUAREZ FLOREZ,perception,source_node,True,False,1.0,0.0
+perception:50,Edier Emilio Suarez Borja,perception,source_node,True,False,1.0,0.0
+perception:51,JHON ALEXANDER CARDONA RESTREPO,perception,source_node,True,False,1.0,0.0
+perception:52,ROSA AMELIA HERNANDEZ CASTRO,perception,source_node,True,False,1.0,0.0
+perception:53,ANA TERESA RAMOS,perception,source_node,True,False,1.0,0.0
+perception:54,NARLIS VARGAS PEREZ,perception,source_node,True,False,1.0,0.0
+perception:55,YUBIS MORENO BERRIO,perception,source_node,True,False,1.0,0.0
+perception:56,Isaias Antonio Gaviria Rodriguez,perception,source_node,True,False,1.0,0.0
+perception:57,DORA CESILIA HERRERA CARRASCAL,perception,source_node,True,False,1.0,0.0
+perception:58,MIRIAN ELENA JULIO SOLAR,perception,source_node,True,False,1.0,0.0
+perception:59,MARLEDIS ALMANZA MARTINEZ,perception,source_node,True,False,1.0,0.0
+perception:60,NEDER LUIS CASTRO FERNANDEZ,perception,source_node,True,False,1.0,0.0
+perception:61,[redacted],perception,source_node,True,False,1.0,0.0
+perception:62,[redacted],perception,source_node,True,False,1.0,0.0
+perception:63,DANIS VARGAS OEREZ,perception,source_node,True,False,1.0,0.0
+perception:64,ROSALBA PEREZ BAENA,perception,source_node,True,False,1.0,0.0
+perception:65,CRUZ MARINA HERNANDEZ CASTRO,perception,source_node,True,False,1.0,0.0
+perception:66,KATHERINE RAMOS PASTRANA,perception,source_node,True,False,1.0,0.0
+perception:67,GEORGINA HUILA JULIO,perception,source_node,True,False,1.0,0.0
+perception:68,CAROLINA HOYOS CHAVERRA,perception,source_node,True,False,1.0,0.0
+perception:69,MARIELA TORDECILLA RADA,perception,source_node,True,False,1.0,0.0
+perception:70,Berludis Nuñez Campo,perception,source_node,True,False,1.0,0.0
+perception:71,Omar Suarez,perception,source_node,True,False,1.0,0.0
+perception:72,Loida Zapata,perception,source_node,True,False,1.0,0.0
+perception:73,Blanca Rosa Manga Ospino,perception,source_node,True,False,1.0,0.0
+perception:77,Productor platanero con encadenamiento comercial,perception,source_node,True,False,1.0,0.0
+perception:78,Productora cacaotera con encadenamiento comercial,perception,source_node,True,False,1.0,0.0
+perception:79,Emprendedora por identificación de oportunidad,perception,source_node,True,False,1.0,0.0
+perception:80,Emprendedora supliendo necesidades básicas,perception,source_node,True,False,1.0,0.0
+perception:81,Emprendedores en contextos escolares,perception,source_node,True,False,1.0,0.0
+perception:82,Mesa Agroempresarial Sostenible,perception,source_node,True,False,1.0,0.0
+prototype:250,Prototipo Vitrina Turística,prototype,source_node,True,False,3.0,0.00017873343973971845
+prototype:251,Prototipo Rutas y Senderos Turísticos,prototype,source_node,True,False,3.0,0.00016876071660062512
+prototype:252,Prototipo Sabores que conectan,prototype,source_node,True,False,3.0,0.00019435283475647893
+prototype:253,Prototipo Sistema de Abastecimiento y Distribución de Insumos,prototype,source_node,True,False,3.0,0.00016328601976153608
+prototype:254,Prototipo Promotoría Técnica Veredal,prototype,source_node,True,False,3.0,0.0001341597803956417
+prototype:255,Prototipo Inversión inteligente,prototype,source_node,True,False,3.0,0.00015116309942234636
+prototype:258,Prototipo Laboratorio Impulsando Oportunidades,prototype,source_node,True,False,3.0,0.00021253591805440105
+prototype:259,Prototipo Escuela Agroempresarial Sostenible,prototype,source_node,True,False,3.0,0.00017458810681776082
+prototype:260,Prototipo Red Colaborativa de Turismo,prototype,source_node,True,False,3.0,0.0001651546268036041
+prototype:267,Prototipo Mesa agroempresarial sostenible de Necoclí,prototype,source_node,True,False,1.0,0.0
+prototype:268,Prototipo Mesa de Articulación Turística de Necoclí,prototype,source_node,True,False,2.0,1.8603262985129877e-05
+sdg:SDG-01,SDG-01,sdg,source_node,True,False,7.0,0.00026572306742846466
+sdg:SDG-02,SDG-02,sdg,source_node,True,False,4.0,5.4171486217247725e-05
+sdg:SDG-03,SDG-03,sdg,source_node,True,False,1.0,0.0
+sdg:SDG-04,SDG-04,sdg,source_node,True,False,2.0,1.441442032052313e-05
+sdg:SDG-08,SDG-08,sdg,source_node,True,False,7.0,0.0002830874636765743
+sdg:SDG-10,SDG-10,sdg,source_node,True,False,2.0,3.1665444407615194e-06
+sdg:SDG-11,SDG-11,sdg,source_node,True,False,5.0,6.108147650353392e-05
+sdg:SDG-12,SDG-12,sdg,source_node,True,False,6.0,0.00020455913696924402
+sdg:SDG-13,SDG-13,sdg,source_node,True,False,2.0,2.2110954564786616e-06
+sdg:SDG-14,SDG-14,sdg,source_node,True,False,2.0,1.1013320409489178e-05
+sdg:SDG-15,SDG-15,sdg,source_node,True,False,2.0,2.2110954564786616e-06
+sdg:SDG-17,SDG-17,sdg,source_node,True,False,3.0,1.408210055283039e-05
+topic:47,Animal husbandry,topic,source_node,True,False,10.0,0.0010522951346187315
+topic:48,Business services,topic,source_node,True,False,19.0,0.002881236409195938
+topic:49,Circular economy,topic,source_node,True,False,22.0,0.004409059168223376
+topic:50,Collective entrepreneurship (women's groups),topic,source_node,True,False,13.0,0.0011845881003339994
+topic:51,Commercialization,topic,source_node,True,False,44.0,0.01734816152372099
+topic:52,Crafts,topic,source_node,True,False,3.0,0.0001941316879298835
+topic:53,"Diversity, Equity and Inclusion",topic,source_node,True,False,4.0,0.00024746969741115443
+topic:54,Education,topic,source_node,True,False,18.0,0.0026974997219438366
+topic:56,Financial,topic,source_node,True,False,6.0,0.0005750365359325442
+topic:57,Fishing,topic,source_node,True,False,1.0,0.0
+topic:58,Food products processing,topic,source_node,True,False,21.0,0.0051420527058517705
+topic:59,Gender equality and inclusion,topic,source_node,True,False,6.0,0.0005670992347912169
+topic:61,Innovation and new technologies,topic,source_node,True,False,11.0,0.0018638123243110611
+topic:62,Job placement,topic,source_node,True,False,5.0,0.0003653834583030146
+topic:64,Materials industry,topic,source_node,True,False,12.0,0.0006834739114901285
+topic:66,Microenterprise,topic,source_node,True,False,10.0,0.00030509966754081334
+topic:67,Mobility,topic,source_node,True,False,1.0,0.0
+topic:68,Services,topic,source_node,True,False,59.0,0.028944455956729422
+topic:69,Textile sector,topic,source_node,True,False,3.0,0.00022335560266625385
+topic:70,Tourism,topic,source_node,True,False,70.0,0.03567396345460266
+topic:71,Training,topic,source_node,True,False,3.0,9.452572163556418e-05
+topic:72,Transversal activities,topic,source_node,True,False,12.0,0.013778403552450282
+topic:73,Water and infrastructures,topic,source_node,True,False,1.0,0.0
+topic:74,Youth inclusion,topic,source_node,True,False,8.0,0.0008109534986248647
+topic:75,Agriculture,topic,source_node,True,False,104.0,0.08302264416593436
+topic:76,Climate Change,topic,source_node,True,False,16.0,0.0016143376462380073
+w4p_entity:175,Codespa Colombia,w4p_entity,source_node,True,False,25.0,0.01135649801035231
+w4p_entity:176,Fundación Uniminuto,w4p_entity,source_node,True,False,5.0,0.0002513337925991574
+w4p_entity:177,Octopus Force,w4p_entity,source_node,True,False,3.0,5.3906616468796734e-05
+w4p_entity:178,Asociación Agropecuaria Ecológica Sostenible Cativo,w4p_entity,source_node,True,False,6.0,0.00048497508621258114
+w4p_entity:201,Corporación Interactuar,w4p_entity,source_node,True,False,19.0,0.0029188896637158024
+w4p_entity:202,Fundación Luker,w4p_entity,source_node,True,False,6.0,0.0006054387869090483
+w4p_entity:203,Luker Chocolate,w4p_entity,source_node,True,False,6.0,0.0006887245861022719
+w4p_entity:218,Fundación Grupo Social,w4p_entity,source_node,True,False,1.0,0.0
+w4p_entity:255,Fundación Uniban,w4p_entity,source_node,True,False,4.0,0.0006371058949260094
+w4p_entity:256,Conviventia,w4p_entity,source_node,True,False,2.0,8.408926016651627e-05
+w4p_entity:258,Corporación Universitaria Minuto de Dios - UNIMINUTO,w4p_entity,source_node,True,False,5.0,0.001947242285492964
+w4p_entity:259,Puerto Antioquia,w4p_entity,source_node,True,False,3.0,0.00046383530943128816
+w4p_entity:260,Universidad de Antioquia - UdeA,w4p_entity,source_node,True,False,2.0,0.00016488057023658252
+w4p_entity:261,Beneficial Returns LLC Colombia,w4p_entity,source_node,True,False,2.0,0.00016120679233144023
+workshop:4,Mesa técnica articulación fase de escucha W4P Colombia,workshop,source_node,True,False,1.0,0.0
+zone:37,Necoclí,zone,source_node,True,False,244.0,0.5832927594123906
+zone:38,Bogotá,zone,source_node,True,False,11.0,0.00471341220764649
+zone:47,Cartagena,zone,source_node,True,False,4.0,0.009387007435308747
+hyperedge:communication-materials:54,communication-materials 54,hyperedge,hyperedge,True,False,5.0,0.003659510263629229
+hyperedge:communication-materials:55,communication-materials 55,hyperedge,hyperedge,True,False,4.0,0.00351122240436378
+hyperedge:communication-materials:56,communication-materials 56,hyperedge,hyperedge,True,False,4.0,0.00351122240436378
+hyperedge:communication-materials:57,communication-materials 57,hyperedge,hyperedge,True,False,4.0,0.00351122240436378
+hyperedge:communication-materials:58,communication-materials 58,hyperedge,hyperedge,True,False,4.0,0.00351122240436378
+hyperedge:communication-materials:59,communication-materials 59,hyperedge,hyperedge,True,False,5.0,0.003659510263629229
+hyperedge:communication-materials:60,communication-materials 60,hyperedge,hyperedge,True,False,5.0,0.003659510263629229
+hyperedge:communication-materials:61,communication-materials 61,hyperedge,hyperedge,True,False,5.0,0.0038082984619856562
+hyperedge:communication-materials:62,communication-materials 62,hyperedge,hyperedge,True,False,5.0,0.003659510263629229
+hyperedge:communication-materials:63,communication-materials 63,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:communication-materials:64,communication-materials 64,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:communication-materials:65,communication-materials 65,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:communication-materials:66,communication-materials 66,hyperedge,hyperedge,True,False,5.0,0.0038082984619856562
+hyperedge:communication-materials:67,communication-materials 67,hyperedge,hyperedge,True,False,5.0,0.003659510263629229
+hyperedge:contrast-sessions:18,contrast-sessions 18,hyperedge,hyperedge,True,False,27.0,0.023899622961379874
+hyperedge:contrast-sessions:19,contrast-sessions 19,hyperedge,hyperedge,True,False,25.0,0.019492602213763813
+hyperedge:contrast-sessions:20,contrast-sessions 20,hyperedge,hyperedge,True,False,6.0,0.006452365471633928
+hyperedge:contrast-sessions:21,contrast-sessions 21,hyperedge,hyperedge,True,False,28.0,0.022727991190459037
+hyperedge:contrast-sessions:22,contrast-sessions 22,hyperedge,hyperedge,True,False,17.0,0.014378687940688348
+hyperedge:evaluation-kpis:145,evaluation-kpis 145,hyperedge,hyperedge,True,False,2.0,0.003080810434368382
+hyperedge:evaluation-kpis:146,evaluation-kpis 146,hyperedge,hyperedge,True,False,2.0,0.003080810434368382
+hyperedge:evaluation-kpis:148,evaluation-kpis 148,hyperedge,hyperedge,True,False,3.0,0.003250061145709179
+hyperedge:evaluation-kpis:149,evaluation-kpis 149,hyperedge,hyperedge,True,False,2.0,0.0030808104343683813
+hyperedge:evaluation-kpis:150,evaluation-kpis 150,hyperedge,hyperedge,True,False,4.0,0.00344906335028855
+hyperedge:evaluation-kpis:151,evaluation-kpis 151,hyperedge,hyperedge,True,False,2.0,0.003080810434368382
+hyperedge:evaluation-kpis:152,evaluation-kpis 152,hyperedge,hyperedge,True,False,2.0,0.0030808104343683813
+hyperedge:evaluation-kpis:165,evaluation-kpis 165,hyperedge,hyperedge,True,False,2.0,0.003080810434368382
+hyperedge:evaluation-kpis:167,evaluation-kpis 167,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:evaluation-kpis:168,evaluation-kpis 168,hyperedge,hyperedge,True,False,2.0,0.003080810434368384
+hyperedge:evaluation-kpis:169,evaluation-kpis 169,hyperedge,hyperedge,True,False,2.0,0.0030808104343683844
+hyperedge:evaluation-kpis:178,evaluation-kpis 178,hyperedge,hyperedge,True,False,2.0,0.0030808104343683844
+hyperedge:evaluation-kpis:181,evaluation-kpis 181,hyperedge,hyperedge,True,False,2.0,0.003080810434368384
+hyperedge:evaluation-kpis:183,evaluation-kpis 183,hyperedge,hyperedge,True,False,2.0,0.003080810434368382
+hyperedge:evaluation-kpis:199,evaluation-kpis 199,hyperedge,hyperedge,True,False,2.0,0.003080810434368384
+hyperedge:evaluation-kpis:64,evaluation-kpis 64,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:evaluation-kpis:91,evaluation-kpis 91,hyperedge,hyperedge,True,False,8.0,0.004048406076759797
+hyperedge:evaluator-kpi-term-briefings:47,evaluator-kpi-term-briefings 47,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:evaluator-kpi-term-briefings:48,evaluator-kpi-term-briefings 48,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:evaluator-kpi-term-briefings:49,evaluator-kpi-term-briefings 49,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:evaluator-kpi-term-briefings:50,evaluator-kpi-term-briefings 50,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:evaluator-kpi-term-briefings:52,evaluator-kpi-term-briefings 52,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:evaluator-kpi-term-briefings:53,evaluator-kpi-term-briefings 53,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:evaluator-kpi-term-briefings:54,evaluator-kpi-term-briefings 54,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:evaluator-kpi-term-briefings:55,evaluator-kpi-term-briefings 55,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:events:27,events 27,hyperedge,hyperedge,True,False,3.0,0.003192118205393059
+hyperedge:events:28,events 28,hyperedge,hyperedge,True,False,5.0,0.003659510263629229
+hyperedge:events:29,events 29,hyperedge,hyperedge,True,False,4.0,0.0033431864119709753
+hyperedge:events:3,events 3,hyperedge,hyperedge,True,False,5.0,0.0065868550060693585
+hyperedge:events:30,events 30,hyperedge,hyperedge,True,False,5.0,0.003659510263629229
+hyperedge:events:31,events 31,hyperedge,hyperedge,True,False,4.0,0.0035579686126524872
+hyperedge:events:40,events 40,hyperedge,hyperedge,True,False,4.0,0.00351122240436378
+hyperedge:events:42,events 42,hyperedge,hyperedge,True,False,5.0,0.00365951026362923
+hyperedge:events:43,events 43,hyperedge,hyperedge,True,False,2.0,0.003080810434368382
+hyperedge:events:44,events 44,hyperedge,hyperedge,True,False,5.0,0.00365951026362923
+hyperedge:external-entitities:51,external-entitities 51,hyperedge,hyperedge,True,False,4.0,0.0008744526914509671
+hyperedge:external-entitities:52,external-entitities 52,hyperedge,hyperedge,True,False,5.0,0.0009046664310077717
+hyperedge:external-entitities:53,external-entitities 53,hyperedge,hyperedge,True,False,7.0,0.0011698716056638804
+hyperedge:external-entitities:54,external-entitities 54,hyperedge,hyperedge,True,False,4.0,0.001043390899677499
+hyperedge:external-entitities:55,external-entitities 55,hyperedge,hyperedge,True,False,8.0,0.002576601983298639
+hyperedge:external-entitities:56,external-entitities 56,hyperedge,hyperedge,True,False,7.0,0.0018024324289737709
+hyperedge:external-entitities:57,external-entitities 57,hyperedge,hyperedge,True,False,6.0,0.0013042031549851314
+hyperedge:external-entitities:6,external-entitities 6,hyperedge,hyperedge,True,False,3.0,0.00392766440329105
+hyperedge:external-entitities:61,external-entitities 61,hyperedge,hyperedge,True,False,6.0,0.002300111813393821
+hyperedge:external-entitities:62,external-entitities 62,hyperedge,hyperedge,True,False,8.0,0.00301993850449672
+hyperedge:external-entitities:63,external-entitities 63,hyperedge,hyperedge,True,False,4.0,0.001111886222758346
+hyperedge:external-entitities:64,external-entitities 64,hyperedge,hyperedge,True,False,5.0,0.0021018198291167835
+hyperedge:external-entitities:65,external-entitities 65,hyperedge,hyperedge,True,False,5.0,0.002075315349204092
+hyperedge:external-entitities:66,external-entitities 66,hyperedge,hyperedge,True,False,5.0,0.002264190741180687
+hyperedge:external-entitities:67,external-entitities 67,hyperedge,hyperedge,True,False,5.0,0.0025138897927565336
+hyperedge:external-entitities:68,external-entitities 68,hyperedge,hyperedge,True,False,5.0,0.0024106757176741997
+hyperedge:external-entitities:69,external-entitities 69,hyperedge,hyperedge,True,False,6.0,0.0011511721793400682
+hyperedge:external-entitities:70,external-entitities 70,hyperedge,hyperedge,True,False,4.0,0.0011321896068389244
+hyperedge:external-entitities:71,external-entitities 71,hyperedge,hyperedge,True,False,7.0,0.003273250464269022
+hyperedge:external-entitities:72,external-entitities 72,hyperedge,hyperedge,True,False,4.0,0.0009624752617751683
+hyperedge:external-entitities:73,external-entitities 73,hyperedge,hyperedge,True,False,6.0,0.0028915375642236097
+hyperedge:external-entitities:74,external-entitities 74,hyperedge,hyperedge,True,False,5.0,0.0019704615283572145
+hyperedge:external-entitities:75,external-entitities 75,hyperedge,hyperedge,True,False,5.0,0.003846321927707944
+hyperedge:external-entitities:76,external-entitities 76,hyperedge,hyperedge,True,False,4.0,0.0007668059515052622
+hyperedge:external-entitities:77,external-entitities 77,hyperedge,hyperedge,True,False,4.0,0.0009779520754875863
+hyperedge:external-entitities:78,external-entitities 78,hyperedge,hyperedge,True,False,4.0,0.0008909915354680402
+hyperedge:external-entitities:79,external-entitities 79,hyperedge,hyperedge,True,False,4.0,0.0008909915354680402
+hyperedge:external-entitities:80,external-entitities 80,hyperedge,hyperedge,True,False,2.0,0.0003118720545117587
+hyperedge:external-entitities:81,external-entitities 81,hyperedge,hyperedge,True,False,4.0,0.0008607355905726952
+hyperedge:external-entitities:82,external-entitities 82,hyperedge,hyperedge,True,False,4.0,0.0007668059515052622
+hyperedge:external-entitities:83,external-entitities 83,hyperedge,hyperedge,True,False,4.0,0.0009386351630272927
+hyperedge:external-entitities:85,external-entitities 85,hyperedge,hyperedge,True,False,4.0,0.0018855296406710116
+hyperedge:external-entitities:86,external-entitities 86,hyperedge,hyperedge,True,False,4.0,0.0011628110097722153
+hyperedge:external-entitities:87,external-entitities 87,hyperedge,hyperedge,True,False,3.0,0.0031432932599659634
+hyperedge:external-entitities:88,external-entitities 88,hyperedge,hyperedge,True,False,3.0,0.0031372304205847757
+hyperedge:external-entitities:89,external-entitities 89,hyperedge,hyperedge,True,False,2.0,0.0030808104343683835
+hyperedge:external-entitities:90,external-entitities 90,hyperedge,hyperedge,True,False,5.0,0.0022617141743611078
+hyperedge:external-entitities:92,external-entitities 92,hyperedge,hyperedge,True,False,6.0,0.004356281648649996
+hyperedge:external-entitities:93,external-entitities 93,hyperedge,hyperedge,True,False,5.0,0.001349770689079915
+hyperedge:external-entitities:94,external-entitities 94,hyperedge,hyperedge,True,False,5.0,0.0020090540842245476
+hyperedge:external-entitities:95,external-entitities 95,hyperedge,hyperedge,True,False,5.0,0.001970461528357215
+hyperedge:guides:29,guides 29,hyperedge,hyperedge,True,False,6.0,0.0035437141880854716
+hyperedge:networks:52,networks 52,hyperedge,hyperedge,True,False,31.0,0.02524007269010735
+hyperedge:networks:63,networks 63,hyperedge,hyperedge,True,False,27.0,0.025942648435255167
+hyperedge:networks:94,networks 94,hyperedge,hyperedge,True,False,5.0,0.004998804211750987
+hyperedge:networks:95,networks 95,hyperedge,hyperedge,True,False,7.0,0.007316855527930393
+hyperedge:networks:96,networks 96,hyperedge,hyperedge,True,False,7.0,0.006830516069194208
+hyperedge:newsletters:39,newsletters 39,hyperedge,hyperedge,True,False,4.0,0.0032453455049377628
+hyperedge:newsletters:40,newsletters 40,hyperedge,hyperedge,True,False,4.0,0.0034316177956980666
+hyperedge:newsletters:41,newsletters 41,hyperedge,hyperedge,True,False,2.0,0.003080810434368382
+hyperedge:perceptions:15,perceptions 15,hyperedge,hyperedge,True,False,3.0,0.003137230420584776
+hyperedge:perceptions:16,perceptions 16,hyperedge,hyperedge,True,False,3.0,0.003137230420584776
+hyperedge:perceptions:17,perceptions 17,hyperedge,hyperedge,True,False,3.0,0.003137230420584776
+hyperedge:perceptions:18,perceptions 18,hyperedge,hyperedge,True,False,3.0,0.0031877282160241503
+hyperedge:perceptions:19,perceptions 19,hyperedge,hyperedge,True,False,3.0,0.0031372304205847757
+hyperedge:perceptions:20,perceptions 20,hyperedge,hyperedge,True,False,3.0,0.0033276204579620106
+hyperedge:perceptions:21,perceptions 21,hyperedge,hyperedge,True,False,3.0,0.0033276204579620106
+hyperedge:perceptions:22,perceptions 22,hyperedge,hyperedge,True,False,3.0,0.003137230420584776
+hyperedge:perceptions:23,perceptions 23,hyperedge,hyperedge,True,False,3.0,0.0031151538914421287
+hyperedge:perceptions:24,perceptions 24,hyperedge,hyperedge,True,False,3.0,0.0031372304205847757
+hyperedge:perceptions:25,perceptions 25,hyperedge,hyperedge,True,False,3.0,0.0031151538914421283
+hyperedge:perceptions:26,perceptions 26,hyperedge,hyperedge,True,False,3.0,0.0031372304205847757
+hyperedge:perceptions:27,perceptions 27,hyperedge,hyperedge,True,False,3.0,0.0031372304205847757
+hyperedge:perceptions:28,perceptions 28,hyperedge,hyperedge,True,False,3.0,0.0031372304205847757
+hyperedge:perceptions:29,perceptions 29,hyperedge,hyperedge,True,False,3.0,0.0031372304205847757
+hyperedge:perceptions:30,perceptions 30,hyperedge,hyperedge,True,False,3.0,0.00332762045796201
+hyperedge:perceptions:31,perceptions 31,hyperedge,hyperedge,True,False,3.0,0.003115153891442128
+hyperedge:perceptions:32,perceptions 32,hyperedge,hyperedge,True,False,3.0,0.003115153891442128
+hyperedge:perceptions:33,perceptions 33,hyperedge,hyperedge,True,False,3.0,0.003115153891442128
+hyperedge:perceptions:34,perceptions 34,hyperedge,hyperedge,True,False,3.0,0.003115153891442128
+hyperedge:perceptions:35,perceptions 35,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:36,perceptions 36,hyperedge,hyperedge,True,False,3.0,0.003115153891442128
+hyperedge:perceptions:37,perceptions 37,hyperedge,hyperedge,True,False,3.0,0.003115153891442128
+hyperedge:perceptions:38,perceptions 38,hyperedge,hyperedge,True,False,3.0,0.003115153891442128
+hyperedge:perceptions:39,perceptions 39,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:40,perceptions 40,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:41,perceptions 41,hyperedge,hyperedge,True,False,3.0,0.0033276204579620093
+hyperedge:perceptions:42,perceptions 42,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:43,perceptions 43,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:44,perceptions 44,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:45,perceptions 45,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:46,perceptions 46,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:47,perceptions 47,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:48,perceptions 48,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:49,perceptions 49,hyperedge,hyperedge,True,False,3.0,0.003327620457962009
+hyperedge:perceptions:50,perceptions 50,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:51,perceptions 51,hyperedge,hyperedge,True,False,3.0,0.003115153891442126
+hyperedge:perceptions:52,perceptions 52,hyperedge,hyperedge,True,False,3.0,0.003115153891442126
+hyperedge:perceptions:53,perceptions 53,hyperedge,hyperedge,True,False,3.0,0.003115153891442126
+hyperedge:perceptions:54,perceptions 54,hyperedge,hyperedge,True,False,3.0,0.003115153891442126
+hyperedge:perceptions:55,perceptions 55,hyperedge,hyperedge,True,False,3.0,0.003115153891442126
+hyperedge:perceptions:56,perceptions 56,hyperedge,hyperedge,True,False,3.0,0.0031372304205847744
+hyperedge:perceptions:57,perceptions 57,hyperedge,hyperedge,True,False,3.0,0.003327620457962008
+hyperedge:perceptions:58,perceptions 58,hyperedge,hyperedge,True,False,3.0,0.003327620457962008
+hyperedge:perceptions:59,perceptions 59,hyperedge,hyperedge,True,False,3.0,0.0031372304205847744
+hyperedge:perceptions:60,perceptions 60,hyperedge,hyperedge,True,False,3.0,0.003327620457962008
+hyperedge:perceptions:61,perceptions 61,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:62,perceptions 62,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:63,perceptions 63,hyperedge,hyperedge,True,False,3.0,0.003327620457962008
+hyperedge:perceptions:64,perceptions 64,hyperedge,hyperedge,True,False,3.0,0.003327620457962008
+hyperedge:perceptions:65,perceptions 65,hyperedge,hyperedge,True,False,3.0,0.003115153891442125
+hyperedge:perceptions:66,perceptions 66,hyperedge,hyperedge,True,False,3.0,0.003115153891442125
+hyperedge:perceptions:67,perceptions 67,hyperedge,hyperedge,True,False,3.0,0.003115153891442125
+hyperedge:perceptions:68,perceptions 68,hyperedge,hyperedge,True,False,3.0,0.0033276204579620076
+hyperedge:perceptions:69,perceptions 69,hyperedge,hyperedge,True,False,3.0,0.003115153891442125
+hyperedge:perceptions:70,perceptions 70,hyperedge,hyperedge,True,False,3.0,0.0033276204579620076
+hyperedge:perceptions:71,perceptions 71,hyperedge,hyperedge,True,False,3.0,0.0031372304205847753
+hyperedge:perceptions:72,perceptions 72,hyperedge,hyperedge,True,False,3.0,0.003128142998398846
+hyperedge:perceptions:73,perceptions 73,hyperedge,hyperedge,True,False,3.0,0.003128142998398846
+hyperedge:perceptions:77,perceptions 77,hyperedge,hyperedge,True,False,3.0,0.0031372304205847744
+hyperedge:perceptions:78,perceptions 78,hyperedge,hyperedge,True,False,3.0,0.0031372304205847744
+hyperedge:perceptions:79,perceptions 79,hyperedge,hyperedge,True,False,5.0,0.003365571326806893
+hyperedge:perceptions:80,perceptions 80,hyperedge,hyperedge,True,False,5.0,0.0033105705884539367
+hyperedge:perceptions:81,perceptions 81,hyperedge,hyperedge,True,False,7.0,0.0036436830679441494
+hyperedge:perceptions:82,perceptions 82,hyperedge,hyperedge,True,False,11.0,0.006834041152177867
+hyperedge:protots:250,protots 250,hyperedge,hyperedge,True,False,12.0,0.007258418219907287
+hyperedge:protots:251,protots 251,hyperedge,hyperedge,True,False,11.0,0.006967557289805458
+hyperedge:protots:252,protots 252,hyperedge,hyperedge,True,False,12.0,0.008235390366391378
+hyperedge:protots:253,protots 253,hyperedge,hyperedge,True,False,10.0,0.005185373092010637
+hyperedge:protots:254,protots 254,hyperedge,hyperedge,True,False,6.0,0.0023314889021507743
+hyperedge:protots:255,protots 255,hyperedge,hyperedge,True,False,9.0,0.004385612210849649
+hyperedge:protots:258,protots 258,hyperedge,hyperedge,True,False,11.0,0.007411273885327328
+hyperedge:protots:259,protots 259,hyperedge,hyperedge,True,False,9.0,0.004817836231937001
+hyperedge:protots:260,protots 260,hyperedge,hyperedge,True,False,8.0,0.0043971453476494065
+hyperedge:protots:267,protots 267,hyperedge,hyperedge,True,False,8.0,0.005256836037960125
+hyperedge:protots:268,protots 268,hyperedge,hyperedge,True,False,10.0,0.009668867433462826
+hyperedge:session-cocreations:22,session-cocreations 22,hyperedge,hyperedge,True,False,5.0,0.0035635540188949095
+hyperedge:session-cocreations:23,session-cocreations 23,hyperedge,hyperedge,True,False,4.0,0.0035264772421526682
+hyperedge:session-cocreations:24,session-cocreations 24,hyperedge,hyperedge,True,False,8.0,0.004634543407113891
+hyperedge:session-cocreations:25,session-cocreations 25,hyperedge,hyperedge,True,False,9.0,0.004901519677753803
+hyperedge:session-cocreations:26,session-cocreations 26,hyperedge,hyperedge,True,False,9.0,0.006428080269252538
+hyperedge:session-cocreations:27,session-cocreations 27,hyperedge,hyperedge,True,False,9.0,0.004886780675123592
+hyperedge:session-cocreations:28,session-cocreations 28,hyperedge,hyperedge,True,False,5.0,0.0036815892656749173
+hyperedge:session-cocreations:29,session-cocreations 29,hyperedge,hyperedge,True,False,5.0,0.0036815892656749173
+hyperedge:session-cocreations:30,session-cocreations 30,hyperedge,hyperedge,True,False,6.0,0.0038236277930440814
+hyperedge:session-cocreations:31,session-cocreations 31,hyperedge,hyperedge,True,False,6.0,0.0038236277930440814
+hyperedge:session-cocreations:32,session-cocreations 32,hyperedge,hyperedge,True,False,7.0,0.004864984711757901
+hyperedge:session-cocreations:33,session-cocreations 33,hyperedge,hyperedge,True,False,6.0,0.0038236277930440814
+hyperedge:session-listenings:100,session-listenings 100,hyperedge,hyperedge,True,False,4.0,0.0033610739367394196
+hyperedge:session-listenings:101,session-listenings 101,hyperedge,hyperedge,True,False,5.0,0.00347260270803117
+hyperedge:session-listenings:102,session-listenings 102,hyperedge,hyperedge,True,False,6.0,0.004732966058420601
+hyperedge:session-listenings:103,session-listenings 103,hyperedge,hyperedge,True,False,4.0,0.004291994291739735
+hyperedge:session-listenings:104,session-listenings 104,hyperedge,hyperedge,True,False,4.0,0.0033867754246672903
+hyperedge:session-listenings:105,session-listenings 105,hyperedge,hyperedge,True,False,5.0,0.0033999189574019
+hyperedge:session-listenings:106,session-listenings 106,hyperedge,hyperedge,True,False,4.0,0.003404659319258405
+hyperedge:session-listenings:107,session-listenings 107,hyperedge,hyperedge,True,False,4.0,0.003404659319258405
+hyperedge:session-listenings:108,session-listenings 108,hyperedge,hyperedge,True,False,5.0,0.003517250637404106
+hyperedge:session-listenings:109,session-listenings 109,hyperedge,hyperedge,True,False,5.0,0.003517250637404106
+hyperedge:session-listenings:110,session-listenings 110,hyperedge,hyperedge,True,False,4.0,0.003404659319258405
+hyperedge:session-listenings:111,session-listenings 111,hyperedge,hyperedge,True,False,5.0,0.003517250637404106
+hyperedge:session-listenings:112,session-listenings 112,hyperedge,hyperedge,True,False,6.0,0.0036189211478093487
+hyperedge:session-listenings:113,session-listenings 113,hyperedge,hyperedge,True,False,6.0,0.0036580810415495256
+hyperedge:session-listenings:114,session-listenings 114,hyperedge,hyperedge,True,False,3.0,0.0032534428534711926
+hyperedge:session-listenings:115,session-listenings 115,hyperedge,hyperedge,True,False,6.0,0.0036580810415495256
+hyperedge:session-listenings:116,session-listenings 116,hyperedge,hyperedge,True,False,6.0,0.0036580810415495256
+hyperedge:session-listenings:117,session-listenings 117,hyperedge,hyperedge,True,False,6.0,0.0036580810415495256
+hyperedge:session-listenings:151,session-listenings 151,hyperedge,hyperedge,True,False,6.0,0.005616560810598096
+hyperedge:session-listenings:152,session-listenings 152,hyperedge,hyperedge,True,False,5.0,0.005403462979408506
+hyperedge:session-listenings:153,session-listenings 153,hyperedge,hyperedge,True,False,12.0,0.00827980240051579
+hyperedge:session-listenings:154,session-listenings 154,hyperedge,hyperedge,True,False,9.0,0.007168029339672778
+hyperedge:session-listenings:155,session-listenings 155,hyperedge,hyperedge,True,False,7.0,0.005897210190523702
+hyperedge:session-listenings:156,session-listenings 156,hyperedge,hyperedge,True,False,12.0,0.008390689666041081
+hyperedge:session-listenings:157,session-listenings 157,hyperedge,hyperedge,True,False,8.0,0.004772048555093814
+hyperedge:session-listenings:161,session-listenings 161,hyperedge,hyperedge,True,False,9.0,0.005628291446059176
+hyperedge:session-listenings:162,session-listenings 162,hyperedge,hyperedge,True,False,7.0,0.004735377107978098
+hyperedge:session-listenings:163,session-listenings 163,hyperedge,hyperedge,True,False,9.0,0.005083643913472255
+hyperedge:session-listenings:164,session-listenings 164,hyperedge,hyperedge,True,False,8.0,0.0037889209559033507
+hyperedge:session-listenings:165,session-listenings 165,hyperedge,hyperedge,True,False,11.0,0.006059258848717975
+hyperedge:session-listenings:166,session-listenings 166,hyperedge,hyperedge,True,False,9.0,0.005131865969511052
+hyperedge:session-listenings:167,session-listenings 167,hyperedge,hyperedge,True,False,10.0,0.005728618531389801
+hyperedge:session-listenings:168,session-listenings 168,hyperedge,hyperedge,True,False,9.0,0.005389536575704713
+hyperedge:session-listenings:169,session-listenings 169,hyperedge,hyperedge,True,False,9.0,0.005083643913472255
+hyperedge:session-listenings:170,session-listenings 170,hyperedge,hyperedge,True,False,8.0,0.006204058931085455
+hyperedge:session-listenings:172,session-listenings 172,hyperedge,hyperedge,True,False,15.0,0.006390453407340815
+hyperedge:session-listenings:175,session-listenings 175,hyperedge,hyperedge,True,False,21.0,0.02593765627611431
+hyperedge:session-listenings:5,session-listenings 5,hyperedge,hyperedge,True,False,3.0,0.003927664403291049
+hyperedge:session-listenings:55,session-listenings 55,hyperedge,hyperedge,True,False,4.0,0.0033867754246672903
+hyperedge:session-listenings:56,session-listenings 56,hyperedge,hyperedge,True,False,5.0,0.004337972936546814
+hyperedge:session-listenings:57,session-listenings 57,hyperedge,hyperedge,True,False,3.0,0.0032272822142362877
+hyperedge:session-listenings:58,session-listenings 58,hyperedge,hyperedge,True,False,4.0,0.0033867754246672908
+hyperedge:session-listenings:59,session-listenings 59,hyperedge,hyperedge,True,False,4.0,0.0033019878056764983
+hyperedge:session-listenings:60,session-listenings 60,hyperedge,hyperedge,True,False,4.0,0.0033019878056764983
+hyperedge:session-listenings:61,session-listenings 61,hyperedge,hyperedge,True,False,4.0,0.0033019878056764983
+hyperedge:session-listenings:62,session-listenings 62,hyperedge,hyperedge,True,False,4.0,0.0033867754246672903
+hyperedge:session-listenings:63,session-listenings 63,hyperedge,hyperedge,True,False,5.0,0.003399918957401901
+hyperedge:session-listenings:64,session-listenings 64,hyperedge,hyperedge,True,False,5.0,0.003399918957401901
+hyperedge:session-listenings:65,session-listenings 65,hyperedge,hyperedge,True,False,4.0,0.0033867754246672903
+hyperedge:session-listenings:66,session-listenings 66,hyperedge,hyperedge,True,False,4.0,0.0033019878056764983
+hyperedge:session-listenings:67,session-listenings 67,hyperedge,hyperedge,True,False,4.0,0.0033019878056764983
+hyperedge:session-listenings:68,session-listenings 68,hyperedge,hyperedge,True,False,4.0,0.0033019878056764983
+hyperedge:session-listenings:69,session-listenings 69,hyperedge,hyperedge,True,False,4.0,0.0033019878056764983
+hyperedge:session-listenings:70,session-listenings 70,hyperedge,hyperedge,True,False,7.0,0.005571523644585745
+hyperedge:session-listenings:71,session-listenings 71,hyperedge,hyperedge,True,False,6.0,0.0036189211478093487
+hyperedge:session-listenings:72,session-listenings 72,hyperedge,hyperedge,True,False,6.0,0.0036580810415495256
+hyperedge:session-listenings:73,session-listenings 73,hyperedge,hyperedge,True,False,5.0,0.003399918957401901
+hyperedge:session-listenings:74,session-listenings 74,hyperedge,hyperedge,True,False,4.0,0.0034046593192584036
+hyperedge:session-listenings:75,session-listenings 75,hyperedge,hyperedge,True,False,5.0,0.0033999189574019
+hyperedge:session-listenings:76,session-listenings 76,hyperedge,hyperedge,True,False,4.0,0.0033867754246672903
+hyperedge:session-listenings:77,session-listenings 77,hyperedge,hyperedge,True,False,4.0,0.0034046593192584027
+hyperedge:session-listenings:78,session-listenings 78,hyperedge,hyperedge,True,False,5.0,0.003399918957401901
+hyperedge:session-listenings:79,session-listenings 79,hyperedge,hyperedge,True,False,5.0,0.0049367962347403715
+hyperedge:session-listenings:80,session-listenings 80,hyperedge,hyperedge,True,False,4.0,0.0034046593192584036
+hyperedge:session-listenings:81,session-listenings 81,hyperedge,hyperedge,True,False,4.0,0.004445309637820596
+hyperedge:session-listenings:82,session-listenings 82,hyperedge,hyperedge,True,False,7.0,0.0038980130391539384
+hyperedge:session-listenings:83,session-listenings 83,hyperedge,hyperedge,True,False,4.0,0.0033163678856805074
+hyperedge:session-listenings:84,session-listenings 84,hyperedge,hyperedge,True,False,7.0,0.0037741161745172306
+hyperedge:session-listenings:85,session-listenings 85,hyperedge,hyperedge,True,False,7.0,0.0037741161745172306
+hyperedge:session-listenings:86,session-listenings 86,hyperedge,hyperedge,True,False,6.0,0.004828009009661604
+hyperedge:session-listenings:87,session-listenings 87,hyperedge,hyperedge,True,False,5.0,0.003507883478781292
+hyperedge:session-listenings:88,session-listenings 88,hyperedge,hyperedge,True,False,5.0,0.003399918957401901
+hyperedge:session-listenings:89,session-listenings 89,hyperedge,hyperedge,True,False,6.0,0.0036413233853392984
+hyperedge:session-listenings:90,session-listenings 90,hyperedge,hyperedge,True,False,5.0,0.003399918957401901
+hyperedge:session-listenings:91,session-listenings 91,hyperedge,hyperedge,True,False,5.0,0.003565904671386718
+hyperedge:session-listenings:92,session-listenings 92,hyperedge,hyperedge,True,False,5.0,0.003536644243122677
+hyperedge:session-listenings:93,session-listenings 93,hyperedge,hyperedge,True,False,4.0,0.003316367885680508
+hyperedge:session-listenings:94,session-listenings 94,hyperedge,hyperedge,True,False,4.0,0.0033867754246672903
+hyperedge:session-listenings:95,session-listenings 95,hyperedge,hyperedge,True,False,4.0,0.00335340539466569
+hyperedge:session-listenings:96,session-listenings 96,hyperedge,hyperedge,True,False,4.0,0.003316367885680508
+hyperedge:session-listenings:97,session-listenings 97,hyperedge,hyperedge,True,False,5.0,0.003536644243122677
+hyperedge:session-listenings:98,session-listenings 98,hyperedge,hyperedge,True,False,6.0,0.0036189211478093487
+hyperedge:session-listenings:99,session-listenings 99,hyperedge,hyperedge,True,False,4.0,0.0033867754246672903
+hyperedge:w4-p-entities:175,w4-p-entities 175,hyperedge,hyperedge,True,False,5.0,0.012248104738671061
+hyperedge:w4-p-entities:176,w4-p-entities 176,hyperedge,hyperedge,True,False,4.0,0.00104165505021913
+hyperedge:w4-p-entities:177,w4-p-entities 177,hyperedge,hyperedge,True,False,4.0,0.001372849605280604
+hyperedge:w4-p-entities:178,w4-p-entities 178,hyperedge,hyperedge,True,False,5.0,0.0029121818418320696
+hyperedge:w4-p-entities:201,w4-p-entities 201,hyperedge,hyperedge,True,False,4.0,0.0008301449171577512
+hyperedge:w4-p-entities:202,w4-p-entities 202,hyperedge,hyperedge,True,False,5.0,0.003740101967637985
+hyperedge:w4-p-entities:203,w4-p-entities 203,hyperedge,hyperedge,True,False,5.0,0.003708500243507272
+hyperedge:w4-p-entities:255,w4-p-entities 255,hyperedge,hyperedge,True,False,2.0,1.8405731045633108e-05
+hyperedge:w4-p-entities:256,w4-p-entities 256,hyperedge,hyperedge,True,False,2.0,0.0001577519864103286
+hyperedge:w4-p-entities:258,w4-p-entities 258,hyperedge,hyperedge,True,False,3.0,0.0005531503248084381
+hyperedge:w4-p-entities:259,w4-p-entities 259,hyperedge,hyperedge,True,False,2.0,2.5612772638388258e-05
+hyperedge:w4-p-entities:260,w4-p-entities 260,hyperedge,hyperedge,True,False,2.0,6.601893508458923e-05
+hyperedge:w4-p-entities:261,w4-p-entities 261,hyperedge,hyperedge,True,False,2.0,8.208039444584156e-05
+hyperedge:workshops:4,workshops 4,hyperedge,hyperedge,True,False,2.0,0.0030808104343683835
+hyperedge:zones:37,zones 37,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:zones:38,zones 38,hyperedge,hyperedge,True,False,1.0,0.0
+hyperedge:zones:47,zones 47,hyperedge,hyperedge,True,False,1.0,0.0

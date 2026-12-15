@@ -1,0 +1,34 @@
+{
+  "run_id": "run_20261023T183533_158677Z_seed_42",
+  "created_utc": "2026-10-23T18:35:33.158677+00:00",
+  "protocol": "independent-membership-level-v1",
+  "seed": 42,
+  "config": {
+    "epochs": 60,
+    "patience": 12,
+    "hidden": 128,
+    "layers": 3,
+    "heads": 4,
+    "dropout": 0.15,
+    "lr": 0.001,
+    "weight_decay": 0.0001,
+    "no_attention": false
+  },
+  "best_epoch": 21,
+  "validation_roc_auc_degree_matched": 0.638182801514332,
+  "split_sha256": "05caf3b9cf49be21b643c8ca056ad37dcb61d4d2b13d39a923438b3d9500b7f2",
+  "input_sha256": {
+    "hypergraph_nodes": "318f3122ce2cb7ad6b4df93c03fd9500b98711f370e27d1b58e5711508cce214",
+    "hypergraph_incidence": "da02208651c1247d7e945c2d23e32cd98cec3a54eecb5e5f6e1109c9402875f4",
+    "claims_index": "8e3fd8dd2c51c3f286666451a4f647e6b900d458fb65a8d01e2f77da20793e2c",
+    "claim_embeddings": "f9be9079f3b1fe5c38932c00bd2cd5ff00155a77d2253a4fd56c393efe7082b8"
+  },
+  "outputs": [
+    "baseline_comparison.csv",
+    "training_history.json",
+    "metrics.json",
+    "checkpoint.pt",
+    "context_embeddings.pt"
+  ],
+  "interpretation": "Masked-membership reconstruction diagnostic only. Not an employment, causal-impact, or investment-allocation result. Context embeddings exclude masked memberships and are not the dashboard candidate artifact."
+}

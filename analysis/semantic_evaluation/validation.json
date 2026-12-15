@@ -1,0 +1,12 @@
+{
+  "validated_at_utc": "2026-11-09T21:39:30.045053+00:00",
+  "automated_tests_passed": 62,
+  "browser_checks_passed": 7,
+  "staged_vector_alignment_rows": 1993,
+  "protected_existing_files_checked": 28,
+  "protected_existing_files_changed": [],
+  "semantic_accuracy": null,
+  "sample_fingerprint": "0c93fe2bd875c08a8c7cc8a978ea41331da488979e0195dc9c65aea264907a34",
+  "run_status": "completed",
+  "validation_scope": "Technical contracts, source alignment, split integrity, fault tests and browser behavior; no independent semantic accuracy established."
+}

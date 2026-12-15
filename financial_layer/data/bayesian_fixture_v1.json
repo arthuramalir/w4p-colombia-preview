@@ -1,0 +1,56 @@
+{
+  "fixture_id": "ecosystem_allocation_v1",
+  "schema_version": 1,
+  "provenance": "synthetic",
+  "territory": "Hypothetical Necocli demonstration",
+  "currency": "COP",
+  "price_basis": "Synthetic nominal planning prices; no provider quotes",
+  "horizon_months": 12,
+  "outcome": "additional_paid_work_at_12m",
+  "comparator": "Existing activity continues without the additional allocations",
+  "budget_cop": 36000000,
+  "cohorts": [
+    {"id": "A", "n": 60, "baseline": "not in paid work", "disjoint_group": "A"},
+    {"id": "B", "n": 60, "baseline": "not in paid work", "disjoint_group": "B"},
+    {"id": "C", "n": 60, "baseline": "not in paid work", "disjoint_group": "C"}
+  ],
+  "cost_lines": [
+    {"id": "training", "description": "Training delivery", "quantity": 8, "unit": "session", "unit_cost_cop": 1000000},
+    {"id": "coordination", "description": "Training coordination", "quantity": 2, "unit": "month", "unit_cost_cop": 2000000},
+    {"id": "travel", "description": "Participant journeys", "quantity": 100, "unit": "journey", "unit_cost_cop": 20000},
+    {"id": "training_admin", "description": "Training administration", "quantity": 1, "unit": "allowance", "unit_cost_cop": 2000000},
+    {"id": "training_eval", "description": "Training follow-up and evaluation", "quantity": 1, "unit": "allowance", "unit_cost_cop": 2000000},
+    {"id": "care_hours", "description": "Care labour: 8 sessions x 3 hours x 2 workers", "quantity": 48, "unit": "worker-hour", "unit_cost_cop": 100000},
+    {"id": "care_setup", "description": "Care venue/materials/setup", "quantity": 1, "unit": "allowance", "unit_cost_cop": 1200000},
+    {"id": "enterprise_delivery", "description": "Enterprise support delivery", "quantity": 6, "unit": "session", "unit_cost_cop": 2000000},
+    {"id": "enterprise_coaching", "description": "Enterprise coaching", "quantity": 4, "unit": "session", "unit_cost_cop": 1000000},
+    {"id": "enterprise_eval", "description": "Enterprise evaluation", "quantity": 1, "unit": "allowance", "unit_cost_cop": 2000000},
+    {"id": "market_delivery", "description": "Buyer and market linkage support", "quantity": 3, "unit": "session", "unit_cost_cop": 2000000},
+    {"id": "market_workshops", "description": "Market workshops", "quantity": 3, "unit": "session", "unit_cost_cop": 1000000},
+    {"id": "market_eval", "description": "Market evaluation", "quantity": 1, "unit": "allowance", "unit_cost_cop": 3000000}
+  ],
+  "parameters": [
+    {"id": "training_effect", "mean": 4.0, "sd": 1.5, "unit": "additional_outcomes", "basis": "Planning assumption", "rationale": "Synthetic baseline training effect for cohort A"},
+    {"id": "care_increment", "mean": 1.0, "sd": 2.0, "unit": "additional_outcomes", "basis": "Planning assumption", "rationale": "Synthetic incremental care effect, not an independent cohort"},
+    {"id": "enterprise_effect", "mean": 6.0, "sd": 2.0, "unit": "additional_outcomes", "basis": "Planning assumption", "rationale": "Synthetic enterprise effect for cohort B"},
+    {"id": "market_effect", "mean": 3.0, "sd": 1.2, "unit": "additional_outcomes", "basis": "Planning assumption", "rationale": "Synthetic market-linkage effect for cohort C"}
+  ],
+  "prior_dependence": "Independent underlying parameters; package covariance is induced by the mapping",
+  "packages": [
+    {"id": "T", "name": "Training + timing/transport", "cohort_id": "A", "weights": [1,0,0,0], "cost_line_ids": ["training","coordination","travel","training_admin","training_eval"]},
+    {"id": "TC", "name": "Training + timing/transport + care", "cohort_id": "A", "weights": [1,1,0,0], "cost_line_ids": ["training","coordination","travel","training_admin","training_eval","care_hours","care_setup"]},
+    {"id": "E", "name": "Enterprise support", "cohort_id": "B", "weights": [0,0,1,0], "cost_line_ids": ["enterprise_delivery","enterprise_coaching","enterprise_eval"]},
+    {"id": "M", "name": "Market linkage", "cohort_id": "C", "weights": [0,0,0,1], "cost_line_ids": ["market_delivery","market_workshops","market_eval"]}
+  ],
+  "mutually_exclusive_groups": [["T","TC"]],
+  "view": {
+    "id": "view_care_increment_v1", "weights": [0,1,0,0], "mean": 7.0, "sd": 1.0,
+    "unit": "additional_outcomes", "basis": "synthetic_independent_view",
+    "rationale": "Hypothetical new judgment that incremental care benefit is larger than the baseline belief",
+    "independent_of_prior": true,
+    "evidence_reference": null,
+    "revision_question": "Would an applicable comparative evaluation support an incremental care benefit for this cohort?"
+  },
+  "sensitivity_view_sd": [0.5,1.0,2.0,2.8284271247461903,3.0,5.0,10.0],
+  "limitations": ["All numerical inputs are synthetic", "Gaussian parameter uncertainty is unbounded and is not realised-outcome variability", "No cross-cohort spillovers or delivery-capacity constraints", "No NLP-derived effect or market-equilibrium prior", "Grant-only accounting; no repayable capital or financial ROI"]
+}

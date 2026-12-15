@@ -1,0 +1,184 @@
+Id,node_type,label,native_id,source_endpoint,is_observed,is_inferred,view,degree
+contrast_session:18,contrast_session,Sesión constraste,18,contrast-sessions,True,False,02_listening,6.0
+zone:37,zone,Necoclí,37,zones,True,False,02_listening,176.0
+network:63,network,Interactuar 2023,63,networks,True,False,02_listening,48.0
+topic:75,topic,Agriculture,75,topics,True,False,02_listening,101.0
+topic:70,topic,Tourism,70,topics,True,False,02_listening,70.0
+topic:68,topic,Services,68,topics,True,False,02_listening,83.0
+topic:51,topic,Commercialization,51,topics,True,False,02_listening,60.0
+contrast_session:19,contrast_session,Jornada de Contraste - Mesa económica Plataforma W4P,19,contrast-sessions,True,False,02_listening,5.0
+network:52,network,Codespa Colombia 2023,52,networks,True,False,02_listening,32.0
+contrast_session:20,contrast_session,"Jornada de Contraste, V. Limoncito, Agroinnova-Necoclí",20,contrast-sessions,True,False,02_listening,4.0
+network:95,network,Uniban 2025,95,networks,True,False,02_listening,22.0
+topic:76,topic,Climate Change,76,topics,True,False,02_listening,34.0
+contrast_session:21,contrast_session,Sesión de contraste W4P Necocli fase 2,21,contrast-sessions,True,False,02_listening,14.0
+topic:47,topic,Animal husbandry,47,topics,True,False,02_listening,19.0
+topic:48,topic,Business services,48,topics,True,False,02_listening,41.0
+topic:49,topic,Circular economy,49,topics,True,False,02_listening,42.0
+topic:50,topic,Collective entrepreneurship (women's groups),50,topics,True,False,02_listening,37.0
+topic:59,topic,Gender equality and inclusion,59,topics,True,False,02_listening,30.0
+topic:58,topic,Food products processing,58,topics,True,False,02_listening,47.0
+topic:61,topic,Innovation and new technologies,61,topics,True,False,02_listening,31.0
+topic:72,topic,Transversal activities,72,topics,True,False,02_listening,31.0
+topic:74,topic,Youth inclusion,74,topics,True,False,02_listening,31.0
+contrast_session:22,contrast_session,"Jornada de contraste, Mesa Agroempresarial Sostenible, Agroinnova-Necoclí",22,contrast-sessions,True,False,02_listening,11.0
+topic:53,topic,"Diversity, Equity and Inclusion",53,topics,True,False,02_listening,27.0
+topic:54,topic,Education,54,topics,True,False,02_listening,30.0
+perception:15,perception,Mulatos,15,perceptions,True,False,02_listening,2.0
+perception:16,perception,Caribia,16,perceptions,True,False,02_listening,2.0
+perception:17,perception,Orlidis Montes Plaza,17,perceptions,True,False,02_listening,2.0
+perception:18,perception,Ximena Narvaez Nuñez,18,perceptions,True,False,02_listening,2.0
+perception:19,perception,Liduvina García Martínez,19,perceptions,True,False,02_listening,2.0
+perception:20,perception,Sonia Narvaez,20,perceptions,True,False,02_listening,2.0
+topic:64,topic,Materials industry,64,topics,True,False,02_listening,13.0
+perception:21,perception,Delis Maria Guzmán Diaz,21,perceptions,True,False,02_listening,2.0
+perception:22,perception,Ana Isabel García,22,perceptions,True,False,02_listening,2.0
+perception:23,perception,Álvaro García Martínez,23,perceptions,True,False,02_listening,2.0
+perception:24,perception,Luz Marina Sarabria,24,perceptions,True,False,02_listening,2.0
+perception:25,perception,Matilde Mercado Márquez,25,perceptions,True,False,02_listening,2.0
+perception:26,perception,Celia Cruz Diaz Primera,26,perceptions,True,False,02_listening,2.0
+perception:27,perception,Carlos Ávila,27,perceptions,True,False,02_listening,2.0
+perception:28,perception,Sebastián Sotero Mercado,28,perceptions,True,False,02_listening,2.0
+perception:29,perception,Elsy Herrera Perez,29,perceptions,True,False,02_listening,2.0
+perception:30,perception,Linoris  Pérez Manchego,30,perceptions,True,False,02_listening,2.0
+perception:31,perception,ALBA LUCIA CORDOBA VELEZ,31,perceptions,True,False,02_listening,2.0
+perception:32,perception,MÓNICA HERRERA CÓRDOBA,32,perceptions,True,False,02_listening,2.0
+perception:33,perception,EYLIN JOHANA ROJAS HERNANDEZ,33,perceptions,True,False,02_listening,2.0
+perception:34,perception,MARIA GLORIA LONDOÑO BARRIENTOS,34,perceptions,True,False,02_listening,2.0
+perception:35,perception,Omar Suárez Argumedo,35,perceptions,True,False,02_listening,2.0
+perception:36,perception,MIRNA CABADIAS ALTAMIRANDA,36,perceptions,True,False,02_listening,2.0
+perception:37,perception,MARINA ESPITIA LOPEZ,37,perceptions,True,False,02_listening,2.0
+perception:38,perception,NAUDITH CELINA ALVAREZ DE HOYOS,38,perceptions,True,False,02_listening,2.0
+perception:39,perception,CARMEN ALICIA PEREZ GOMEZ,39,perceptions,True,False,02_listening,2.0
+perception:40,perception,LILIBETH ROQUEME REGINO,40,perceptions,True,False,02_listening,2.0
+perception:41,perception,ELENA PATRICIA SIERRA RAMOS,41,perceptions,True,False,02_listening,2.0
+perception:42,perception,PIEDAD SIERRA RAMOS,42,perceptions,True,False,02_listening,2.0
+perception:43,perception,ADALBERTO CHARRASQUIEL MARTINEZ,43,perceptions,True,False,02_listening,2.0
+perception:44,perception,[redacted],44,perceptions,True,False,02_listening,2.0
+perception:45,perception,[redacted],45,perceptions,True,False,02_listening,2.0
+perception:46,perception,DELFINA DEL CARMEN MARTINEZ LLORENTE,46,perceptions,True,False,02_listening,2.0
+perception:47,perception,JUAN DIEGO CHARRASQUIEL MARTINEZ,47,perceptions,True,False,02_listening,2.0
+perception:48,perception,RUBIELA DE JESUS OQUENDO ALVAREZ,48,perceptions,True,False,02_listening,2.0
+perception:49,perception,SUSANA SUAREZ FLOREZ,49,perceptions,True,False,02_listening,2.0
+perception:50,perception,Edier Emilio Suarez Borja,50,perceptions,True,False,02_listening,2.0
+perception:51,perception,JHON ALEXANDER CARDONA RESTREPO,51,perceptions,True,False,02_listening,2.0
+perception:52,perception,ROSA AMELIA HERNANDEZ CASTRO,52,perceptions,True,False,02_listening,2.0
+perception:53,perception,ANA TERESA RAMOS,53,perceptions,True,False,02_listening,2.0
+perception:54,perception,NARLIS VARGAS PEREZ,54,perceptions,True,False,02_listening,2.0
+perception:55,perception,YUBIS MORENO BERRIO,55,perceptions,True,False,02_listening,2.0
+perception:56,perception,Isaias Antonio Gaviria Rodriguez,56,perceptions,True,False,02_listening,2.0
+perception:57,perception,DORA CESILIA HERRERA CARRASCAL,57,perceptions,True,False,02_listening,2.0
+perception:58,perception,MIRIAN ELENA JULIO SOLAR,58,perceptions,True,False,02_listening,2.0
+perception:59,perception,MARLEDIS ALMANZA MARTINEZ,59,perceptions,True,False,02_listening,2.0
+perception:60,perception,NEDER LUIS CASTRO FERNANDEZ,60,perceptions,True,False,02_listening,2.0
+perception:61,perception,[redacted],61,perceptions,True,False,02_listening,2.0
+perception:62,perception,[redacted],62,perceptions,True,False,02_listening,2.0
+perception:63,perception,DANIS VARGAS OEREZ,63,perceptions,True,False,02_listening,2.0
+perception:64,perception,ROSALBA PEREZ BAENA,64,perceptions,True,False,02_listening,2.0
+perception:65,perception,CRUZ MARINA HERNANDEZ CASTRO,65,perceptions,True,False,02_listening,2.0
+perception:66,perception,KATHERINE RAMOS PASTRANA,66,perceptions,True,False,02_listening,2.0
+perception:67,perception,GEORGINA HUILA JULIO,67,perceptions,True,False,02_listening,2.0
+perception:68,perception,CAROLINA HOYOS CHAVERRA,68,perceptions,True,False,02_listening,2.0
+perception:69,perception,MARIELA TORDECILLA RADA,69,perceptions,True,False,02_listening,2.0
+perception:70,perception,Berludis Nuñez Campo,70,perceptions,True,False,02_listening,2.0
+perception:71,perception,Omar Suarez,71,perceptions,True,False,02_listening,2.0
+perception:72,perception,Loida Zapata,72,perceptions,True,False,02_listening,2.0
+perception:73,perception,Blanca Rosa Manga Ospino,73,perceptions,True,False,02_listening,2.0
+perception:77,perception,Productor platanero con encadenamiento comercial,77,perceptions,True,False,02_listening,2.0
+perception:78,perception,Productora cacaotera con encadenamiento comercial,78,perceptions,True,False,02_listening,2.0
+perception:79,perception,Emprendedora por identificación de oportunidad,79,perceptions,True,False,02_listening,4.0
+perception:80,perception,Emprendedora supliendo necesidades básicas,80,perceptions,True,False,02_listening,4.0
+perception:81,perception,Emprendedores en contextos escolares,81,perceptions,True,False,02_listening,6.0
+perception:82,perception,Mesa Agroempresarial Sostenible,82,perceptions,True,False,02_listening,10.0
+listening_session:100,listening_session,Entrevista a KELLY MENDOSA SUAREZ,100,session-listenings,True,False,02_listening,3.0
+listening_session:101,listening_session,Entrevistas y caracterización CODESPA,101,session-listenings,True,False,02_listening,4.0
+listening_session:102,listening_session,Entrevistas y caracterización Interactuar,102,session-listenings,True,False,02_listening,5.0
+topic:69,topic,Textile sector,69,topics,True,False,02_listening,24.0
+listening_session:103,listening_session,Entrevista a ALEJANDRINA SANTACRUZ MONTOYA,103,session-listenings,True,False,02_listening,3.0
+listening_session:104,listening_session,Entrevista NEIDER CHANTACA POLO,104,session-listenings,True,False,02_listening,3.0
+listening_session:105,listening_session,Entrevista a EBELI YESENIA MONTOYA TORRES,105,session-listenings,True,False,02_listening,4.0
+listening_session:106,listening_session,Grupo Focal Necoclí,106,session-listenings,True,False,02_listening,3.0
+listening_session:107,listening_session,Grupo Focal Comunitario 2. Ruta 1,107,session-listenings,True,False,02_listening,3.0
+listening_session:108,listening_session,Grupo Focal Comunitario 3. Ruta 2,108,session-listenings,True,False,02_listening,4.0
+listening_session:109,listening_session,Grupo Focal Comunitario 4. Ruta 2,109,session-listenings,True,False,02_listening,4.0
+listening_session:110,listening_session,Grupo Focal Comunitario 5. Asociaciones,110,session-listenings,True,False,02_listening,3.0
+listening_session:111,listening_session,Grupo Focal Comunitario 6. Jóvenes urbanos,111,session-listenings,True,False,02_listening,4.0
+listening_session:112,listening_session,Devolución Interactuar,112,session-listenings,True,False,02_listening,5.0
+listening_session:113,listening_session,Devolución Codespa El Hoyito,113,session-listenings,True,False,02_listening,5.0
+listening_session:114,listening_session,Devolución Marimonda,114,session-listenings,True,False,02_listening,2.0
+listening_session:115,listening_session,Devolución El Cativo,115,session-listenings,True,False,02_listening,5.0
+listening_session:116,listening_session,Devolución Resguardo El Volao,116,session-listenings,True,False,02_listening,5.0
+listening_session:117,listening_session,Devolución Asociaciones,117,session-listenings,True,False,02_listening,5.0
+listening_session:151,listening_session,"Jornada de escucha V. Limoncito, Agroinnova-Necoclí",151,session-listenings,True,False,02_listening,5.0
+listening_session:152,listening_session,"Jornada de escucha, V. Alto Rosario, Agroinnova-Necoclí",152,session-listenings,True,False,02_listening,4.0
+listening_session:153,listening_session,"Jornada de escucha, Mesa Agroempresarial Sostenible, Agroinnova-Necoclí.",153,session-listenings,True,False,02_listening,11.0
+listening_session:154,listening_session,"Jornada de escucha, I.E.R Las Changas, Agroinnova-Necoclí",154,session-listenings,True,False,02_listening,8.0
+listening_session:155,listening_session,"Jornada de escucha, Laboratorio Impulsando oportunidades, Agroinnova-Necoclí.",155,session-listenings,True,False,02_listening,6.0
+topic:66,topic,Microenterprise,66,topics,True,False,02_listening,6.0
+listening_session:156,listening_session,Compilado final Fase de Escucha-Agroinnova Necoclí.,156,session-listenings,True,False,02_listening,11.0
+listening_session:157,listening_session,Sesión escucha 1 W4P Fase 2 Necoclí,157,session-listenings,True,False,02_listening,7.0
+network:96,network,Codespa Colombia 2025,96,networks,True,False,02_listening,25.0
+listening_session:161,listening_session,Sesión escucha 2 W4P Necocli fase 2,161,session-listenings,True,False,02_listening,8.0
+listening_session:162,listening_session,Sesión escucha 3 W4P Necoclí fase 2,162,session-listenings,True,False,02_listening,6.0
+listening_session:163,listening_session,Sesión escucha 4 W4P Necoclí fase 2,163,session-listenings,True,False,02_listening,8.0
+listening_session:164,listening_session,Sesión escucha 5 W4P fase 2,164,session-listenings,True,False,02_listening,7.0
+listening_session:165,listening_session,Sesión escucha 6 W4P Necoclí fase 2,165,session-listenings,True,False,02_listening,10.0
+listening_session:166,listening_session,Sesión escucha 7 W4P Necoclí fase 2,166,session-listenings,True,False,02_listening,8.0
+listening_session:167,listening_session,Sesión escucha 8 Fase W4P Necoclí fase 2,167,session-listenings,True,False,02_listening,9.0
+listening_session:168,listening_session,Sesión escucha 9 W4P Necoclí fase 2,168,session-listenings,True,False,02_listening,8.0
+listening_session:169,listening_session,Sesión escucha 11 W4P Necoclí Fase 2,169,session-listenings,True,False,02_listening,8.0
+listening_session:170,listening_session,Sesion escucha 10 W4P Necoclí fase 2,170,session-listenings,True,False,02_listening,7.0
+topic:71,topic,Training,71,topics,True,False,02_listening,27.0
+listening_session:172,listening_session,Informe consolidado Fase Escucha W4P Necocli Fase 2,172,session-listenings,True,False,02_listening,14.0
+listening_session:175,listening_session,Informe consolidado Fase Escucha W4P Cartagena,175,session-listenings,True,False,02_listening,20.0
+zone:47,zone,Cartagena,47,zones,True,False,02_listening,20.0
+network:94,network,Conviventia 2025,94,networks,True,False,02_listening,20.0
+topic:56,topic,Financial,56,topics,True,False,02_listening,20.0
+topic:62,topic,Job placement,62,topics,True,False,02_listening,20.0
+topic:52,topic,Crafts,52,topics,True,False,02_listening,25.0
+listening_session:5,listening_session,Taller preparación fase de escucha W4P Colombia,5,session-listenings,True,False,02_listening,2.0
+listening_session:55,listening_session,Entrevista Individual - Asotriamor,55,session-listenings,True,False,02_listening,3.0
+listening_session:56,listening_session,Entrevista CORPORACIÓN SOLOARTE URABÁ,56,session-listenings,True,False,02_listening,4.0
+listening_session:57,listening_session,Entrevista IST ENLACES DARIÉN SAS,57,session-listenings,True,False,02_listening,2.0
+listening_session:58,listening_session,Entrevista ASITAPUR,58,session-listenings,True,False,02_listening,3.0
+listening_session:59,listening_session,Entrevista Agencia de Turismo Mi Huella en el Planeta,59,session-listenings,True,False,02_listening,3.0
+listening_session:60,listening_session,Entrevista NECOTUR,60,session-listenings,True,False,02_listening,3.0
+listening_session:61,listening_session,Entrevista YOCOTOURS,61,session-listenings,True,False,02_listening,3.0
+listening_session:62,listening_session,Entrevista Asociación de Pezca Pez Dorado,62,session-listenings,True,False,02_listening,3.0
+listening_session:63,listening_session,Entrevista Corporación Cultural El Totomo Encantado,63,session-listenings,True,False,02_listening,4.0
+listening_session:64,listening_session,Entrevista Agencia Operadora de Turismo TAKNAKUÉT,64,session-listenings,True,False,02_listening,4.0
+listening_session:65,listening_session,Entrevista ASOPLUN (Asociación de Plataneros de Pueblo Nuevo Unidos),65,session-listenings,True,False,02_listening,3.0
+listening_session:66,listening_session,Entrevista Empresa de Motocarros Pulmovil SAS,66,session-listenings,True,False,02_listening,3.0
+listening_session:67,listening_session,Entrevista CORPORACIÓN PLAYA EL PESCADOR,67,session-listenings,True,False,02_listening,3.0
+listening_session:68,listening_session,Entrevista individual,68,session-listenings,True,False,02_listening,3.0
+listening_session:69,listening_session,Entrevista individual ESTEFANIA VASQUEZ GIRALDO,69,session-listenings,True,False,02_listening,3.0
+listening_session:70,listening_session,Entrevistas y caracterización CODESPA,70,session-listenings,True,False,02_listening,6.0
+listening_session:71,listening_session,Sesiones de entrevista Interactuar,71,session-listenings,True,False,02_listening,5.0
+listening_session:72,listening_session,Entrevistas y caracterización CODESPA,72,session-listenings,True,False,02_listening,5.0
+listening_session:73,listening_session,Entrevistas y caracterización Interactuar,73,session-listenings,True,False,02_listening,4.0
+listening_session:74,listening_session,Entrevistas y caracterización CODESPA,74,session-listenings,True,False,02_listening,3.0
+listening_session:75,listening_session,Entrevistas y caracterización Interactuar,75,session-listenings,True,False,02_listening,4.0
+listening_session:76,listening_session,Entrevistas y caracterización Interactuar,76,session-listenings,True,False,02_listening,3.0
+listening_session:77,listening_session,Entrevistas y caracterización CODESPA,77,session-listenings,True,False,02_listening,3.0
+listening_session:78,listening_session,Entrevistas y caracterización Interactuar,78,session-listenings,True,False,02_listening,4.0
+listening_session:79,listening_session,Entrevistas y caracterización CODESPA,79,session-listenings,True,False,02_listening,4.0
+listening_session:80,listening_session,Entrevistas y caracterización CODESPA,80,session-listenings,True,False,02_listening,3.0
+listening_session:81,listening_session,Entrevistas y caracterización CODESPA,81,session-listenings,True,False,02_listening,3.0
+listening_session:82,listening_session,Entrevistas y caracterización Interactuar,82,session-listenings,True,False,02_listening,6.0
+listening_session:83,listening_session,Entrevistas y caracterización Interactuar,83,session-listenings,True,False,02_listening,3.0
+listening_session:84,listening_session,Entrevistas y caracterización Interactuar,84,session-listenings,True,False,02_listening,6.0
+listening_session:85,listening_session,Entrevistas y caracterización Interactuar,85,session-listenings,True,False,02_listening,6.0
+listening_session:86,listening_session,Entrevistas y caracterización Interactuar,86,session-listenings,True,False,02_listening,5.0
+listening_session:87,listening_session,Entrevistas y caracterización Interactuar,87,session-listenings,True,False,02_listening,4.0
+listening_session:88,listening_session,Entrevistas y caracterización Interactuar,88,session-listenings,True,False,02_listening,4.0
+listening_session:89,listening_session,Entrevistas y caracterización Interactuar,89,session-listenings,True,False,02_listening,5.0
+listening_session:90,listening_session,Entrevistas y caracterización Interactuar,90,session-listenings,True,False,02_listening,4.0
+listening_session:91,listening_session,Entrevistas y caracterización CODESPA,91,session-listenings,True,False,02_listening,4.0
+listening_session:92,listening_session,Entrevistas y caracterización CODESPA,92,session-listenings,True,False,02_listening,4.0
+listening_session:93,listening_session,Entrevistas y caracterización Interactuar,93,session-listenings,True,False,02_listening,3.0
+listening_session:94,listening_session,Entrevistas y caracterización Interactuar,94,session-listenings,True,False,02_listening,3.0
+listening_session:95,listening_session,Entrevistas y caracterización CODESPA,95,session-listenings,True,False,02_listening,3.0
+listening_session:96,listening_session,Entrevistas y caracterización Interactuar,96,session-listenings,True,False,02_listening,3.0
+listening_session:97,listening_session,Entrevistas y caracterización CODESPA,97,session-listenings,True,False,02_listening,4.0
+listening_session:98,listening_session,Entrevistas y caracterización Interactuar,98,session-listenings,True,False,02_listening,5.0
+listening_session:99,listening_session,Entrevistas y caracterización Interactuar,99,session-listenings,True,False,02_listening,3.0

@@ -1,0 +1,506 @@
+[
+  {
+    "epoch": 1,
+    "train": {
+      "link": 0.8967965245246887,
+      "isolation_score": 318.03656005859375,
+      "is_isolated": 0.7261865735054016,
+      "coordination_load": 1.4510680437088013,
+      "role_distribution": 0.7124233841896057,
+      "hedge_size": 0.9578117728233337,
+      "total": 161.59938049316406
+    },
+    "val": {
+      "link": 1.0739309787750244,
+      "isolation_score": 315.48907470703125,
+      "is_isolated": 0.6987307667732239,
+      "coordination_load": 1.3669463396072388,
+      "role_distribution": 0.6845812797546387,
+      "hedge_size": 0.870893657207489,
+      "total": 160.41131591796875,
+      "link_auc_val": 0.5286321771133273,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.0
+    }
+  },
+  {
+    "epoch": 2,
+    "train": {
+      "link": 0.8841427564620972,
+      "isolation_score": 316.2301025390625,
+      "is_isolated": 0.701714813709259,
+      "coordination_load": 1.4016035795211792,
+      "role_distribution": 0.6912904977798462,
+      "hedge_size": 0.8730420470237732,
+      "total": 160.61476135253906
+    },
+    "val": {
+      "link": 1.0708487033843994,
+      "isolation_score": 313.2184753417969,
+      "is_isolated": 0.6702022552490234,
+      "coordination_load": 1.2959483861923218,
+      "role_distribution": 0.6687626838684082,
+      "hedge_size": 0.7686342597007751,
+      "total": 159.189697265625,
+      "link_auc_val": 0.5801376785339715,
+      "isolation_acc_val": 0.25,
+      "isolation_recall_val": 0.0
+    }
+  },
+  {
+    "epoch": 3,
+    "train": {
+      "link": 0.9199845194816589,
+      "isolation_score": 314.52294921875,
+      "is_isolated": 0.679500937461853,
+      "coordination_load": 1.3063653707504272,
+      "role_distribution": 0.6756579875946045,
+      "hedge_size": 0.7867360711097717,
+      "total": 159.7089080810547
+    },
+    "val": {
+      "link": 1.0635262727737427,
+      "isolation_score": 311.3787536621094,
+      "is_isolated": 0.6489961743354797,
+      "coordination_load": 1.2320396900177002,
+      "role_distribution": 0.6542746424674988,
+      "hedge_size": 0.6636380553245544,
+      "total": 158.1864471435547,
+      "link_auc_val": 0.6007322514826186,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 4,
+    "train": {
+      "link": 0.9268020987510681,
+      "isolation_score": 311.7654113769531,
+      "is_isolated": 0.6649572253227234,
+      "coordination_load": 1.2824960947036743,
+      "role_distribution": 0.6620465517044067,
+      "hedge_size": 0.6806797385215759,
+      "total": 158.284423828125
+    },
+    "val": {
+      "link": 1.046393632888794,
+      "isolation_score": 309.86334228515625,
+      "is_isolated": 0.6319081783294678,
+      "coordination_load": 1.1810592412948608,
+      "role_distribution": 0.6400758028030396,
+      "hedge_size": 0.5601520538330078,
+      "total": 157.34461975097656,
+      "link_auc_val": 0.6219751720981674,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 5,
+    "train": {
+      "link": 0.8949204087257385,
+      "isolation_score": 310.5604248046875,
+      "is_isolated": 0.6441411375999451,
+      "coordination_load": 1.2056611776351929,
+      "role_distribution": 0.6437116861343384,
+      "hedge_size": 0.5715051889419556,
+      "total": 157.5647735595703
+    },
+    "val": {
+      "link": 1.0261703729629517,
+      "isolation_score": 308.5140075683594,
+      "is_isolated": 0.6179608106613159,
+      "coordination_load": 1.1446661949157715,
+      "role_distribution": 0.6250990033149719,
+      "hedge_size": 0.4651806950569153,
+      "total": 156.59332275390625,
+      "link_auc_val": 0.6403768044087641,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 6,
+    "train": {
+      "link": 0.871941089630127,
+      "isolation_score": 309.8980407714844,
+      "is_isolated": 0.6384509801864624,
+      "coordination_load": 1.160293698310852,
+      "role_distribution": 0.6300776600837708,
+      "hedge_size": 0.5128872990608215,
+      "total": 157.16360473632812
+    },
+    "val": {
+      "link": 1.005137324333191,
+      "isolation_score": 307.2934265136719,
+      "is_isolated": 0.6053714156150818,
+      "coordination_load": 1.1152805089950562,
+      "role_distribution": 0.610463559627533,
+      "hedge_size": 0.3802325427532196,
+      "total": 155.91249084472656,
+      "link_auc_val": 0.6544306935413131,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 7,
+    "train": {
+      "link": 0.9148696064949036,
+      "isolation_score": 308.2261657714844,
+      "is_isolated": 0.6208985447883606,
+      "coordination_load": 1.1534509658813477,
+      "role_distribution": 0.614676296710968,
+      "hedge_size": 0.41741785407066345,
+      "total": 156.3268280029297
+    },
+    "val": {
+      "link": 0.9835848212242126,
+      "isolation_score": 306.0123291015625,
+      "is_isolated": 0.5929241180419922,
+      "coordination_load": 1.0918012857437134,
+      "role_distribution": 0.5960931181907654,
+      "hedge_size": 0.3079822063446045,
+      "total": 155.2071533203125,
+      "link_auc_val": 0.6671497492420053,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 8,
+    "train": {
+      "link": 0.8522610664367676,
+      "isolation_score": 307.2585144042969,
+      "is_isolated": 0.6160953640937805,
+      "coordination_load": 1.1244498491287231,
+      "role_distribution": 0.5974867939949036,
+      "hedge_size": 0.3840581178665161,
+      "total": 155.7465362548828
+    },
+    "val": {
+      "link": 0.9628907442092896,
+      "isolation_score": 304.74639892578125,
+      "is_isolated": 0.5818312168121338,
+      "coordination_load": 1.0742613077163696,
+      "role_distribution": 0.5809887647628784,
+      "hedge_size": 0.25238025188446045,
+      "total": 154.51771545410156,
+      "link_auc_val": 0.6757498903529681,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 9,
+    "train": {
+      "link": 0.8681361675262451,
+      "isolation_score": 305.70379638671875,
+      "is_isolated": 0.6032219529151917,
+      "coordination_load": 1.0874733924865723,
+      "role_distribution": 0.5879412889480591,
+      "hedge_size": 0.3318612575531006,
+      "total": 154.9423065185547
+    },
+    "val": {
+      "link": 0.9417567253112793,
+      "isolation_score": 303.5653381347656,
+      "is_isolated": 0.5717877149581909,
+      "coordination_load": 1.0583677291870117,
+      "role_distribution": 0.5650802254676819,
+      "hedge_size": 0.21406804025173187,
+      "total": 153.8755645751953,
+      "link_auc_val": 0.6788390762952652,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 10,
+    "train": {
+      "link": 0.8710854053497314,
+      "isolation_score": 304.3675842285156,
+      "is_isolated": 0.5982123017311096,
+      "coordination_load": 1.0736603736877441,
+      "role_distribution": 0.5688589811325073,
+      "hedge_size": 0.2853374183177948,
+      "total": 154.24656677246094
+    },
+    "val": {
+      "link": 0.9213783740997314,
+      "isolation_score": 302.457763671875,
+      "is_isolated": 0.5623318552970886,
+      "coordination_load": 1.0458577871322632,
+      "role_distribution": 0.548942506313324,
+      "hedge_size": 0.1922997534275055,
+      "total": 153.2769012451172,
+      "link_auc_val": 0.6755401308136764,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 11,
+    "train": {
+      "link": 0.8342008590698242,
+      "isolation_score": 305.56903076171875,
+      "is_isolated": 0.5860003232955933,
+      "coordination_load": 1.0723572969436646,
+      "role_distribution": 0.5541958212852478,
+      "hedge_size": 0.26512619853019714,
+      "total": 154.79127502441406
+    },
+    "val": {
+      "link": 0.901820957660675,
+      "isolation_score": 301.3941650390625,
+      "is_isolated": 0.5529024004936218,
+      "coordination_load": 1.035308599472046,
+      "role_distribution": 0.5322652459144592,
+      "hedge_size": 0.18418285250663757,
+      "total": 152.7052001953125,
+      "link_auc_val": 0.6704868328216472,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 12,
+    "train": {
+      "link": 0.8576805591583252,
+      "isolation_score": 303.5450439453125,
+      "is_isolated": 0.5773248672485352,
+      "coordination_load": 1.046132206916809,
+      "role_distribution": 0.5394364595413208,
+      "hedge_size": 0.25432002544403076,
+      "total": 153.77523803710938
+    },
+    "val": {
+      "link": 0.8801503777503967,
+      "isolation_score": 300.4017639160156,
+      "is_isolated": 0.5446520447731018,
+      "coordination_load": 1.0262501239776611,
+      "role_distribution": 0.5152425765991211,
+      "hedge_size": 0.18730954825878143,
+      "total": 152.17092895507812,
+      "link_auc_val": 0.668408306477756,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 13,
+    "train": {
+      "link": 0.8489245176315308,
+      "isolation_score": 301.291259765625,
+      "is_isolated": 0.579929769039154,
+      "coordination_load": 1.0429130792617798,
+      "role_distribution": 0.5246725678443909,
+      "hedge_size": 0.23340728878974915,
+      "total": 152.62664794921875
+    },
+    "val": {
+      "link": 0.8603564500808716,
+      "isolation_score": 299.42431640625,
+      "is_isolated": 0.5378695726394653,
+      "coordination_load": 1.0186653137207031,
+      "role_distribution": 0.4976913034915924,
+      "hedge_size": 0.1969476193189621,
+      "total": 151.64886474609375,
+      "link_auc_val": 0.6689803779485517,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 14,
+    "train": {
+      "link": 0.8197447061538696,
+      "isolation_score": 301.2342224121094,
+      "is_isolated": 0.5617084503173828,
+      "coordination_load": 1.042460322380066,
+      "role_distribution": 0.5076807141304016,
+      "hedge_size": 0.2211247831583023,
+      "total": 152.54806518554688
+    },
+    "val": {
+      "link": 0.8419979810714722,
+      "isolation_score": 298.4685363769531,
+      "is_isolated": 0.5314342975616455,
+      "coordination_load": 1.0124833583831787,
+      "role_distribution": 0.4798651337623596,
+      "hedge_size": 0.20877957344055176,
+      "total": 151.14035034179688,
+      "link_auc_val": 0.6700482446940371,
+      "isolation_acc_val": 0.25,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 15,
+    "train": {
+      "link": 0.8072038888931274,
+      "isolation_score": 299.83721923828125,
+      "is_isolated": 0.5616151690483093,
+      "coordination_load": 1.0172436237335205,
+      "role_distribution": 0.4966445565223694,
+      "hedge_size": 0.23867322504520416,
+      "total": 151.82322692871094
+    },
+    "val": {
+      "link": 0.8258506655693054,
+      "isolation_score": 297.5672912597656,
+      "is_isolated": 0.5255900621414185,
+      "coordination_load": 1.007494568824768,
+      "role_distribution": 0.46185049414634705,
+      "hedge_size": 0.21882286667823792,
+      "total": 150.66168212890625,
+      "link_auc_val": 0.6732709139795199,
+      "isolation_acc_val": 0.25,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 16,
+    "train": {
+      "link": 0.8020778298377991,
+      "isolation_score": 298.5327453613281,
+      "is_isolated": 0.5472482442855835,
+      "coordination_load": 1.0225001573562622,
+      "role_distribution": 0.47791746258735657,
+      "hedge_size": 0.21899674832820892,
+      "total": 151.1470184326172
+    },
+    "val": {
+      "link": 0.811609148979187,
+      "isolation_score": 296.6827087402344,
+      "is_isolated": 0.5194736123085022,
+      "coordination_load": 1.003261923789978,
+      "role_distribution": 0.44409459829330444,
+      "hedge_size": 0.22505611181259155,
+      "total": 150.19264221191406,
+      "link_auc_val": 0.6746629545584562,
+      "isolation_acc_val": 0.25,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 17,
+    "train": {
+      "link": 0.8167409300804138,
+      "isolation_score": 298.47332763671875,
+      "is_isolated": 0.5554618835449219,
+      "coordination_load": 1.0152850151062012,
+      "role_distribution": 0.4610617458820343,
+      "hedge_size": 0.23911237716674805,
+      "total": 151.12908935546875
+    },
+    "val": {
+      "link": 0.79924476146698,
+      "isolation_score": 295.8362121582031,
+      "is_isolated": 0.5130597352981567,
+      "coordination_load": 1.0001789331436157,
+      "role_distribution": 0.42664578557014465,
+      "hedge_size": 0.22567228972911835,
+      "total": 149.7436981201172,
+      "link_auc_val": 0.6735569497149178,
+      "isolation_acc_val": 0.25,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 18,
+    "train": {
+      "link": 0.8260721564292908,
+      "isolation_score": 296.5779724121094,
+      "is_isolated": 0.5284862518310547,
+      "coordination_load": 1.0174044370651245,
+      "role_distribution": 0.4444754123687744,
+      "hedge_size": 0.26543736457824707,
+      "total": 150.1765899658203
+    },
+    "val": {
+      "link": 0.7880473136901855,
+      "isolation_score": 295.0285339355469,
+      "is_isolated": 0.5064708590507507,
+      "coordination_load": 0.9979689121246338,
+      "role_distribution": 0.40969905257225037,
+      "hedge_size": 0.2205549031496048,
+      "total": 149.31451416015625,
+      "link_auc_val": 0.6732899830285464,
+      "isolation_acc_val": 0.25,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 19,
+    "train": {
+      "link": 0.7957366704940796,
+      "isolation_score": 296.60113525390625,
+      "is_isolated": 0.5468774437904358,
+      "coordination_load": 1.0099037885665894,
+      "role_distribution": 0.43019554018974304,
+      "hedge_size": 0.2651650905609131,
+      "total": 150.1560821533203
+    },
+    "val": {
+      "link": 0.7783539295196533,
+      "isolation_score": 294.26220703125,
+      "is_isolated": 0.49963322281837463,
+      "coordination_load": 0.9964894652366638,
+      "role_distribution": 0.39328673481941223,
+      "hedge_size": 0.2092098593711853,
+      "total": 148.90646362304688,
+      "link_auc_val": 0.6736332259110238,
+      "isolation_acc_val": 0.25,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 20,
+    "train": {
+      "link": 0.7881689667701721,
+      "isolation_score": 295.8869323730469,
+      "is_isolated": 0.5329763293266296,
+      "coordination_load": 1.005041241645813,
+      "role_distribution": 0.41530829668045044,
+      "hedge_size": 0.21445757150650024,
+      "total": 149.7619171142578
+    },
+    "val": {
+      "link": 0.7704489231109619,
+      "isolation_score": 293.5189208984375,
+      "is_isolated": 0.4916515350341797,
+      "coordination_load": 0.9953064918518066,
+      "role_distribution": 0.3778553009033203,
+      "hedge_size": 0.19564969837665558,
+      "total": 148.51123046875,
+      "link_auc_val": 0.6713258709788142,
+      "isolation_acc_val": 0.25,
+      "isolation_recall_val": 0.5
+    }
+  },
+  {
+    "epoch": 21,
+    "train": {
+      "link": 0.7670581340789795,
+      "isolation_score": 296.0758972167969,
+      "is_isolated": 0.5226005911827087,
+      "coordination_load": 1.002005934715271,
+      "role_distribution": 0.4003978371620178,
+      "hedge_size": 0.24679721891880035,
+      "total": 149.8292236328125
+    },
+    "val": {
+      "link": 0.7635883092880249,
+      "isolation_score": 292.82440185546875,
+      "is_isolated": 0.48327621817588806,
+      "coordination_load": 0.9944736957550049,
+      "role_distribution": 0.3631861209869385,
+      "hedge_size": 0.18029779195785522,
+      "total": 148.14134216308594,
+      "link_auc_val": 0.6680078564481989,
+      "isolation_acc_val": 0.5,
+      "isolation_recall_val": 0.5
+    }
+  }
+]

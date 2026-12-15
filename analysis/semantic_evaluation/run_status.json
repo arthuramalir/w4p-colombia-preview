@@ -1,0 +1,45 @@
+{
+  "status": "completed",
+  "schema_version": "1.0",
+  "sample_size": 80,
+  "source_kinds": {
+    "document": 60,
+    "listening_account": 20
+  },
+  "splits": {
+    "development": 62,
+    "held_out": 18
+  },
+  "source_identity_status": {
+    "resolved": 58,
+    "ambiguous_spans": 1,
+    "ambiguous_documents": 1,
+    "record_field_identified": 20
+  },
+  "human_reviewed_claims": 0,
+  "semantic_accuracy": null,
+  "query_counts": {
+    "reported_barriers": 2,
+    "proposed_responses": 1,
+    "other_training_proposals": 4,
+    "reported_actions": 2,
+    "reported_outcomes": 0,
+    "related_response_candidates": 1,
+    "needs_context": 4,
+    "source_ambiguities": 1
+  },
+  "graph_nodes": 376,
+  "graph_edges": 576,
+  "source_fingerprints": {
+    "analysis/semantic_evidence.csv": "a3e5e769917cb7c34be48fe6092fd97c260202313387946c06b0446142b8eb75",
+    "analysis/embeddings/claims_index.csv": "8e3fd8dd2c51c3f286666451a4f647e6b900d458fb65a8d01e2f77da20793e2c",
+    "analysis/pdf_page_manifest.csv": "23fbdd93a3b499d5c2a478413c6fc43c2a4b395840d969955d10ea44fc2dc4c9",
+    "analysis/pdf_record_links.csv": "b4342aa96d047506220fd0af3b4b3c9a913c5a80110d09d86d7b3db874ad259c",
+    "raw/perceptions.json": "64c33ec2713e8fa21af1cef49b770e5f592fdb72072c6c81880a951d6eec932e",
+    "analysis/hypergraph_nodes.csv": "318f3122ce2cb7ad6b4df93c03fd9500b98711f370e27d1b58e5711508cce214",
+    "analysis/hypergraph_incidence.csv": "da02208651c1247d7e945c2d23e32cd98cec3a54eecb5e5f6e1109c9402875f4",
+    "redact_names.json": "e6e8f6f1bf9e08f40dc3a282d4a07489779b274e8c75ba46a4e01fec004a26d6"
+  },
+  "production_sources_unchanged": true,
+  "meaning": "Technical pipeline run with unreviewed draft labels; no semantic accuracy established."
+}

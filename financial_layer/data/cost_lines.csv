@@ -1,0 +1,58 @@
+package_id,line_id,description,cost_category,cost_type,quantity,unit,unit_price_cop,amount_base_cop,resource_value_cop,recurrence,timing_profile,valuation_method,provenance_class,source_note
+A1,A1-C01,Facilitator and coordinator time,staff,cash_direct,2.3,staff_month,2626357.5,6040622,0,project_period,delivery_standard,,synthetic_demo,1.5 x 2026 legal minimum wage is a synthetic planning assumption not a local quote
+A1,A1-C02,Facilitated sessions,delivery,cash_direct,8,session,450000,3600000,0,one_time,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A1,A1-C03,Field days and local travel,travel,cash_direct,8,field_day,400000,3200000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A1,A1-C04,Access support and prototype materials,access_materials,cash_direct,1,allowance,3500000,3500000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A1,A1-C05,Administration and contingency,administration,cash_admin,1,allowance,1659378,1659378,0,project_period,delivery_standard,,synthetic_demo,Synthetic balancing allowance
+A1,A1-N01,Use of meeting space,space,in_kind,8,session,200000,0,1600000,project_period,delivery_standard,synthetic rental equivalent,synthetic_demo,Synthetic non-cash resource value excluded from funder cash
+A1,A1-N02,Participant time,participant_time,participant_time,480,hour,,0,0,project_period,delivery_standard,not monetized,synthetic_demo,Hours are shown separately and not assigned a COP value
+A2,A2-C01,Coordinator time,staff,cash_direct,2,staff_month,2626357.5,5252715,0,project_period,delivery_standard,,synthetic_demo,1.5 x 2026 legal minimum wage is a synthetic planning assumption not a local quote
+A2,A2-C02,Care and access support,access,cash_direct,1,allowance,4000000,4000000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A2,A2-C03,Local transport,travel,cash_direct,5,trip,500000,2500000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A2,A2-C04,Access sessions,delivery,cash_direct,4,session,300000,1200000,0,one_time,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A2,A2-C05,Administration and contingency,administration,cash_admin,1,allowance,1047285,1047285,0,project_period,delivery_standard,,synthetic_demo,Synthetic balancing allowance
+A2,A2-N01,Partner-provided meeting space,space,in_kind,4,session,300000,0,1200000,project_period,delivery_standard,synthetic rental equivalent,synthetic_demo,Synthetic non-cash resource value excluded from funder cash
+A2,A2-N02,Participant time,participant_time,participant_time,192,hour,,0,0,project_period,delivery_standard,not monetized,synthetic_demo,Hours are shown separately and not assigned a COP value
+A3,A3-C01,Facilitator and technical support,staff,cash_direct,2.3,staff_month,2626357.5,6040622,0,project_period,delivery_standard,,synthetic_demo,1.5 x 2026 legal minimum wage is a synthetic planning assumption not a local quote
+A3,A3-C02,Clinic and workshop delivery,delivery,cash_direct,1,allowance,3200000,3200000,0,one_time,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A3,A3-C03,Field travel,travel,cash_direct,1,allowance,3000000,3000000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A3,A3-C04,Product materials and market support,materials_support,cash_direct,1,allowance,5000000,5000000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A3,A3-C05,Administration and contingency,administration,cash_admin,1,allowance,759378,759378,0,project_period,delivery_standard,,synthetic_demo,Synthetic balancing allowance
+A3,A3-N01,Shared equipment and space,space,in_kind,1,allowance,800000,0,800000,project_period,delivery_standard,synthetic replacement cost,synthetic_demo,Synthetic non-cash resource value excluded from funder cash
+A3,A3-N02,Participant time,participant_time,participant_time,288,hour,,0,0,project_period,delivery_standard,not monetized,synthetic_demo,Hours are shown separately and not assigned a COP value
+A4,A4-C01,Route facilitator time,staff,cash_direct,2.7,staff_month,2626357.5,7091165,0,project_period,delivery_standard,,synthetic_demo,1.5 x 2026 legal minimum wage is a synthetic planning assumption not a local quote
+A4,A4-C02,Route design sessions,delivery,cash_direct,1,allowance,4500000,4500000,0,one_time,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A4,A4-C03,Field travel,travel,cash_direct,1,allowance,4000000,4000000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A4,A4-C04,Prototype materials and access/safety,materials_access,cash_direct,1,allowance,5700000,5700000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A4,A4-C05,Administration and contingency,administration,cash_admin,1,allowance,2708835,2708835,0,project_period,delivery_standard,,synthetic_demo,Synthetic balancing allowance
+A4,A4-N01,Community venues and route support,space,in_kind,1,allowance,1500000,0,1500000,project_period,delivery_standard,synthetic replacement cost,synthetic_demo,Synthetic non-cash resource value excluded from funder cash
+A4,A4-N02,Participant time,participant_time,participant_time,192,hour,,0,0,project_period,delivery_standard,not monetized,synthetic_demo,Hours are shown separately and not assigned a COP value
+A5,A5-C01,Market lab facilitator time,staff,cash_direct,2.5,staff_month,2626357.5,6565894,0,project_period,delivery_standard,,synthetic_demo,1.5 x 2026 legal minimum wage is a synthetic planning assumption not a local quote
+A5,A5-C02,Youth market sessions,delivery,cash_direct,1,allowance,4000000,4000000,0,one_time,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A5,A5-C03,Customer discovery and market access,market_research,cash_direct,1,allowance,4200000,4200000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A5,A5-C04,Field travel and materials,travel_materials,cash_direct,1,allowance,5200000,5200000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A5,A5-C05,Administration and contingency,administration,cash_admin,1,allowance,2034106,2034106,0,project_period,delivery_standard,,synthetic_demo,Synthetic balancing allowance
+A5,A5-N01,Partner venue and market contacts,space,in_kind,1,allowance,1000000,0,1000000,project_period,delivery_standard,synthetic replacement cost,synthetic_demo,Synthetic non-cash resource value excluded from funder cash
+A5,A5-N02,Participant time,participant_time,participant_time,216,hour,,0,0,project_period,delivery_standard,not monetized,synthetic_demo,Hours are shown separately and not assigned a COP value
+A6,A6-C01,Quality specialist time,staff,cash_direct,3,staff_month,2626357.5,7879073,0,project_period,delivery_standard,,synthetic_demo,1.5 x 2026 legal minimum wage is a synthetic planning assumption not a local quote
+A6,A6-C02,Quality tests and materials,testing,cash_direct,1,allowance,7000000,7000000,0,one_time,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A6,A6-C03,Market linkage activities,market_linkage,cash_direct,1,allowance,5000000,5000000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A6,A6-C04,Field travel and product materials,travel_materials,cash_direct,1,allowance,7000000,7000000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A6,A6-C05,Administration and contingency,administration,cash_admin,1,allowance,3120927,3120927,0,project_period,delivery_standard,,synthetic_demo,Synthetic balancing allowance
+A6,A6-N01,Shared testing equipment,testing_equipment,in_kind,1,allowance,2000000,0,2000000,project_period,delivery_standard,synthetic replacement cost,synthetic_demo,Synthetic non-cash resource value excluded from funder cash
+A6,A6-N02,Participant time,participant_time,participant_time,216,hour,,0,0,project_period,delivery_standard,not monetized,synthetic_demo,Hours are shown separately and not assigned a COP value
+A7,A7-C01,Mobile promoter time,staff,cash_direct,2,staff_month,2626357.5,5252715,0,project_period,delivery_standard,,synthetic_demo,1.5 x 2026 legal minimum wage is a synthetic planning assumption not a local quote
+A7,A7-C02,Local field travel,travel,cash_direct,1,allowance,3000000,3000000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A7,A7-C03,Outreach sessions and materials,delivery,cash_direct,1,allowance,1200000,1200000,0,one_time,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A7,A7-C04,Connectivity and access support,communications_access,cash_direct,1,allowance,1250000,1250000,0,project_period,delivery_standard,,synthetic_demo,Synthetic planning allowance
+A7,A7-C05,Administration and contingency,administration,cash_admin,1,allowance,1297285,1297285,0,project_period,delivery_standard,,synthetic_demo,Synthetic balancing allowance
+A7,A7-N01,Partner space and local support,space,in_kind,1,allowance,1000000,0,1000000,project_period,delivery_standard,synthetic replacement cost,synthetic_demo,Synthetic non-cash resource value excluded from funder cash
+A7,A7-N02,Participant time,participant_time,participant_time,160,hour,,0,0,project_period,delivery_standard,not monetized,synthetic_demo,Hours are shown separately and not assigned a COP value
+M1,M1-C01,Measurement lead time,staff,cash_direct,1.5,staff_month,2626357.5,3939536,0,project_period,measurement_followup,,synthetic_demo,1.5 x 2026 legal minimum wage is a synthetic planning assumption not a local quote
+M1,M1-C02,Fieldwork and travel,travel,cash_direct,1,allowance,2000000,2000000,0,project_period,measurement_followup,,synthetic_demo,Synthetic planning allowance
+M1,M1-C03,Survey materials,materials,cash_direct,1,allowance,800000,800000,0,one_time,measurement_followup,,synthetic_demo,Synthetic planning allowance
+M1,M1-C04,Data processing,measurement,cash_direct,1,allowance,1200000,1200000,0,project_period,measurement_followup,,synthetic_demo,Synthetic planning allowance
+M1,M1-C05,Participant compensation,participation,cash_direct,1,allowance,500000,500000,0,one_time,measurement_followup,,synthetic_demo,Synthetic planning allowance
+M1,M1-C06,Administration and contingency,administration,cash_admin,1,allowance,560464,560464,0,project_period,measurement_followup,,synthetic_demo,Synthetic balancing allowance
+M1,M1-N01,Partner-provided meeting space,space,in_kind,1,allowance,400000,0,400000,project_period,measurement_followup,synthetic rental equivalent,synthetic_demo,Synthetic non-cash resource value excluded from funder cash
+M1,M1-N02,Respondent time,participant_time,participant_time,10,hour,,0,0,project_period,measurement_followup,not monetized,synthetic_demo,Hours are shown separately and not assigned a COP value

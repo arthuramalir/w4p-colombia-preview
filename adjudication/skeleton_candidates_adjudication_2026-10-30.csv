@@ -1,0 +1,61 @@
+candidate_id,decision,note,decided_by,decided_utc
+cand_001,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_002,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_003,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_004,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_005,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_006,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_007,reject,Is not recorded as a context,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_008,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_009,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_010,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_011,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_012,reject,It makes a conditional relation,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_013,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_014,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_015,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_016,reject,Not limited to context,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_017,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_018,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_019,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_020,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_021,reject,Is not related to context alone,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_022,reject,not related only to context,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_023,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_024,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_025,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_026,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_027,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_028,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_029,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_030,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_031,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_032,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_033,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_034,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_035,reject,afirmation ,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_036,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_037,reject,"creating new information, no context",Julen Larrañaga,2026-10-30 15:12 UTC
+cand_038,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_039,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_040,reject,The extracted relationship does not represent the content of the excerpt,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_041,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_042,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_043,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_044,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_045,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_046,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_047,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_048,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_049,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_050,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_051,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_052,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_053,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_054,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_055,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_056,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_057,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_058,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_059,accept,,Julen Larrañaga,2026-10-30 15:12 UTC
+cand_060,accept,,Julen Larrañaga,2026-10-30 15:12 UTC

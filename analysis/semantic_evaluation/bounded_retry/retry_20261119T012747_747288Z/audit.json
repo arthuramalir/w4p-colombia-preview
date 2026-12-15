@@ -1,0 +1,509 @@
+{
+  "version": "bounded_source_only_v1",
+  "parent_run": "run_20261110T213102_581273Z",
+  "parent_sample_sha256": "0c93fe2bd875c08a8c7cc8a978ea41331da488979e0195dc9c65aea264907a34",
+  "retry_directory": "retry_20261119T012747_747288Z",
+  "model_digest": "f72c60cabf6237b07f6e632b2c48d533cef25eda2efbd34bed21c5e9c01e6225",
+  "prompt_sha256": "8bc2f767013e81500ac709076dddc4ead5e7150d3a5a83ff8ab1b9a02af9ddfb",
+  "assessment": "Development replay on prior failures. Counts measure source-span acceptance only.",
+  "baseline_passages": 80,
+  "original_passages_with_propositions": 63,
+  "paired_passages": 17,
+  "original_propositions_in_paired_passages": 0,
+  "retry_propositions": 9,
+  "coverage_if_retries_added": 72,
+  "retry_dispositions": {
+    "draft_returned": 9,
+    "rejected": 8
+  },
+  "original_passages_by_quote_diagnostic_overlapping": {
+    "found_in_context_only": 9,
+    "wording_absent_from_target_and_context": 6,
+    "case_changed_in_target": 4
+  },
+  "rows": [
+    {
+      "passage_id": "passage_e7d1d5f5759cb618861b230b6137f3bdca6f8111a08469dd6b71ca2b09b368ae",
+      "source_text_sha256": "a64684d963f1283a459a4c23d5c52e955bff49be6b15456cac66c1126ced70b2",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "session-listenings:172",
+      "viewer_page": 31,
+      "retry_reply_sha256": "bca0e1cf549b0d423c01505e0e5bff39236f486d675119aba858a6f0832472ad",
+      "retry_result_sha256": "cd183cfa53ffc00890cd68640be3a863e109506e803cea5d93db604d8f8bc095",
+      "original_quote_diagnostics": [
+        "found_in_context_only"
+      ],
+      "original_status": "failed",
+      "retry_status": "completed",
+      "retry_disposition": "draft_returned",
+      "retry_propositions": 1,
+      "source_reading": {
+        "reading_en": "Domestic work and childcare continue to limit women’s participation in training sessions and workshops.",
+        "statement_status": "reported barrier",
+        "attribution_en": "A report describes women’s participation and names ASITAPUR, ACAMCOPAZ and ECOSOSTENIBLE. The passage gives no individual speaker.",
+        "limits_en": "The report gives no attendance count, individual explanation or provider of a response."
+      },
+      "review": {
+        "disposition": "withhold_draft",
+        "note_en": "The generated sentence repeats the Spanish barrier statement. It labels that barrier as a proposal and cites only the three organisation names. That span cannot support the claimed relationship."
+      }
+    },
+    {
+      "passage_id": "passage_263a8eb9f9b913d71fb6475a769b1a94955c72dba2d8da6c0f4802af2e72ad24",
+      "source_text_sha256": "5d5d0ac4134449f47be3c8f77c001d70caf438ec26101d2c4d4752b2699645f2",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "session-cocreations:33",
+      "viewer_page": 4,
+      "retry_reply_sha256": "38717eb51cce61bb5a3252de6163439fc1b58ac0a8176b8b6ce50ee151572a17",
+      "retry_result_sha256": "2aa53a3f3143fdf740d147d2750475e11b3fb0683f6d0dc88f66603e4ee937c6",
+      "original_quote_diagnostics": [
+        "wording_absent_from_target_and_context"
+      ],
+      "original_status": "failed",
+      "retry_status": "failed",
+      "retry_disposition": "rejected",
+      "retry_propositions": 0,
+      "source_reading": {
+        "reading_en": "The passage calls for affordable, accessible childcare and family care so women entrepreneurs and young women workers can balance work and family responsibilities.",
+        "statement_status": "proposed response",
+        "attribution_en": "A report lists the intended users. The proposal leaves the provider unspecified.",
+        "limits_en": "The purpose is explicit. Delivery, uptake and effects remain open."
+      },
+      "review": {
+        "disposition": "no_grounded_draft",
+        "note_en": "The retry kept a proposal label but copied Spanish and dropped the affordability and accessibility qualifications. Its rewritten quotation failed the source check."
+      }
+    },
+    {
+      "passage_id": "passage_4f27eb9fcb9b940f6977559bc532bead082f109f44ab76c7ac9d8768b06589a4",
+      "source_text_sha256": "89cb7c8497adbe35eef931b44b10f3fbffd438aa7fd6b8f2f251614e5d89cb60",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "session-listenings:175",
+      "viewer_page": 18,
+      "retry_reply_sha256": "b4b73951793f70964abcf693ab228901cd3f867d36aebb8f2dad416a2a0bc341",
+      "retry_result_sha256": "2aa53a3f3143fdf740d147d2750475e11b3fb0683f6d0dc88f66603e4ee937c6",
+      "original_quote_diagnostics": [
+        "case_changed_in_target"
+      ],
+      "original_status": "failed",
+      "retry_status": "failed",
+      "retry_disposition": "rejected",
+      "retry_propositions": 0,
+      "source_reading": {
+        "reading_en": "The report says family and community support networks helped people overcome childcare, scheduling and emotional support barriers during their job search.",
+        "statement_status": "reported explanation",
+        "attribution_en": "The report attributes this role to family and community networks. The passage identifies no individual speaker or beneficiary.",
+        "limits_en": "The account characterizes the support as essential. The passage gives no comparative effect estimate."
+      },
+      "review": {
+        "disposition": "no_grounded_draft",
+        "note_en": "The retry recast a report about past support as a proposal and repeated it in Spanish. Its quotation changed the opening capitalization and failed the source check."
+      }
+    },
+    {
+      "passage_id": "passage_3d7521a4a555ed7507dc2c2d7138a235ce72cbd8751e2d3416f69a97583ea0b3",
+      "source_text_sha256": "b1ea320db636828a808cafdd62862f6102545f40c3afd8acc7429e608df9c14e",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "session-listenings:156",
+      "viewer_page": 52,
+      "retry_reply_sha256": "ad934ad8d4bd2672bf45ecc6f2ec6e2f6c3595ebda9e8b750375f5e93a925d53",
+      "retry_result_sha256": "c6becf138cc7733826f8d4aeb2bc4372ea12678ec9d16ecc967462d05ac97f29",
+      "original_quote_diagnostics": [
+        "case_changed_in_target"
+      ],
+      "original_status": "failed",
+      "retry_status": "completed",
+      "retry_disposition": "draft_returned",
+      "retry_propositions": 1,
+      "source_reading": {
+        "reading_en": "The report identifies an opportunity for the laboratory to strengthen capabilities for consolidating businesses.",
+        "statement_status": "opportunity",
+        "attribution_en": "The report identifies the laboratory as the possible actor.",
+        "limits_en": "The passage does not say the laboratory delivered this work."
+      },
+      "review": {
+        "disposition": "withhold_draft",
+        "note_en": "The generated sentence copied the Spanish description of a possible opportunity. Its proposal label retains the prospective sense, but the model provides no usable English reading."
+      }
+    },
+    {
+      "passage_id": "passage_ae0711f38e04b4232e9c1ca8224179b0962edf62b12a09d76e5739de850617c1",
+      "source_text_sha256": "9ecc7804dbe02edf0ff73556a9d1e61a487d74fdb8837d173365f3393bdecfdf",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "newsletters:39",
+      "viewer_page": 1,
+      "retry_reply_sha256": "7837cc8861b7d980f568e1a77411961c4a557112b5ed632c21092b661ddd61f5",
+      "retry_result_sha256": "66dcb4764d2b47541d309f91868615ac1e3947e9e7e7e122d47480ac7757730a",
+      "original_quote_diagnostics": [
+        "found_in_context_only"
+      ],
+      "original_status": "failed",
+      "retry_status": "completed",
+      "retry_disposition": "draft_returned",
+      "retry_propositions": 1,
+      "source_reading": {
+        "reading_en": "The platform aims to improve income generation, especially for women and young people in Necoclí, through agriculture, agro-industry and tourism prototypes for employment and entrepreneurship.",
+        "statement_status": "stated aim",
+        "attribution_en": "A report describes the platform’s aim and the populations it emphasizes.",
+        "limits_en": "Stronger business ideas and regional growth are part of the stated ambition. The passage gives no measured income change."
+      },
+      "review": {
+        "disposition": "withhold_draft",
+        "note_en": "The model preserved the stated aim in Spanish and marked it as proposed. Its quote supports the income-generation aim but ends before the beneficiaries and mechanisms in its longer reading. It provides no usable English reading."
+      }
+    },
+    {
+      "passage_id": "passage_5e703c6ea79a51e42de4a512c50accc74d3caf662ea8356b910fbe0bebc844c8",
+      "source_text_sha256": "767655b50b22d175544ec4c9eb60e8b8d39207e4d26cf2ca700f89295a97e36c",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "workshops:4",
+      "viewer_page": 11,
+      "retry_reply_sha256": "2609821b4f8cd41c226687ee1954d4efa459b2bce4ddc7952a4afff744d0a4a0",
+      "retry_result_sha256": "7529e2d0c6764ed401d4efcd271d544353e303bdd0fb91e8c12524bf6214d4a7",
+      "original_quote_diagnostics": [
+        "found_in_context_only"
+      ],
+      "original_status": "failed",
+      "retry_status": "completed",
+      "retry_disposition": "draft_returned",
+      "retry_propositions": 1,
+      "source_reading": {
+        "reading_en": "The document review was completed. The context document was still being prepared.",
+        "statement_status": "completed work and work in progress",
+        "attribution_en": "The report records the status of the two tasks. It leaves the people performing them unspecified.",
+        "limits_en": "The two tasks have different completion states. Neither is described as a new proposal."
+      },
+      "review": {
+        "disposition": "withhold_draft",
+        "note_en": "The model paraphrases the finished review and the document under preparation in Spanish, then labels both as a proposal. The source reports two distinct stages of work."
+      }
+    },
+    {
+      "passage_id": "passage_912498afaa962aef619f4d85280b19543f3cd0040e0e17596b5213af72c87a60",
+      "source_text_sha256": "e053bbcc229c18d5187a4cf7c0393bdeb66edcb3afd1b746bb48db11bb7ea293",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "guides:29",
+      "viewer_page": 5,
+      "retry_reply_sha256": "4fbaefbefcb79005f094698c01df6e61f2648d81d4697982e2f806ddefaaa030",
+      "retry_result_sha256": "2aa53a3f3143fdf740d147d2750475e11b3fb0683f6d0dc88f66603e4ee937c6",
+      "original_quote_diagnostics": [
+        "found_in_context_only",
+        "wording_absent_from_target_and_context"
+      ],
+      "original_status": "failed",
+      "retry_status": "failed",
+      "retry_disposition": "rejected",
+      "retry_propositions": 0,
+      "source_reading": {
+        "reading_en": "By the time of the report, 80 houses had been turned into murals. The report says each design emerged from a conversation with the family living there.",
+        "statement_status": "reported action and count",
+        "attribution_en": "A report describes the households’ input. It does not name an artist in this passage.",
+        "limits_en": "The date behind ‘by now’ is unspecified. The report’s description of the experience is qualitative."
+      },
+      "review": {
+        "disposition": "no_grounded_draft",
+        "note_en": "The model returned the count of 80 murals in Spanish, mislabeled it as proposed and ended the quote with a period where the source continued with a comma. The source check rejected it."
+      }
+    },
+    {
+      "passage_id": "passage_bc96836b4f0295b4d44941a940618ad69eca5af5e8b78823d1503c3bac916e4d",
+      "source_text_sha256": "ba3ba3fcc7cedfd68bda239b9266ecdd84c142ab3b26886734df74c099b3d131",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "session-listenings:166",
+      "viewer_page": 2,
+      "retry_reply_sha256": "48b3fa1ce6265dd54c31b4922c87fbca924e77ceec2f63c66b9e2b238c9d97aa",
+      "retry_result_sha256": "5aba4a14819fbb3dd60ba803a1c2d3ac283752a9222261232aebdb07e19bd73a",
+      "original_quote_diagnostics": [
+        "found_in_context_only"
+      ],
+      "original_status": "failed",
+      "retry_status": "completed",
+      "retry_disposition": "draft_returned",
+      "retry_propositions": 1,
+      "source_reading": {
+        "reading_en": "The report describes overlapping orders at the same date and time and says insufficient labour limits the ability to fulfil them.",
+        "statement_status": "reported barrier and explanation",
+        "attribution_en": "The report describes the order-handling problem without naming a worker or organisation in this passage.",
+        "limits_en": "The shortage applies when orders coincide. No remedy, staffing figure or estimate of lost sales is stated."
+      },
+      "review": {
+        "disposition": "withhold_draft",
+        "note_en": "The model copied the reported shortage in Spanish, marked it as a proposal and set negation to false despite the explicit lack of enough labour. Its selected span omits the overlapping orders."
+      }
+    },
+    {
+      "passage_id": "passage_9ba1fc5f9ed7ca8f8ce2e4472d6ca7e01cec2308a08ece40594d9d6d5f24aab0",
+      "source_text_sha256": "27b6a4245b5a48f729f0e809f8c06938bce41a45dc8f9c6b94a41e029530c604",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "protots:253",
+      "viewer_page": 2,
+      "retry_reply_sha256": "3b54380bfc073c3a22f6365b16799b58f0dc98595e98f344fb91d8f856749edc",
+      "retry_result_sha256": "cc5f19764302f5e4d0b17f303a814030dc8144c484203e79bd29e732bfef96bd",
+      "original_quote_diagnostics": [
+        "found_in_context_only"
+      ],
+      "original_status": "failed",
+      "retry_status": "completed",
+      "retry_disposition": "draft_returned",
+      "retry_propositions": 1,
+      "source_reading": {
+        "reading_en": "Routes are being designed using geolocation tools, rates are being negotiated with local carriers, and acquiring a community vehicle is being explored.",
+        "statement_status": "work in progress and option under exploration",
+        "attribution_en": "A report describes these activities and names local carriers as negotiating counterparts. The organising actor is unspecified.",
+        "limits_en": "A vehicle purchase is under consideration. The passage reports no purchase, agreed rate or completed route redesign."
+      },
+      "review": {
+        "disposition": "withhold_draft",
+        "note_en": "The Spanish draft captures ongoing route design and its action label fits that part. It gives no English reading and covers neither the rate negotiations nor the exploration of a vehicle purchase."
+      }
+    },
+    {
+      "passage_id": "passage_0681969803f4e5184228898f913a6e3ca087df42a1fd6e3f0c3e1ea6fc69806f",
+      "source_text_sha256": "38612d34b155eff0097db8a241e696002d552710375bf9ee7ec82312704557cb",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "perceptions:82",
+      "viewer_page": 2,
+      "retry_reply_sha256": "1aadab51bf39fa0e39e447bc8bdd37ef78cf05cd8a038b1147d1e0b0a801ce49",
+      "retry_result_sha256": "2aa53a3f3143fdf740d147d2750475e11b3fb0683f6d0dc88f66603e4ee937c6",
+      "original_quote_diagnostics": [
+        "wording_absent_from_target_and_context"
+      ],
+      "original_status": "failed",
+      "retry_status": "failed",
+      "retry_disposition": "rejected",
+      "retry_propositions": 0,
+      "source_reading": {
+        "reading_en": "The passage sets a learning objective: understand how to coordinate specific actions that could benefit as many producers as possible, taking their range and diversity into account.",
+        "statement_status": "learning objective",
+        "attribution_en": "The report states the objective and identifies producers as potential beneficiaries. No coordinating actor is specified.",
+        "limits_en": "The possible benefit depends on which actions can be coordinated. Neither a chosen action nor a realized benefit is stated."
+      },
+      "review": {
+        "disposition": "no_grounded_draft",
+        "note_en": "The model restated the learning objective in Spanish and shortened its quotation, dropping the reference to producers’ diversity. The rewritten quotation failed the source check."
+      }
+    },
+    {
+      "passage_id": "passage_7d8537945954f2a71b13889d9e1519fac1c0e0fcbcf27db97da4de61fb3238ee",
+      "source_text_sha256": "a734d90169607d8c0e10b1467a06700e5a5f0214dc404677174a861e4873a7a9",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "events:27",
+      "viewer_page": 1,
+      "retry_reply_sha256": "fddf1086a8d1e31fc72c59452b2c85944536ead4b8c6c130a7b7684bf30c7c4d",
+      "retry_result_sha256": "2aa53a3f3143fdf740d147d2750475e11b3fb0683f6d0dc88f66603e4ee937c6",
+      "original_quote_diagnostics": [
+        "found_in_context_only"
+      ],
+      "original_status": "failed",
+      "retry_status": "failed",
+      "retry_disposition": "rejected",
+      "retry_propositions": 0,
+      "source_reading": {
+        "reading_en": "The passage is a line item for six screen banners.",
+        "statement_status": "item description",
+        "attribution_en": "A report lists an item and a quantity. The passage gives no speaker, recipient or organiser.",
+        "limits_en": "The fragment does not establish that anyone commissioned, produced or displayed the banners."
+      },
+      "review": {
+        "disposition": "no_grounded_draft",
+        "note_en": "The retry invented a negative statement that the passage mentioned no screen banner. The source actually lists six. Its invented quote failed the source check."
+      }
+    },
+    {
+      "passage_id": "passage_315ced988c43096c7d223f03a43f282e6bdc93e9c467e3c16a4390614f2b547e",
+      "source_text_sha256": "2e6ab6e54cfdd63f481b880a6f83381b51de6527c5a4f86575cf00bf7cf05266",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "communication-materials:56",
+      "viewer_page": 1,
+      "retry_reply_sha256": "882e0b78c294c3fd0b68c9eeed28fbea15fadb4d45b4e28ec63e5eb933ab52cb",
+      "retry_result_sha256": "78a21f7fa22c0246e51926cf116344f66503f10d2b0555918ae6ae3376d7a6cb",
+      "original_quote_diagnostics": [
+        "found_in_context_only"
+      ],
+      "original_status": "failed",
+      "retry_status": "completed",
+      "retry_disposition": "draft_returned",
+      "retry_propositions": 1,
+      "source_reading": {
+        "reading_en": "The passage lists 320 members and affiliates.",
+        "statement_status": "reported number",
+        "attribution_en": "The report’s fragment names the membership categories. It leaves the organisation unnamed.",
+        "limits_en": "This is one combined figure. The passage supplies no breakdown, date or activity."
+      },
+      "review": {
+        "disposition": "withhold_draft",
+        "note_en": "The exact quote supports a membership count. The model labels it as a proposal, writes the reading in Spanish, and puts an unsupported negative in its object field."
+      }
+    },
+    {
+      "passage_id": "passage_9ccfbf97636eb21ecd66d54ad5ad3ee296c073a28b459273ed19acd38464d474",
+      "source_text_sha256": "6b86b4e96eaffeb7f0a147625b2903c2de8cc41e9850a719669125e92c76b29e",
+      "source_kind": "document",
+      "source_voice": "report_summary",
+      "source_field": "pdf_text",
+      "source_record_key": "session-listenings:5",
+      "viewer_page": 20,
+      "retry_reply_sha256": "aa363f62a5f963492abc6a2664cf03fa0f5b960e40d4d27c5c9da14a1532675c",
+      "retry_result_sha256": "611e18efa2962334bc9220d158a5285e819fa683f2c75a901df0c8c7f419c085",
+      "original_quote_diagnostics": [
+        "found_in_context_only"
+      ],
+      "original_status": "failed",
+      "retry_status": "completed",
+      "retry_disposition": "draft_returned",
+      "retry_propositions": 1,
+      "source_reading": {
+        "reading_en": "The stated objective is to improve income generation, especially for women and young people in Necoclí, through prototypes in agriculture and tourism.",
+        "statement_status": "stated objective",
+        "attribution_en": "A report lists an objective and its intended beneficiaries. The passage leaves the implementing organisation unspecified.",
+        "limits_en": "The passage gives no measured income increase, timing or proof of implementation."
+      },
+      "review": {
+        "disposition": "withhold_draft",
+        "note_en": "The draft correctly treats income generation as an objective rather than a reported success, but it repeats the source sentence in Spanish. Its short selected phrase covers only the income objective."
+      }
+    },
+    {
+      "passage_id": "passage_bf5acc1289a0ca28dccac65098e7b03dc6c13f9e861f63bdf1a193a58340a8f5",
+      "source_text_sha256": "e5fc256f810f472b58de0156101d9f70dd979a9227f41b377aa065299eeb30fb",
+      "source_kind": "listening_account",
+      "source_voice": "facilitator_recorded_account",
+      "source_field": "retos",
+      "source_record_key": "perceptions:20",
+      "viewer_page": null,
+      "retry_reply_sha256": "40c37f79adfc2f7fa0a7de1d6f0425fe0b773187a98b2d69a38f0fac8f757ebb",
+      "retry_result_sha256": "a9595a0d24307cc8c7510650f36fd70702b49cf8c5da5a28c3a12bb2feb51891",
+      "original_quote_diagnostics": [
+        "wording_absent_from_target_and_context"
+      ],
+      "original_status": "failed",
+      "retry_status": "completed",
+      "retry_disposition": "draft_returned",
+      "retry_propositions": 1,
+      "source_reading": {
+        "reading_en": "A recorded challenges field lists volume and commercialization, production facilities, marketing, production and administration, and expanding production and sales.",
+        "statement_status": "recorded challenge list",
+        "attribution_en": "A facilitator recorded these points. The words identify no individual speaker, buyer or implementer.",
+        "limits_en": "The list does not establish increased sales, operational changes or an agreement to act."
+      },
+      "review": {
+        "disposition": "withhold_draft",
+        "note_en": "The model reproduced the list of challenges in Spanish and marked the entire list as a proposal. Its subject, verb and object fields split adjacent list items into a relationship the passage does not express."
+      }
+    },
+    {
+      "passage_id": "passage_2aa3fc55d47887a42296baf98902d7f7eb02cf00372357609e63eaaec48e0f08",
+      "source_text_sha256": "fcd347a7667f5c218c5815203c1614a9fabef4d0ff00a5f4a133b63c786b66fb",
+      "source_kind": "listening_account",
+      "source_voice": "facilitator_recorded_account",
+      "source_field": "oportunidades",
+      "source_record_key": "perceptions:70",
+      "viewer_page": null,
+      "retry_reply_sha256": "df8c7c358ed386e4e426b6f45aba8ed651cfb9aea9aabcfeab7a5a0fd629b710",
+      "retry_result_sha256": "2aa53a3f3143fdf740d147d2750475e11b3fb0683f6d0dc88f66603e4ee937c6",
+      "original_quote_diagnostics": [
+        "case_changed_in_target"
+      ],
+      "original_status": "failed",
+      "retry_status": "failed",
+      "retry_disposition": "rejected",
+      "retry_propositions": 0,
+      "source_reading": {
+        "reading_en": "A recorded opportunity mentions registering a brand, designing what appears to be a logo, and registering an exclusive garment.",
+        "statement_status": "recorded opportunity",
+        "attribution_en": "A facilitator recorded the opportunity. An applicant or implementing actor is unspecified.",
+        "limits_en": "The source wording for the design item appears mistyped. The list gives no confirmation that registration took place."
+      },
+      "review": {
+        "disposition": "no_grounded_draft",
+        "note_en": "The retry claimed a brand had been registered and labeled this as a performed action. The opportunity field lists registration as an option. The invented past-tense quotation failed the source check."
+      }
+    },
+    {
+      "passage_id": "passage_a328db6c1786a6673e845cbe95df3cd864b0fa6e9a6f46eb9c8ce3c2ff789fa3",
+      "source_text_sha256": "023b60a045085176a40e6dd932d2a94b799f6c9169b1bc4a5f4feec6c441bd9f",
+      "source_kind": "listening_account",
+      "source_voice": "facilitator_recorded_account",
+      "source_field": "oportunidades",
+      "source_record_key": "perceptions:62",
+      "viewer_page": null,
+      "retry_reply_sha256": "560d56f39b757576bbd5158db635ba0c72f6462a4c62d0c43813f674b26c0165",
+      "retry_result_sha256": "2aa53a3f3143fdf740d147d2750475e11b3fb0683f6d0dc88f66603e4ee937c6",
+      "original_quote_diagnostics": [
+        "case_changed_in_target",
+        "wording_absent_from_target_and_context"
+      ],
+      "original_status": "failed",
+      "retry_status": "failed",
+      "retry_disposition": "rejected",
+      "retry_propositions": 0,
+      "source_reading": {
+        "reading_en": "A recorded opportunity lists financial support, training and ongoing guidance.",
+        "statement_status": "recorded opportunity",
+        "attribution_en": "A facilitator recorded the list. The passage identifies no provider or recipient.",
+        "limits_en": "The presence of these items in an opportunity field leaves their availability, delivery and timing open."
+      },
+      "review": {
+        "disposition": "no_grounded_draft",
+        "note_en": "The retry asserted that support was being provided, put ‘facilitator’ in the relation field and labeled the sentence proposed. It regularized the source’s wording and its quotation failed the source check."
+      }
+    },
+    {
+      "passage_id": "passage_cec0fcae57523f2c3709fe5c2ee374f81a8aa741cb1e34e5db425f11157a8b07",
+      "source_text_sha256": "6501022702b86176ff58a098d3d4b2e60a6bb523d7c35a7f3728c31650dcdc56",
+      "source_kind": "listening_account",
+      "source_voice": "facilitator_recorded_account",
+      "source_field": "oportunidades",
+      "source_record_key": "perceptions:72",
+      "viewer_page": null,
+      "retry_reply_sha256": "ae6c6803bacbb907526e632c41aa287f72918fd49e4d09d0f13ffce8a5007f20",
+      "retry_result_sha256": "2aa53a3f3143fdf740d147d2750475e11b3fb0683f6d0dc88f66603e4ee937c6",
+      "original_quote_diagnostics": [
+        "wording_absent_from_target_and_context"
+      ],
+      "original_status": "failed",
+      "retry_status": "failed",
+      "retry_disposition": "rejected",
+      "retry_propositions": 0,
+      "source_reading": {
+        "reading_en": "A recorded opportunity describes financial support for improving what appear to be stands, adapting sales points and purchasing raw materials.",
+        "statement_status": "recorded opportunity",
+        "attribution_en": "A facilitator recorded the opportunity. The passage does not specify who would fund it or receive it.",
+        "limits_en": "Some source words appear mistyped. No purchase, commitment or completed works are recorded."
+      },
+      "review": {
+        "disposition": "no_grounded_draft",
+        "note_en": "The model now called the financial support proposed but paraphrased it in Spanish, adding a proposal phrase and smoothing the recorded wording. That quotation failed the source check."
+      }
+    }
+  ],
+  "review_provenance": "Assistant-authored working English readings and meaning checks on this development batch. English source summaries are separate from the model's generated output. Independent bilingual and stakeholder validation are pending.",
+  "review_dispositions": {
+    "withhold_draft": 9,
+    "no_grounded_draft": 8
+  }
+}

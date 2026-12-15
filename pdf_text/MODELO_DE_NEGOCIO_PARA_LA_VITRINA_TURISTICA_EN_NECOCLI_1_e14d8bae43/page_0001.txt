@@ -1,0 +1,21 @@
+MODELO DE NEGOCIO VITRINA DE MARKETING DIGITAL PARA NECOCLÍ 
+La implementación de una vitrina turística web en Necoclí representa una 
+oportunidad clave para fortalecer el sector turístico, facilitando la promoción y 
+accesibilidad a la oferta de atractivos naturales, culturales y recreativos del 
+municipio. Este tipo de plataforma permite integrar información estructurada 
+sobre rutas turísticas, servicios locales y experiencias disponibles, brindando a 
+los visitantes una herramienta confiable para planificar su estancia y explorar la 
+región de manera organizada. 
+Además de mejorar la visibilidad del destino, una vitrina digital contribuye al 
+desarrollo económico local, fortaleciendo la conexión entre turistas y prestadores 
+de servicios. Su implementación garantiza un acceso eficiente a la información, 
+optimiza la experiencia del visitante y promueve un turismo sostenible, alineado 
+con las necesidades del mercado y el crecimiento ordenado del sector en Necoclí. 
+ 
+Figura 1. Modelo de negocio   vitrina de marketing digital 
+ 
+Fuente: Elaboración propia. 
+ 
+Alcance del prototipo 
+El proyecto se desarrollará en un período de seis meses y se centrará en la 
+implementación de una vitrina turística funcional que facilite la promoción y

@@ -1,0 +1,14 @@
+scenario_id,package_id,indicator_id,multiplier,provenance_class,assumption_note
+trust_feedback_removed,A1,women_completers,0.85,synthetic_demo,Owner-set stress multiplier; not estimated
+trust_feedback_removed,A1,prototype_milestones,0.85,synthetic_demo,Owner-set stress multiplier; not estimated
+one_way_participation_trust,A1,women_completers,0.75,synthetic_demo,Owner-set stress multiplier; not estimated
+one_way_participation_trust,A1,prototype_milestones,0.75,synthetic_demo,Not an estimate of causal direction
+one_way_participation_trust,A3,women_completers,0.95,synthetic_demo,Owner-set stress multiplier; not estimated
+one_way_participation_trust,A3,prototype_milestones,0.95,synthetic_demo,Owner-set stress multiplier; not estimated
+care_burden_delayed,A1,women_completers,0.85,synthetic_demo,Owner-set stress multiplier; not estimated
+care_burden_delayed,A1,prototype_milestones,0.90,synthetic_demo,Owner-set stress multiplier; not estimated
+care_burden_delayed,A3,women_completers,0.90,synthetic_demo,Owner-set stress multiplier; not estimated
+care_burden_delayed,A3,prototype_milestones,0.95,synthetic_demo,Owner-set stress multiplier; not estimated
+delivery_disruption,A3,women_completers,0.60,synthetic_demo,40 percent lower synthetic delivery under disruption
+delivery_disruption,A3,prototype_milestones,0.60,synthetic_demo,40 percent lower synthetic delivery under disruption
+delivery_disruption,M1,followup_records,0.80,synthetic_demo,80 percent of planned cohort records completed

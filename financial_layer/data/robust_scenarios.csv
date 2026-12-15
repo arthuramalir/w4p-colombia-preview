@@ -1,0 +1,41 @@
+scenario_id,scenario_name,package_id,effect_case,effect_multiplier,cost_case,rationale,evidence_status
+reference,Reference assumptions,A1,base,1,base,Existing synthetic base contrasts and costs.,synthetic_assumption
+reference,Reference assumptions,A2,base,1,base,Existing synthetic base contrasts and costs.,synthetic_assumption
+reference,Reference assumptions,A3,base,1,base,Existing synthetic base contrasts and costs.,synthetic_assumption
+reference,Reference assumptions,A4,base,1,base,Existing synthetic base contrasts and costs.,synthetic_assumption
+reference,Reference assumptions,A5,base,1,base,Existing synthetic base contrasts and costs.,synthetic_assumption
+reference,Reference assumptions,A6,base,1,base,Existing synthetic base contrasts and costs.,synthetic_assumption
+reference,Reference assumptions,A7,base,1,base,Existing synthetic base contrasts and costs.,synthetic_assumption
+reference,Reference assumptions,M1,base,1,base,Existing synthetic base contrasts and costs.,synthetic_assumption
+weak_demand,Weak local demand,A1,low,1,base,Tourism and market-facing packages lose most or all modeled gains.,synthetic_assumption
+weak_demand,Weak local demand,A2,low,1,base,Tourism and market-facing packages lose most or all modeled gains.,synthetic_assumption
+weak_demand,Weak local demand,A3,low,1,base,Tourism and market-facing packages lose most or all modeled gains.,synthetic_assumption
+weak_demand,Weak local demand,A4,low,0,base,Tourism and market-facing packages lose most or all modeled gains.,synthetic_assumption
+weak_demand,Weak local demand,A5,low,0.25,base,Tourism and market-facing packages lose most or all modeled gains.,synthetic_assumption
+weak_demand,Weak local demand,A6,low,0.25,base,Tourism and market-facing packages lose most or all modeled gains.,synthetic_assumption
+weak_demand,Weak local demand,A7,low,1,base,Tourism and market-facing packages lose most or all modeled gains.,synthetic_assumption
+weak_demand,Weak local demand,M1,low,1,base,Tourism and market-facing packages lose most or all modeled gains.,synthetic_assumption
+access_delivery_failure,Access delivery failure,A1,base,0.4,base,Access bundle fails; enterprise circles and outreach lose modeled gains.,synthetic_assumption
+access_delivery_failure,Access delivery failure,A2,base,0,base,Access bundle fails; enterprise circles and outreach lose modeled gains.,synthetic_assumption
+access_delivery_failure,Access delivery failure,A3,base,1,base,Access bundle fails; enterprise circles and outreach lose modeled gains.,synthetic_assumption
+access_delivery_failure,Access delivery failure,A4,base,1,base,Access bundle fails; enterprise circles and outreach lose modeled gains.,synthetic_assumption
+access_delivery_failure,Access delivery failure,A5,base,1,base,Access bundle fails; enterprise circles and outreach lose modeled gains.,synthetic_assumption
+access_delivery_failure,Access delivery failure,A6,base,1,base,Access bundle fails; enterprise circles and outreach lose modeled gains.,synthetic_assumption
+access_delivery_failure,Access delivery failure,A7,base,0.4,base,Access bundle fails; enterprise circles and outreach lose modeled gains.,synthetic_assumption
+access_delivery_failure,Access delivery failure,M1,base,1,base,Access bundle fails; enterprise circles and outreach lose modeled gains.,synthetic_assumption
+cost_pressure,Cost pressure,A1,base,1,high,High package grant costs with unchanged base contrasts.,synthetic_assumption
+cost_pressure,Cost pressure,A2,base,1,high,High package grant costs with unchanged base contrasts.,synthetic_assumption
+cost_pressure,Cost pressure,A3,base,1,high,High package grant costs with unchanged base contrasts.,synthetic_assumption
+cost_pressure,Cost pressure,A4,base,1,high,High package grant costs with unchanged base contrasts.,synthetic_assumption
+cost_pressure,Cost pressure,A5,base,1,high,High package grant costs with unchanged base contrasts.,synthetic_assumption
+cost_pressure,Cost pressure,A6,base,1,high,High package grant costs with unchanged base contrasts.,synthetic_assumption
+cost_pressure,Cost pressure,A7,base,1,high,High package grant costs with unchanged base contrasts.,synthetic_assumption
+cost_pressure,Cost pressure,M1,base,1,high,High package grant costs with unchanged base contrasts.,synthetic_assumption
+no_additional_gain,No additional gain,A1,base,0,base,All additional employment contrasts are zero; costs still occur.,synthetic_assumption
+no_additional_gain,No additional gain,A2,base,0,base,All additional employment contrasts are zero; costs still occur.,synthetic_assumption
+no_additional_gain,No additional gain,A3,base,0,base,All additional employment contrasts are zero; costs still occur.,synthetic_assumption
+no_additional_gain,No additional gain,A4,base,0,base,All additional employment contrasts are zero; costs still occur.,synthetic_assumption
+no_additional_gain,No additional gain,A5,base,0,base,All additional employment contrasts are zero; costs still occur.,synthetic_assumption
+no_additional_gain,No additional gain,A6,base,0,base,All additional employment contrasts are zero; costs still occur.,synthetic_assumption
+no_additional_gain,No additional gain,A7,base,0,base,All additional employment contrasts are zero; costs still occur.,synthetic_assumption
+no_additional_gain,No additional gain,M1,base,0,base,All additional employment contrasts are zero; costs still occur.,synthetic_assumption

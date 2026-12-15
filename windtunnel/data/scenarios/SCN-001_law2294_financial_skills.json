@@ -1,0 +1,83 @@
+{
+  "scenario_id": "SCN-001",
+  "name": "Open-finance credit expansion × financial-management skills",
+  "status": "draft",
+  "question": "If credit access to rural producers expands (mandatory open finance under Ley 2294/2023), for whom does it help and for whom does it worsen outcomes?",
+  "origin": {
+    "label": "SOURCE-BACKED (verified listening corpus)",
+    "candidate_id": "cand_001",
+    "claim_id": "batch_01_p54-64:28",
+    "verbatim_es": "el acceso al crédito sin capacidades básicas de gestión financiera puede agravar la situación de los productores en lugar de mejorarla.",
+    "gloss_en": "access to credit without basic financial-management skills can worsen producers' situation rather than improve it",
+    "modality": "conditional",
+    "polarity": "negative (stated: 'puede agravar ... en lugar de mejorarla')",
+    "source_pdf": "Uniban_Escucha_Informe_Version_Final_12_06_159e1fa0ef.pdf",
+    "source_page": 59,
+    "source_record": "record 156 — Compilado final Fase de Escucha-Agroinnova Necocli (session-listenings, attachment 2506)",
+    "verified": true,
+    "adjudication": "accepted by arthur 2026-10-28 (adjudication/arthur_skeleton_candidates_adjudication_2026-10-28.csv); mapped LEAVE OUT of the pairwise skeleton (adjudication/variable_mapping_2026-10-28_amended.csv)",
+    "owner_note": "Open Finance (Law 2294/2023) stress-tests this mapping — arthur, cand_001 adjudication note"
+  },
+  "policy_context": {
+    "label": "SOURCE-BACKED (external public sources — NOT from the listening corpus)",
+    "law": "Ley 2294 de 2023 (Plan Nacional de Desarrollo 2022-2026, sanctioned 19 May 2023)",
+    "what_it_does": "Anchors Colombia's mandatory open-finance framework (Sistema de Finanzas Abiertas): moves financial-data sharing from a voluntary scheme to an obligatory one with user consent, widening lenders' (banks and fintechs) access to alternative data for credit scoring and thus credit supply to thin-file clients such as rural producers.",
+    "lever_in_scenario": "expanded credit access to producers via alternative-data scoring (direction only — no volume, no timing)",
+    "sources": [
+      "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=209510",
+      "https://www.ambitojuridico.com/noticias/comercial/analisis-finanzas-abiertas-en-colombia-del-experimento-voluntario-la-obligacion"
+    ],
+    "caveat": "The listening corpus did NOT study credit expansion or this law. It states the conditional risk that expansion meets when skills are missing."
+  },
+  "condition": {
+    "label": "SOURCE-BACKED (corpus claim, verbatim above)",
+    "statement": "credit without financial-management capacity worsens outcomes",
+    "cib_condition": "no credit without skills",
+    "actor_note": "the missing capacity is the PRODUCER's financial-management skill — explicitly not partner/NGO delivery capacity (v_org_capacity); that is why this relation was mapped leave-out of the pairwise skeleton and staged here as a conditional",
+    "skeleton_status": "candidate:finance_governance_capacity remains the only candidate object in the warrant, held out by decision 2026-10-28"
+  },
+  "axes": [
+    {
+      "id": "financial_skill",
+      "label": "ASSUMPTION (unitless index 0-1, unmeasured; candidate proxy: financial-literacy items in the follow-up survey)",
+      "range": [0.0, 1.0]
+    },
+    {
+      "id": "credit_access",
+      "label": "ASSUMPTION (policy lever, two states, direction only)",
+      "values": ["baseline", "expanded"]
+    }
+  ],
+  "rule": {
+    "label": "SYNTHETIC (owner-specified deterministic rule; direction only — no magnitude anywhere)",
+    "form": "direction(credit expansion) = helps iff financial_skill > theta, harms iff financial_skill < theta; equality is reported as the sign-flip boundary",
+    "theta": {
+      "meaning": "the skill threshold above which extra credit turns from risk into resource",
+      "range": [0.3, 0.9],
+      "status": "free, swept, never estimated",
+      "registry_ref": "not yet in the parameter registry — registered only if the draft survives M1 review (promotion_path)"
+    }
+  },
+  "outputs_what": [
+    "direction of the baseline-vs-expanded contrast (helps / harms) over the skill × theta grid",
+    "the critical skill line where the sign flips"
+  ],
+  "not_computed": [
+    "effect sizes of any kind",
+    "probabilities or confidence of any outcome",
+    "timelines or volumes of credit",
+    "which producers or zones are affected",
+    "ROI, payback or impact multiples",
+    "calibration against observed outcomes (none exists)"
+  ],
+  "do_not_say": [
+    "no forecast of what Ley 2294 credit expansion will do to producers",
+    "no claim that the corpus studied credit expansion (it states one conditional risk)",
+    "no best case as base case — the grid treats helps and harms symmetrically",
+    "synthetic direction output must never enter observed exports or KPI views"
+  ],
+  "labels_vocab": ["SOURCE-BACKED", "SYNTHETIC", "ASSUMPTION", "NOT COMPUTED"],
+  "promotion_path": "M1 stakeholder review of the condition and the rule → parameter registry rows (theta free with sweep range; skill proxy pinned to a measured item) → integration into the interim deterministic engine as a condition; until then this file is a draft, quotable only with its labels",
+  "created_by": "arthur",
+  "created_utc": "2026-10-28"
+}

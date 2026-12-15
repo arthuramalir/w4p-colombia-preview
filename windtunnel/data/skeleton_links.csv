@@ -1,0 +1,12 @@
+link_id,from,to,sign,lag_quarters,parameter_id,evidence_basis
+L1,v_women_participation,v_trust_zone,1,1,gain_g1,testimony (perceptions)
+L2,v_trust_zone,v_women_participation,1,1,trust_threshold_rural,tuned to KPI rate
+L3,v_reporting_burden,v_org_capacity,-1,2,crowding_out_g,free (hypothesis)
+L4,v_prototype_births,v_trust_zone,1,1,gain_g2,institutional causal claims
+L5,v_documented_records,v_reporting_burden,1,0,recording_cost,free
+L6,v_care_burden,v_women_participation,-1,1,care_burden_g,"5 claims reviewed 2026-10-28; SIGN OWNER-SET -1 (corpus states relation, not direction - A-05 flag; cand_014 states +1 for men's participation)"
+L7,v_gender_constraints,v_women_participation,-1,1,gender_constraints_g,"2 claims reviewed 2026-10-28; sign -1 STATED (inhibiting verb, batch_07:35)"
+E1,v_package_support,v_paid_work_12m,1,2,employment_transition_g,SYNTHETIC assumption 2026-10-31 (cohort contrast); no qualifying corpus claims
+E2,v_paid_work_12m,v_job_quality,1,1,job_quality_g,SYNTHETIC assumption 2026-10-31; no measured transition-to-quality link
+E3,v_care_burden,v_paid_work_12m,-1,1,care_burden_employment_g,SYNTHETIC extension of L6 2026-10-31; no paid-work claims in corpus
+E4,v_gender_constraints,v_paid_work_12m,-1,1,gender_constraints_employment_g,SYNTHETIC extension of L7 2026-10-31; no paid-work claims in corpus

@@ -1,0 +1,57 @@
+{
+  "run_id": "run_20261110T211107_522922Z",
+  "status": "interrupted_for_grounding_revision",
+  "started_utc": "2026-11-10T21:11:07.525128+00:00",
+  "contract": {
+    "sample_sha256": "0c93fe2bd875c08a8c7cc8a978ea41331da488979e0195dc9c65aea264907a34",
+    "provider": {
+      "provider": "ollama_loopback",
+      "model": "qwen2.5-coder:3b",
+      "model_digest": "f72c60cabf6237b07f6e632b2c48d533cef25eda2efbd34bed21c5e9c01e6225",
+      "base_url": "http://127.0.0.1:11434",
+      "options": {
+        "temperature": 0,
+        "seed": 20261110,
+        "num_predict": 1100,
+        "num_ctx": 8192,
+        "num_thread": 4
+      },
+      "prompt_version": "spanish_propositions_v1",
+      "prompt_sha256": "2007f783d1a8bd2693d00d175841ac197720745c12e132343753227e15d8ad21"
+    },
+    "code_hashes": {
+      "extract.py": "fc7844d971ba7282abe2e2a05910260e1f074c85c631d3e997f0050e264ec93d",
+      "extraction.py": "b5d185d5e2e6da54d1238cb010d6b123d2c93052d09a688d9786e6642a9e7ad3",
+      "extraction_schema.py": "14d70c9c2170f14d90871a3bec6a7c8b61046cabae30aed4ed85aee06230f178",
+      "proposition.schema.json": "0eedf9c7f24cb1a585abe636e4d1dd66b1ae346c0d7dccb3c4372c240c10d0ed",
+      "hyperbase_converter.py": "e017220d599a7a878d145479954592c8fc0c66c96b4e6b2ede8a541f9b728590",
+      "schema.py": "be00942185ae7916cdb1456d602d01ca3ef9a9af92b032f39f4a7f1fa7afd644"
+    },
+    "prompt_sha256": "2007f783d1a8bd2693d00d175841ac197720745c12e132343753227e15d8ad21",
+    "hyperbase_mode": "parse_all"
+  },
+  "sample_size": 80,
+  "progress": 3,
+  "methods": [
+    "lexical",
+    "llm",
+    "hyperbase"
+  ],
+  "semantic_accuracy": null,
+  "working_status": "automatic_unreviewed_drafts",
+  "assessment_scope": "Development/exploratory run, including prior held-out examples; no independent performance estimate",
+  "updated_utc": "2026-11-10T21:15:04.816600+00:00",
+  "counts": {
+    "lexical": {
+      "partial": 3
+    },
+    "llm": {
+      "completed": 1,
+      "failed": 2
+    },
+    "hyperbase": {
+      "partial": 3
+    }
+  },
+  "interruption_reason": "Live trial exposed PDF whitespace-normalisation failures; retained as diagnostic run, superseded by revised implementation."
+}

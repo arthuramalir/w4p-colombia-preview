@@ -1,0 +1,71 @@
+Id,node_type,label,native_id,source_endpoint,is_observed,is_inferred,view,degree
+external_entity:51,external_entity,Secretaría de agricultura y medio ambiente de Necoclí SAMA,51,external_entitities,True,False,06_zones_networks,30.0
+zone:37,zone,Necoclí,37,zones,True,False,06_zones_networks,67.0
+network:52,network,Codespa Colombia 2023,52,networks,True,False,06_zones_networks,32.0
+external_entity:52,external_entity,"Secretaría de Turismo, Productividad y Desarrollo Económico",52,external_entitities,True,False,06_zones_networks,26.0
+network:63,network,Interactuar 2023,63,networks,True,False,06_zones_networks,27.0
+external_entity:53,external_entity,"SENA- Complejo Tecnológico Agroindustrial, Pecuario y Turístico",53,external_entitities,True,False,06_zones_networks,26.0
+external_entity:54,external_entity,Cesde – Educación para el trabajo y el desarrollo humano,54,external_entitities,True,False,06_zones_networks,30.0
+external_entity:55,external_entity,Caja de compensación Familiar Comfenalco Antioquia,55,external_entitities,True,False,06_zones_networks,30.0
+external_entity:56,external_entity,Caja de compensación familiar de Antioquia - Comfama,56,external_entitities,True,False,06_zones_networks,30.0
+external_entity:57,external_entity,Corporación Mundial de la Mujer-De Mis Manos,57,external_entitities,True,False,06_zones_networks,30.0
+external_entity:6,external_entity,"Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.",6,external-entitities,True,False,06_zones_networks,1.0
+external_entity:61,external_entity,Universidad de Antioquia,61,external_entitities,True,False,06_zones_networks,26.0
+external_entity:62,external_entity,Cámara de Comercio de Urabá,62,external_entitities,True,False,06_zones_networks,26.0
+external_entity:63,external_entity,Asohofrucol Urabá,63,external_entitities,True,False,06_zones_networks,26.0
+external_entity:64,external_entity,Comité de ganaderos de Necoclí,64,external_entitities,True,False,06_zones_networks,26.0
+external_entity:65,external_entity,Cooperativa Integral Agropecuaria De Ganaderos Técnicos Y Profesionales De Urabá Norte - ATUN,65,external_entitities,True,False,06_zones_networks,26.0
+external_entity:66,external_entity,Corporación Fomentamos,66,external_entitities,True,False,06_zones_networks,26.0
+external_entity:67,external_entity,Corporación de Desarrollo y Paz de Córdoba y Urabá - Cordupaz,67,external_entitities,True,False,06_zones_networks,26.0
+external_entity:68,external_entity,Banco Agrario,68,external_entitities,True,False,06_zones_networks,30.0
+external_entity:69,external_entity,Asociación de Empresarios Turísticos y Comerciantes de Necoclí Asotunec,69,external_entitities,True,False,06_zones_networks,26.0
+external_entity:70,external_entity,"CRIIE - Centro Regional de Investigación, Innovación y Emprendimiento",70,external_entitities,True,False,06_zones_networks,26.0
+external_entity:71,external_entity,Fundación CFA - Cooperativa Financiera de Antioquia.,71,external_entitities,True,False,06_zones_networks,26.0
+external_entity:72,external_entity,Corporación Turística Urabá Darién Caribe,72,external_entitities,True,False,06_zones_networks,26.0
+external_entity:73,external_entity,Fundación Bancolombia - Bancolombia,73,external_entitities,True,False,06_zones_networks,26.0
+external_entity:74,external_entity,Federación Nacional de Comerciantes en la zona de Urabá - Fenalco,74,external_entitities,True,False,06_zones_networks,26.0
+external_entity:75,external_entity,Cotumar - Asociación Agropecuaria y de Turismo Rural,75,external_entitities,True,False,06_zones_networks,30.0
+external_entity:76,external_entity,Corporación Solo-Arte Uraba,76,external_entitities,True,False,06_zones_networks,30.0
+external_entity:77,external_entity,Corporación Cultural Totumo Encantado,77,external_entitities,True,False,06_zones_networks,30.0
+external_entity:78,external_entity,Asociación Agrícola y Pecuaria Torres y Amigos - Asitapur,78,external_entitities,True,False,06_zones_networks,30.0
+external_entity:79,external_entity,Asociación Agropecuaria Ecológica Sostenible Cativo ECOSOSTENIBLE CATIVO,79,external_entitities,True,False,06_zones_networks,30.0
+external_entity:81,external_entity,Asociación Agropecuaria y Lechera de Necoclí ASOALNEC,81,external_entitities,True,False,06_zones_networks,30.0
+external_entity:82,external_entity,Corporación Necoclí Tiene Magia,82,external_entitities,True,False,06_zones_networks,30.0
+external_entity:83,external_entity,Asociación De Productores Cacao Del Municipio De Necoclí Asoprone,83,external_entitities,True,False,06_zones_networks,26.0
+external_entity:85,external_entity,Colectivo Necoclí Joven,85,external_entitities,True,False,06_zones_networks,30.0
+external_entity:86,external_entity,Catifrut,86,external_entitities,True,False,06_zones_networks,30.0
+external_entity:88,external_entity,Fedecacao - Urabà,88,external-entitities,True,False,06_zones_networks,1.0
+external_entity:90,external_entity,Secretaría de Agricultura y Desarrollo Rural de Antioquia,90,external_entitities,True,False,06_zones_networks,26.0
+external_entity:92,external_entity,Empresa Pulmóvil S.A.S,92,external_entitities,True,False,06_zones_networks,30.0
+external_entity:93,external_entity,Colectivo Necoclí Joven,93,external_entitities,True,False,06_zones_networks,30.0
+external_entity:94,external_entity,Catifrut,94,external_entitities,True,False,06_zones_networks,30.0
+external_entity:95,external_entity,Gobernación de Antioquia - Programa Antójate de Antioquia,95,external_entitities,True,False,06_zones_networks,26.0
+zone:38,zone,Bogotá,38,zones,True,False,06_zones_networks,58.0
+w4p_entity:175,w4p_entity,Codespa Colombia,175,leader_entity,True,False,06_zones_networks,37.0
+w4p_entity:176,w4p_entity,Fundación Uniminuto,176,w4p_entities,True,False,06_zones_networks,30.0
+w4p_entity:177,w4p_entity,Octopus Force,177,w4p_entities,True,False,06_zones_networks,30.0
+w4p_entity:178,w4p_entity,Asociación Agropecuaria Ecológica Sostenible Cativo,178,w4p_entities,True,False,06_zones_networks,34.0
+prototype:250,prototype,Prototipo Vitrina Turística,250,prototypes,True,False,06_zones_networks,30.0
+prototype:251,prototype,Prototipo Rutas y Senderos Turísticos,251,prototypes,True,False,06_zones_networks,30.0
+prototype:252,prototype,Prototipo Sabores que conectan,252,prototypes,True,False,06_zones_networks,30.0
+prototype:253,prototype,Prototipo Sistema de Abastecimiento y Distribución de Insumos,253,prototypes,True,False,06_zones_networks,30.0
+prototype:254,prototype,Prototipo Promotoría Técnica Veredal,254,prototypes,True,False,06_zones_networks,30.0
+prototype:255,prototype,Prototipo Inversión inteligente,255,prototypes,True,False,06_zones_networks,30.0
+w4p_entity:201,w4p_entity,Corporación Interactuar,201,leader_entity,True,False,06_zones_networks,26.0
+w4p_entity:202,w4p_entity,Fundación Luker,202,w4p_entities,True,False,06_zones_networks,30.0
+w4p_entity:203,w4p_entity,Luker Chocolate,203,w4p_entities,True,False,06_zones_networks,30.0
+prototype:258,prototype,Prototipo Laboratorio Impulsando Oportunidades,258,prototypes,True,False,06_zones_networks,26.0
+prototype:259,prototype,Prototipo Escuela Agroempresarial Sostenible,259,prototypes,True,False,06_zones_networks,26.0
+prototype:260,prototype,Prototipo Red Colaborativa de Turismo,260,prototypes,True,False,06_zones_networks,26.0
+network:94,network,Conviventia 2025,94,networks,True,False,06_zones_networks,8.0
+zone:47,zone,Cartagena,47,zones,True,False,06_zones_networks,4.0
+w4p_entity:256,w4p_entity,Conviventia,256,leader_entity,True,False,06_zones_networks,4.0
+w4p_entity:258,w4p_entity,Corporación Universitaria Minuto de Dios - UNIMINUTO,258,w4p_entities,True,False,06_zones_networks,9.0
+network:95,network,Uniban 2025,95,networks,True,False,06_zones_networks,8.0
+w4p_entity:255,w4p_entity,Fundación Uniban,255,leader_entity,True,False,06_zones_networks,6.0
+w4p_entity:259,w4p_entity,Puerto Antioquia,259,w4p_entities,True,False,06_zones_networks,6.0
+w4p_entity:260,w4p_entity,Universidad de Antioquia - UdeA,260,w4p_entities,True,False,06_zones_networks,6.0
+network:96,network,Codespa Colombia 2025,96,networks,True,False,06_zones_networks,9.0
+w4p_entity:261,w4p_entity,Beneficial Returns LLC Colombia,261,w4p_entities,True,False,06_zones_networks,6.0
+prototype:268,prototype,Prototipo Mesa de Articulación Turística de Necoclí,268,prototypes,True,False,06_zones_networks,6.0
+prototype:267,prototype,Prototipo Mesa agroempresarial sostenible de Necoclí,267,protots,True,False,06_zones_networks,1.0

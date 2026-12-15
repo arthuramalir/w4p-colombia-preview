@@ -1,0 +1,26 @@
+{
+  "_tag": "synthetic_instrument - below the epistemic cut, never calibration evidence",
+  "seed": 20261021,
+  "zone_trust": {
+    "necocli": 0.45,
+    "bogota": 0.3,
+    "cartagena": 0.55
+  },
+  "trust_gain_per_session": 0.15,
+  "sd_bias": 0.07,
+  "fatigue_threshold": 4,
+  "p_referral_true": 0.45,
+  "p_referral_after_fingerprint": 0.5914,
+  "missing_inviter": 0.08,
+  "crowding_out_g": 0.2,
+  "recording_cost_skeleton": 0.05,
+  "recording_cost_hours_per_record": 0.5,
+  "roster_tie_p": {
+    "thematic": 0.35,
+    "infrastructure": 0.25,
+    "institutional": 0.15,
+    "funding": 0.12
+  },
+  "funding_hub_share": 0.7,
+  "adoption_rate": 0.18
+}

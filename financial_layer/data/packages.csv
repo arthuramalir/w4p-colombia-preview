@@ -1,0 +1,9 @@
+package_id,package_name,package_type,zones,stage,horizon_months,cost_low_cop,cost_base_cop,cost_high_cop,delivery_coverage,decision_status,provenance_class,causal_status,description
+A1,Women-led enterprise circle,delivery,Necoclí,co_create,12,15000000,18000000,23000000,true,candidate,synthetic_demo,not_a_causal_effect,Facilitated enterprise sessions with a prototype pathway
+A2,Care and transport access bundle,delivery,Necoclí;Mulatos,access_support,12,11000000,14000000,19000000,true,candidate,synthetic_demo,not_a_causal_effect,Access support paired with local sessions
+A3,Agroenterprise clinic,delivery,El Totumo,prototype,12,14000000,18000000,24000000,true,candidate,synthetic_demo,not_a_causal_effect,Product and prototype support for agroenterprise teams
+A4,Community tourism route sprint,delivery,Necoclí,prototype,12,18000000,24000000,32000000,true,candidate,synthetic_demo,not_a_causal_effect,Short route-design and validation sprint
+A5,Youth market lab,delivery,Mulatos,prototype,12,16000000,22000000,30000000,true,candidate,synthetic_demo,not_a_causal_effect,Youth-led customer discovery and market testing
+A6,Product quality and market linkage,delivery,El Totumo,accelerate,12,24000000,30000000,40000000,true,candidate,synthetic_demo,not_a_causal_effect,Quality support with market-linkage activities
+A7,Mobile promoter outreach,delivery,Mulatos,listen,12,9000000,12000000,18000000,true,candidate,synthetic_demo,not_a_causal_effect,Mobile outreach and referral support
+M1,Follow-up measurement for four distinct cohorts,measurement,Necoclí;Mulatos;El Totumo,follow_up,12,7000000,9000000,14000000,false,candidate,synthetic_demo,not_a_causal_effect,Follow-up measurement; not a delivery-zone coverage package

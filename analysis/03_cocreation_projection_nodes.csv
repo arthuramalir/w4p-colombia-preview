@@ -1,0 +1,72 @@
+Id,node_type,label,native_id,source_endpoint,is_observed,is_inferred,view,degree
+contrast_session:18,contrast_session,Sesión constraste,18,contrast-sessions,True,False,03_cocreation,26.0
+zone:37,zone,Necoclí,37,zones,True,False,03_cocreation,70.0
+network:63,network,Interactuar 2023,63,networks,True,False,03_cocreation,37.0
+w4p_entity:175,w4p_entity,Codespa Colombia,175,leader_entity,True,False,03_cocreation,62.0
+w4p_entity:201,w4p_entity,Corporación Interactuar,201,leader_entity,True,False,03_cocreation,36.0
+w4p_entity:178,w4p_entity,Asociación Agropecuaria Ecológica Sostenible Cativo,178,w4p_entities,True,False,03_cocreation,50.0
+w4p_entity:258,w4p_entity,Corporación Universitaria Minuto de Dios - UNIMINUTO,258,w4p_entities,True,False,03_cocreation,35.0
+w4p_entity:202,w4p_entity,Fundación Luker,202,w4p_entities,True,False,03_cocreation,35.0
+w4p_entity:176,w4p_entity,Fundación Uniminuto,176,w4p_entities,True,False,03_cocreation,50.0
+w4p_entity:203,w4p_entity,Luker Chocolate,203,w4p_entities,True,False,03_cocreation,45.0
+external_entity:52,external_entity,"Secretaría de Turismo, Productividad y Desarrollo Económico",52,external_entitities,True,False,03_cocreation,35.0
+external_entity:53,external_entity,"SENA- Complejo Tecnológico Agroindustrial, Pecuario y Turístico",53,external_entitities,True,False,03_cocreation,42.0
+external_entity:51,external_entity,Secretaría de agricultura y medio ambiente de Necoclí SAMA,51,external_entitities,True,False,03_cocreation,35.0
+external_entity:70,external_entity,"CRIIE - Centro Regional de Investigación, Innovación y Emprendimiento",70,external_entitities,True,False,03_cocreation,26.0
+external_entity:75,external_entity,Cotumar - Asociación Agropecuaria y de Turismo Rural,75,external_entitities,True,False,03_cocreation,44.0
+external_entity:72,external_entity,Corporación Turística Urabá Darién Caribe,72,external_entitities,True,False,03_cocreation,26.0
+external_entity:82,external_entity,Corporación Necoclí Tiene Magia,82,external_entitities,True,False,03_cocreation,44.0
+external_entity:76,external_entity,Corporación Solo-Arte Uraba,76,external_entitities,True,False,03_cocreation,44.0
+external_entity:57,external_entity,Corporación Mundial de la Mujer-De Mis Manos,57,external_entitities,True,False,03_cocreation,35.0
+external_entity:67,external_entity,Corporación de Desarrollo y Paz de Córdoba y Urabá - Cordupaz,67,external_entitities,True,False,03_cocreation,26.0
+external_entity:77,external_entity,Corporación Cultural Totumo Encantado,77,external_entitities,True,False,03_cocreation,26.0
+external_entity:55,external_entity,Caja de compensación Familiar Comfenalco Antioquia,55,external_entitities,True,False,03_cocreation,45.0
+external_entity:63,external_entity,Asohofrucol Urabá,63,external_entitities,True,False,03_cocreation,26.0
+topic:75,topic,Agriculture,75,topics,True,False,03_cocreation,64.0
+topic:70,topic,Tourism,70,topics,True,False,03_cocreation,59.0
+topic:68,topic,Services,68,topics,True,False,03_cocreation,45.0
+topic:51,topic,Commercialization,51,topics,True,False,03_cocreation,53.0
+contrast_session:19,contrast_session,Jornada de Contraste - Mesa económica Plataforma W4P,19,contrast-sessions,True,False,03_cocreation,24.0
+network:52,network,Codespa Colombia 2023,52,networks,True,False,03_cocreation,30.0
+w4p_entity:177,w4p_entity,Octopus Force,177,w4p_entities,True,False,03_cocreation,24.0
+external_entity:78,external_entity,Asociación Agrícola y Pecuaria Torres y Amigos - Asitapur,78,external_entitities,True,False,03_cocreation,43.0
+external_entity:83,external_entity,Asociación De Productores Cacao Del Municipio De Necoclí Asoprone,83,external_entitities,True,False,03_cocreation,25.0
+external_entity:56,external_entity,Caja de compensación familiar de Antioquia - Comfama,56,external_entitities,True,False,03_cocreation,42.0
+external_entity:54,external_entity,Cesde – Educación para el trabajo y el desarrollo humano,54,external_entitities,True,False,03_cocreation,24.0
+external_entity:81,external_entity,Asociación Agropecuaria y Lechera de Necoclí ASOALNEC,81,external_entitities,True,False,03_cocreation,44.0
+external_entity:79,external_entity,Asociación Agropecuaria Ecológica Sostenible Cativo ECOSOSTENIBLE CATIVO,79,external_entitities,True,False,03_cocreation,43.0
+contrast_session:20,contrast_session,"Jornada de Contraste, V. Limoncito, Agroinnova-Necoclí",20,contrast-sessions,True,False,03_cocreation,5.0
+network:95,network,Uniban 2025,95,networks,True,False,03_cocreation,17.0
+w4p_entity:255,w4p_entity,Fundación Uniban,255,leader_entity,True,False,03_cocreation,17.0
+topic:76,topic,Climate Change,76,topics,True,False,03_cocreation,38.0
+contrast_session:21,contrast_session,Sesión de contraste W4P Necocli fase 2,21,contrast-sessions,True,False,03_cocreation,27.0
+external_entity:80,external_entity,Asociación de Campesinos Cosechas de Paz ACAMCOPAZ,80,external-entitities,True,False,03_cocreation,27.0
+external_entity:86,external_entity,Catifrut,86,external_entitities,True,False,03_cocreation,27.0
+external_entity:93,external_entity,Colectivo Necoclí Joven,93,external_entitities,True,False,03_cocreation,27.0
+external_entity:92,external_entity,Empresa Pulmóvil S.A.S,92,external_entitities,True,False,03_cocreation,27.0
+topic:47,topic,Animal husbandry,47,topics,True,False,03_cocreation,27.0
+topic:48,topic,Business services,48,topics,True,False,03_cocreation,27.0
+topic:49,topic,Circular economy,49,topics,True,False,03_cocreation,37.0
+topic:50,topic,Collective entrepreneurship (women's groups),50,topics,True,False,03_cocreation,27.0
+topic:59,topic,Gender equality and inclusion,59,topics,True,False,03_cocreation,27.0
+topic:58,topic,Food products processing,58,topics,True,False,03_cocreation,37.0
+topic:61,topic,Innovation and new technologies,61,topics,True,False,03_cocreation,39.0
+topic:72,topic,Transversal activities,72,topics,True,False,03_cocreation,32.0
+topic:74,topic,Youth inclusion,74,topics,True,False,03_cocreation,27.0
+contrast_session:22,contrast_session,"Jornada de contraste, Mesa Agroempresarial Sostenible, Agroinnova-Necoclí",22,contrast-sessions,True,False,03_cocreation,16.0
+w4p_entity:259,w4p_entity,Puerto Antioquia,259,w4p_entities,True,False,03_cocreation,16.0
+topic:53,topic,"Diversity, Equity and Inclusion",53,topics,True,False,03_cocreation,16.0
+topic:54,topic,Education,54,topics,True,False,03_cocreation,22.0
+cocreation_session:22,cocreation_session,Mesa Co-Creación Agro Reto: Fuentes de Financiación,22,session-cocreations,True,False,03_cocreation,4.0
+cocreation_session:23,cocreation_session,Mesa Co-Creación Agro Reto: Procesos técnicos y tecnológicos,23,session-cocreations,True,False,03_cocreation,3.0
+cocreation_session:24,cocreation_session,Mesa Co-Creación Turismo Reto: Infraestructura,24,session-cocreations,True,False,03_cocreation,7.0
+external_entity:69,external_entity,Asociación de Empresarios Turísticos y Comerciantes de Necoclí Asotunec,69,external_entitities,True,False,03_cocreation,13.0
+cocreation_session:25,cocreation_session,Mesa Co-Creación Turismo Reto: Mercadeo y comercialización,25,session-cocreations,True,False,03_cocreation,8.0
+cocreation_session:26,cocreation_session,Mesa Co-Creación Turismo Reto: Apoyo institucional y trabajo colectivo,26,session-cocreations,True,False,03_cocreation,8.0
+cocreation_session:27,cocreation_session,Mesa Co-Creación Turismo Reto: Capacitación,27,session-cocreations,True,False,03_cocreation,8.0
+cocreation_session:28,cocreation_session,Grupo Focal Comunitario 1. Ruta 1. Agropecuario Agroindustria,28,session-cocreations,True,False,03_cocreation,4.0
+cocreation_session:29,cocreation_session,Grupo Focal Comunitario 2. Ruta 1. Agropecuario Agroindustria,29,session-cocreations,True,False,03_cocreation,4.0
+cocreation_session:30,cocreation_session,Grupo Focal Comunitario 3. Ruta 2 Agropecuario Agroindustria Turismo,30,session-cocreations,True,False,03_cocreation,5.0
+cocreation_session:31,cocreation_session,Grupo Focal Comunitario 4. Ruta 2 Agropecuario Agroindustria Turismo,31,session-cocreations,True,False,03_cocreation,5.0
+cocreation_session:32,cocreation_session,Grupo Focal Comunitario 5. Asociaciones,32,session-cocreations,True,False,03_cocreation,6.0
+cocreation_session:33,cocreation_session,Grupo Focal Comunitario 6. Jóvenes urbanos Agropecuario Agroindustria Turismo,33,session-cocreations,True,False,03_cocreation,5.0

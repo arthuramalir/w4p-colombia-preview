@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Source-grounded multi-proposition extraction result",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "passage_id", "source_text_sha256", "method", "status", "propositions", "errors", "metadata"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "passage_id": {"type": "string", "minLength": 1},
+    "source_text_sha256": {"type": "string", "pattern": "^[a-f0-9]{64}$"},
+    "method": {"type": "string", "minLength": 1},
+    "status": {"enum": ["completed", "partial", "failed", "not_run", "unavailable"]},
+    "propositions": {"type": "array", "items": {"$ref": "#/$defs/proposition"}},
+    "errors": {"type": "array", "items": {"type": "string"}},
+    "metadata": {"type": "object"}
+  },
+  "$defs": {
+    "nullableText": {"type": ["string", "null"], "minLength": 1},
+    "labels": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "evidence": {
+      "type": "object", "additionalProperties": false,
+      "required": ["start", "end", "text"],
+      "properties": {
+        "start": {"type": "integer", "minimum": 0},
+        "end": {"type": "integer", "minimum": 1},
+        "text": {"type": "string", "minLength": 1}
+      }
+    },
+    "attribution": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_voice", "reporter_en", "speaker_en", "about_en"],
+      "properties": {
+        "source_voice": {"enum": ["report_summary", "facilitator_recorded_account", "direct_participant_quote", "unknown"]},
+        "reporter_en": {"$ref": "#/$defs/nullableText"},
+        "speaker_en": {"$ref": "#/$defs/nullableText"},
+        "about_en": {"$ref": "#/$defs/nullableText"}
+      }
+    },
+    "proposition": {
+      "type": "object", "additionalProperties": false,
+      "required": ["id", "subject_en", "relation_en", "object_en", "reading_en", "role", "event_status", "attribution", "negated", "negation_en", "conditions_en", "time_en", "evidence"],
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "subject_en": {"$ref": "#/$defs/nullableText"},
+        "relation_en": {"$ref": "#/$defs/nullableText"},
+        "object_en": {"$ref": "#/$defs/nullableText"},
+        "reading_en": {"$ref": "#/$defs/nullableText"},
+        "subject_es": {"$ref": "#/$defs/nullableText"},
+        "relation_es": {"$ref": "#/$defs/nullableText"},
+        "object_es": {"$ref": "#/$defs/nullableText"},
+        "reading_es": {"$ref": "#/$defs/nullableText"},
+        "language": {"enum": ["en", "es", "mixed", "unknown"]},
+        "role": {"enum": ["barrier", "explanation", "proposed_response", "reported_action", "reported_outcome", "resource", "context"]},
+        "event_status": {"enum": ["reported_state", "proposed", "reported_action", "reported_outcome", "expected_outcome", "unknown"]},
+        "attribution": {"$ref": "#/$defs/attribution"},
+        "negated": {"enum": [true, false, "unknown"]},
+        "negation_en": {"$ref": "#/$defs/labels"},
+        "conditions_en": {"$ref": "#/$defs/labels"},
+        "time_en": {"$ref": "#/$defs/nullableText"},
+        "evidence": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/evidence"}}
+      }
+    }
+  }
+}

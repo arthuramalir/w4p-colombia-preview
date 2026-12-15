@@ -1,0 +1,4 @@
+zone_id,zone,source_records,record_types,distinct_nodes,networks,w4p_entities,external_entities,listening_sessions,perceptions,cocreation_sessions,prototypes,events
+zone:37,Necoclí,243,10,291,5,13,39,81,65,12,11,9
+zone:38,Bogotá,10,3,60,5,7,36,0,0,0,9,0
+zone:47,Cartagena,3,3,25,1,3,0,1,0,0,0,0

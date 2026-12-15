@@ -1,0 +1,4 @@
+scenario_id,scenario_name,women_weight,prototype_weight,followup_weight,provenance_class
+balanced,Balanced demonstration,0.50,0.30,0.20,synthetic_demo
+equity,Equity-emphasis demonstration,0.75,0.15,0.10,synthetic_demo
+prototype,Prototype-emphasis demonstration,0.25,0.60,0.15,synthetic_demo

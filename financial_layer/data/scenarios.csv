@@ -1,0 +1,6 @@
+scenario_id,scenario_name,description,provenance_class
+reference,Reference structure,No adjustment to synthetic consequence assumptions,synthetic_demo
+trust_feedback_removed,Remove trust feedback,Stress the A1 participation/trust feedback assumption,synthetic_demo
+one_way_participation_trust,Participation-to-trust only,Stress one-way rather than reciprocal trust/participation assumptions,synthetic_demo
+care_burden_delayed,Delayed care-burden constraint,Stress a delayed care-access mechanism for A1 and A3,synthetic_demo
+delivery_disruption,El Totumo delivery disruption,Stress reduced A3 delivery and lower follow-up completion,synthetic_demo

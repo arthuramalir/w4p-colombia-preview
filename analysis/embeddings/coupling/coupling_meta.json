@@ -1,0 +1,116 @@
+{
+  "issues_in_order": [
+    "gobernanza",
+    "turismo",
+    "comercializacion",
+    "formacion",
+    "empleo",
+    "agro",
+    "ambiente",
+    "financiacion",
+    "genero",
+    "infraestructura",
+    "juventud",
+    "territorio",
+    "etnicidad",
+    "salud"
+  ],
+  "issue_counts": {
+    "gobernanza": 323,
+    "turismo": 221,
+    "comercializacion": 212,
+    "formacion": 183,
+    "empleo": 180,
+    "agro": 172,
+    "ambiente": 140,
+    "financiacion": 123,
+    "genero": 109,
+    "infraestructura": 86,
+    "juventud": 51,
+    "territorio": 27,
+    "etnicidad": 13,
+    "salud": 4
+  },
+  "excluded": "unmapped (coding residual, not an opinion dimension)",
+  "n_claims_used": 1844,
+  "n_api_records": 47,
+  "n_pdfs": 56,
+  "cooccurrence_unit_primary": "API record (endpoint + record_id)",
+  "cooccurrence_rule": "binary presence per unit, diagonal removed",
+  "smoothing_epsilon": 0.5,
+  "normalisation": "row-stochastic (rows sum to 1)",
+  "dead_rows_fell_back_to_uniform": 0,
+  "units_with_fewer_than_two_issues": 2,
+  "verify_primary": {
+    "rowsum_dev": 2.220446049250313e-16,
+    "rho": 0.9999999999999993,
+    "asymmetry": 0.4322571107994816,
+    "rho_alpha_min": 0.9999999999999991,
+    "rho_alpha_max": 1.0000000000000007
+  },
+  "verify_pdf_sensitivity": {
+    "rowsum_dev": 2.220446049250313e-16,
+    "rho": 1.0000000000000002,
+    "asymmetry": 0.46504533218619515,
+    "rho_alpha_min": 0.9999999999999987,
+    "rho_alpha_max": 1.0000000000000013
+  },
+  "verify_nosmooth_sensitivity": {
+    "rowsum_dev": 2.220446049250313e-16,
+    "rho": 0.9999999999999984,
+    "asymmetry": 0.4517689885407256,
+    "rho_alpha_min": 0.9999999999999982,
+    "rho_alpha_max": 1.0000000000000009
+  },
+  "asymmetry_provenance_test": {
+    "pairs": 91,
+    "residual_max": 6.661338147750939e-16,
+    "residual_mean": 2.4480570196147425e-16,
+    "rank": 13,
+    "rank_max": 13,
+    "spearman_r_vs_counts": 0.8021978021978022,
+    "is_prevalence_artifact": true,
+    "recovered_prevalence": {
+      "gobernanza": 1.6721286923732464,
+      "turismo": 0.9935837157580159,
+      "comercializacion": 1.5613458390483108,
+      "formacion": 1.6513569073748213,
+      "empleo": 1.2636169207375465,
+      "agro": 1.2843887057359717,
+      "ambiente": 1.325932275732823,
+      "financiacion": 1.145910139079802,
+      "genero": 1.2082254940750785,
+      "infraestructura": 1.1736058524110362,
+      "juventud": 0.8481812207690379,
+      "territorio": 0.5019848041286141,
+      "etnicidad": 0.5089087324614225,
+      "salud": 0.308114810809977
+    }
+  },
+  "agreement_records_vs_pdfs": 0.9880446698878302,
+  "agreement_smoothing": 0.9995532952202767,
+  "zone_stats": {
+    "Bogotá": {
+      "claims": 11,
+      "records": 1,
+      "issues_seen": 4
+    },
+    "Cartagena": {
+      "claims": 102,
+      "records": 2,
+      "issues_seen": 9
+    },
+    "Necoclí": {
+      "claims": 1326,
+      "records": 39,
+      "issues_seen": 14
+    }
+  },
+  "parameterisation": "C(alpha) = (1-alpha)*I + alpha*K, alpha in [0,1]",
+  "free_parameters": {
+    "free_row_stochastic_C": 182,
+    "C_alpha_form": 1
+  },
+  "seed": 20261013,
+  "caveat": "K measures which issues the INSTITUTION discusses together. It is not a measurement of residents' cognitive coupling. The cognitive term is alpha, which remains an unknown to be swept in the QOL outer loop."
+}

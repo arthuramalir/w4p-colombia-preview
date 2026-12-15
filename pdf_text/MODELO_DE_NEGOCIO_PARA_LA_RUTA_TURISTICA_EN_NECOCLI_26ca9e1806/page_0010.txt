@@ -1,0 +1,37 @@
+PROCEDIMIENTO  RECORRIDOS TURISTICOS
+EQUIPO DE TRABAJO (TURISMO)
+COORDINADOR  DE TURISMO 
+Phase
+1
+Clasificar 
+atractivos 
+turísticos 
+INICIO 
+2
+Selección de Rutas 
+3
+Valorar rutas 
+4
+.determinar 
+recorridos de 
+interés 
+5
+Servicios a incluir 
+6
+Determinación de 
+costos y gastos 
+7
+Determinación 
+precio/beneficio
+8
+Seguimiento  de 
+estrategia 
+9
+Seguimiento a las 
+actividades
+10
+Presentación  de 
+PQRS
+11 RETROALIMENTACIO 
+FIN
+Fuente: (Cultura, 2017).

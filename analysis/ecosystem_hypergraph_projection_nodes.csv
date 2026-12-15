@@ -1,0 +1,319 @@
+Id,Label,node_type,node_kind,is_observed,is_inferred,degree,betweenness
+communication_material:54,Plan de comunicaciones Work4Progress Colombia 2024-2025,communication_material,source_node,True,False,4.0,0.0
+zone:37,Necoclí,zone,source_node,True,False,290.0,0.5134921069956956
+network:52,Codespa Colombia 2023,network,source_node,True,False,121.0,0.06577544620970839
+network:63,Interactuar 2023,network,source_node,True,False,136.0,0.08283767186220072
+w4p_entity:201,Corporación Interactuar,w4p_entity,source_node,True,False,69.0,0.006906841059229812
+communication_material:55,Key visual de Work4Progress Colombia,communication_material,source_node,True,False,3.0,0.0
+communication_material:56,Pendones  del evento Conexiones que transforman,communication_material,source_node,True,False,3.0,0.0
+communication_material:57,Video Work4Progress 2024,communication_material,source_node,True,False,3.0,0.0
+communication_material:58,Video Work4Progress 2025,communication_material,source_node,True,False,3.0,0.0
+communication_material:59,Laboratorio de oportunidades_jóvenes,communication_material,source_node,True,False,4.0,0.0
+communication_material:60,laboratorio de oportunidades_mujeres,communication_material,source_node,True,False,4.0,0.0
+communication_material:61,Qué significa asociarse,communication_material,source_node,True,False,4.0,0.0
+w4p_entity:175,Codespa Colombia,w4p_entity,source_node,True,False,90.0,0.013205409100897294
+communication_material:62,Testimonio Imbana Arte,communication_material,source_node,True,False,4.0,0.0
+communication_material:66,Tetimonio Necofrut,communication_material,source_node,True,False,4.0,0.0
+communication_material:67,Testimonio Lácteos del Campo,communication_material,source_node,True,False,4.0,0.0
+contrast_session:18,Sesión constraste,contrast_session,source_node,True,False,26.0,0.0
+w4p_entity:178,Asociación Agropecuaria Ecológica Sostenible Cativo,w4p_entity,source_node,True,False,63.0,0.001834561254016501
+w4p_entity:258,Corporación Universitaria Minuto de Dios - UNIMINUTO,w4p_entity,source_node,True,False,41.0,0.002955221959565804
+w4p_entity:202,Fundación Luker,w4p_entity,source_node,True,False,55.0,0.002235779184319114
+w4p_entity:176,Fundación Uniminuto,w4p_entity,source_node,True,False,60.0,0.0009173720765477819
+w4p_entity:203,Luker Chocolate,w4p_entity,source_node,True,False,61.0,0.0024650357997333247
+external_entity:52,"Secretaría de Turismo, Productividad y Desarrollo Económico",external_entity,source_node,True,False,50.0,0.0007341120230651437
+external_entity:53,"SENA- Complejo Tecnológico Agroindustrial, Pecuario y Turístico",external_entity,source_node,True,False,56.0,0.0016754331695219395
+external_entity:51,Secretaría de agricultura y medio ambiente de Necoclí SAMA,external_entity,source_node,True,False,48.0,0.0003682616819206023
+external_entity:70,"CRIIE - Centro Regional de Investigación, Innovación y Emprendimiento",external_entity,source_node,True,False,43.0,0.0003854124298983638
+external_entity:75,Cotumar - Asociación Agropecuaria y de Turismo Rural,external_entity,source_node,True,False,59.0,0.0011650359486289057
+external_entity:72,Corporación Turística Urabá Darién Caribe,external_entity,source_node,True,False,42.0,0.0003346687334863202
+external_entity:82,Corporación Necoclí Tiene Magia,external_entity,source_node,True,False,58.0,0.0008197335102794491
+external_entity:76,Corporación Solo-Arte Uraba,external_entity,source_node,True,False,58.0,0.0008197335102794491
+external_entity:57,Corporación Mundial de la Mujer-De Mis Manos,external_entity,source_node,True,False,50.0,0.00046525921356831764
+external_entity:67,Corporación de Desarrollo y Paz de Córdoba y Urabá - Cordupaz,external_entity,source_node,True,False,44.0,0.0005616742651416089
+external_entity:77,Corporación Cultural Totumo Encantado,external_entity,source_node,True,False,46.0,0.000316988984465294
+external_entity:55,Caja de compensación Familiar Comfenalco Antioquia,external_entity,source_node,True,False,61.0,0.0016636397285166834
+external_entity:63,Asohofrucol Urabá,external_entity,source_node,True,False,42.0,0.0003346687334863202
+topic:75,Agriculture,topic,source_node,True,False,160.0,0.09752296339635971
+topic:70,Tourism,topic,source_node,True,False,131.0,0.04238564484928821
+topic:68,Services,topic,source_node,True,False,118.0,0.045549200484846945
+topic:51,Commercialization,topic,source_node,True,False,110.0,0.024841936903748172
+contrast_session:19,Jornada de Contraste - Mesa económica Plataforma W4P,contrast_session,source_node,True,False,24.0,0.0
+w4p_entity:177,Octopus Force,w4p_entity,source_node,True,False,41.0,0.00013339502547059877
+external_entity:78,Asociación Agrícola y Pecuaria Torres y Amigos - Asitapur,external_entity,source_node,True,False,54.0,0.0005579236231823131
+external_entity:83,Asociación De Productores Cacao Del Municipio De Necoclí Asoprone,external_entity,source_node,True,False,45.0,0.0008247049614337064
+external_entity:56,Caja de compensación familiar de Antioquia - Comfama,external_entity,source_node,True,False,61.0,0.0025792643465918455
+external_entity:54,Cesde – Educación para el trabajo y el desarrollo humano,external_entity,source_node,True,False,42.0,0.0001800671029156506
+external_entity:81,Asociación Agropecuaria y Lechera de Necoclí ASOALNEC,external_entity,source_node,True,False,55.0,0.0007647958730879142
+external_entity:79,Asociación Agropecuaria Ecológica Sostenible Cativo ECOSOSTENIBLE CATIVO,external_entity,source_node,True,False,54.0,0.0005579236231823131
+contrast_session:20,"Jornada de Contraste, V. Limoncito, Agroinnova-Necoclí",contrast_session,source_node,True,False,5.0,0.0
+network:95,Uniban 2025,network,source_node,True,False,34.0,0.01995051139263414
+w4p_entity:255,Fundación Uniban,w4p_entity,source_node,True,False,19.0,0.0001341612428303591
+topic:76,Climate Change,topic,source_node,True,False,54.0,0.0029563364489704736
+contrast_session:21,Sesión de contraste W4P Necocli fase 2,contrast_session,source_node,True,False,27.0,0.0
+external_entity:80,Asociación de Campesinos Cosechas de Paz ACAMCOPAZ,external_entity,source_node,True,False,27.0,0.0
+external_entity:86,Catifrut,external_entity,source_node,True,False,45.0,0.0003036818167740827
+external_entity:93,Colectivo Necoclí Joven,external_entity,source_node,True,False,46.0,0.00037454060411623704
+external_entity:92,Empresa Pulmóvil S.A.S,external_entity,source_node,True,False,46.0,0.0005187102362907824
+topic:47,Animal husbandry,topic,source_node,True,False,40.0,0.002820004123590525
+topic:48,Business services,topic,source_node,True,False,63.0,0.0052656818090568115
+topic:49,Circular economy,topic,source_node,True,False,74.0,0.007720067597745323
+topic:50,Collective entrepreneurship (women's groups),topic,source_node,True,False,50.0,0.0021051821663962745
+topic:59,Gender equality and inclusion,topic,source_node,True,False,44.0,0.001770501186821668
+topic:58,Food products processing,topic,source_node,True,False,73.0,0.00943121515433168
+topic:61,Innovation and new technologies,topic,source_node,True,False,55.0,0.0037490933283361905
+topic:72,Transversal activities,topic,source_node,True,False,53.0,0.01623250924515857
+topic:74,Youth inclusion,topic,source_node,True,False,47.0,0.0017056263427793076
+contrast_session:22,"Jornada de contraste, Mesa Agroempresarial Sostenible, Agroinnova-Necoclí",contrast_session,source_node,True,False,16.0,0.0
+w4p_entity:259,Puerto Antioquia,w4p_entity,source_node,True,False,18.0,6.862885075037518e-05
+topic:53,"Diversity, Equity and Inclusion",topic,source_node,True,False,32.0,0.0006356376690940919
+topic:54,Education,topic,source_node,True,False,50.0,0.0034438093182893783
+kpi_period:145,Medición KPIS I trimestre 2025,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:146,Medición KPIS III trimestre 2025,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:148,KPI's W4P Red Interactuar trim 1-2025,kpi_period,source_node,True,False,2.0,0.0
+prototype:258,Prototipo Laboratorio Impulsando Oportunidades,prototype,source_node,True,False,34.0,0.0016803433498168642
+kpi_period:149,kpi's w4p Red Interactuar trim 2-2025,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:150,Trimestre III 2025-kpi's W4P Red Interactuar,kpi_period,source_node,True,False,3.0,0.0
+prototype:260,Prototipo Red Colaborativa de Turismo,prototype,source_node,True,False,31.0,0.0011217949081676049
+prototype:259,Prototipo Escuela Agroempresarial Sostenible,prototype,source_node,True,False,32.0,0.0011508136836849627
+kpi_period:151,KPIs W4P Red Codespa trim 4   12 - 2025,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:152,Trimestre IV 2025 -KPI's W4P Red Interactuar,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:165,KPIS W4P RED CONVIVENTIA Q1-2026,kpi_period,source_node,True,False,1.0,0.0
+network:94,Conviventia 2025,network,source_node,True,False,29.0,0.014184705801759692
+kpi_period:168,KPIS W4P Red Uniban Fundación Q1 - 2026,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:169,KPIs RED CODESPA Q1 -2026,kpi_period,source_node,True,False,1.0,0.0
+network:96,Codespa Colombia 2025,network,source_node,True,False,41.0,0.014955407581983793
+kpi_period:178,KPIs RED CODESPA T2 -2026,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:181,KPIS W4P Red Uniban Fundación Q2 - 2026,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:183,KPIS W4P RED CONVIVENTIA Q2 - 2026,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:199,KPIS W4P Red Uniban Fundacion Q3 - 2026,kpi_period,source_node,True,False,1.0,0.0
+kpi_period:91,Medición KPIS II trimestre 2025,kpi_period,source_node,True,False,7.0,0.0
+prototype:254,Prototipo Promotoría Técnica Veredal,prototype,source_node,True,False,33.0,0.0004938225150927046
+prototype:251,Prototipo Rutas y Senderos Turísticos,prototype,source_node,True,False,38.0,0.0008166329698359325
+prototype:252,Prototipo Sabores que conectan,prototype,source_node,True,False,39.0,0.000931069725751516
+prototype:253,Prototipo Sistema de Abastecimiento y Distribución de Insumos,prototype,source_node,True,False,37.0,0.000804660695408992
+prototype:250,Prototipo Vitrina Turística,prototype,source_node,True,False,39.0,0.0009239510009104342
+prototype:255,Prototipo Inversión inteligente,prototype,source_node,True,False,36.0,0.0006880419767573587
+event:27,Evento: ¨Conexiones que transforman¨ en Medellín,event,source_node,True,False,2.0,0.0
+event:28,"Evento de cierre Work4Progress: Feria Agroturística, tejiendo conexiones entre el campo y el turismo.",event,source_node,True,False,4.0,0.0
+event:29,Evento clausura prototipo Laboratorio de Oportunidades -jóvenes,event,source_node,True,False,3.0,0.0
+event:3,"Evento : ""INNOVACIÓN SOCIAL PARA EL EMPRENDIMIENTO Y EL EMPLEO"" Medellín, 19 y 20 de marzo de 2024",event,source_node,True,False,4.0,0.0
+w4p_entity:218,Fundación Grupo Social,w4p_entity,source_node,True,False,4.0,0.0
+event:30,Evento clausura del Laboratorio de Oportunidades -mujeres,event,source_node,True,False,4.0,0.0
+event:31,Evento clausura de la Escuela Agroempresarial Sostenible,event,source_node,True,False,3.0,0.0
+event:40,Encuentro de las redes _Cocreación,event,source_node,True,False,3.0,0.0
+event:42,Mercado Campesino de la Alcaldía de Necoclí,event,source_node,True,False,4.0,0.0
+event:43,Socialización de la segunda convocatoria #Work4Progress,event,source_node,True,False,1.0,0.0
+event:44,Micro_rueda de negocios,event,source_node,True,False,4.0,0.0
+topic:62,Job placement,topic,source_node,True,False,29.0,0.0012239380942341525
+topic:56,Financial,topic,source_node,True,False,35.0,0.0013388695913484066
+topic:66,Microenterprise,topic,source_node,True,False,23.0,0.0004747706518194757
+external_entity:6,"Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.",external_entity,source_node,True,False,2.0,0.0
+external_entity:61,Universidad de Antioquia,external_entity,source_node,True,False,29.0,0.00010891165388585096
+external_entity:62,Cámara de Comercio de Urabá,external_entity,source_node,True,False,31.0,0.00013515555921890347
+external_entity:64,Comité de ganaderos de Necoclí,external_entity,source_node,True,False,28.0,6.914479105579577e-05
+external_entity:65,Cooperativa Integral Agropecuaria De Ganaderos Técnicos Y Profesionales De Urabá Norte - ATUN,external_entity,source_node,True,False,28.0,7.473670844071173e-05
+external_entity:66,Corporación Fomentamos,external_entity,source_node,True,False,28.0,9.580382096885184e-05
+external_entity:68,Banco Agrario,external_entity,source_node,True,False,32.0,5.033937432187563e-05
+external_entity:69,Asociación de Empresarios Turísticos y Comerciantes de Necoclí Asotunec,external_entity,source_node,True,False,37.0,0.000713150312679542
+external_entity:71,Fundación CFA - Cooperativa Financiera de Antioquia.,external_entity,source_node,True,False,30.0,0.00013888837523220535
+external_entity:73,Fundación Bancolombia - Bancolombia,external_entity,source_node,True,False,29.0,0.00012697827428806454
+external_entity:74,Federación Nacional de Comerciantes en la zona de Urabá - Fenalco,external_entity,source_node,True,False,28.0,5.9114692491586043e-05
+topic:57,Fishing,topic,source_node,True,False,4.0,0.0
+external_entity:85,Colectivo Necoclí Joven,external_entity,source_node,True,False,31.0,1.56790941563097e-05
+external_entity:87,Consejo municipal de Desarrollo rural - CMDR,external_entity,source_node,True,False,2.0,0.0
+external_entity:88,Fedecacao - Urabà,external_entity,source_node,True,False,2.0,0.0
+external_entity:89,Programa Antójate Antioquia_Gobernación de Antioquia,external_entity,source_node,True,False,1.0,0.0
+external_entity:90,Secretaría de Agricultura y Desarrollo Rural de Antioquia,external_entity,source_node,True,False,28.0,7.628594651659982e-05
+topic:67,Mobility,topic,source_node,True,False,5.0,0.0
+external_entity:94,Catifrut,external_entity,source_node,True,False,32.0,5.813034725876458e-05
+external_entity:95,Gobernación de Antioquia - Programa Antójate de Antioquia,external_entity,source_node,True,False,28.0,5.9114692491586043e-05
+guide:29,Prototipo Agroempresarial - Necoclí,guide,source_node,True,False,5.0,0.0
+zone:38,Bogotá,zone,source_node,True,False,59.0,0.004720198745242572
+zone:47,Cartagena,zone,source_node,True,False,24.0,0.006845437719001878
+w4p_entity:256,Conviventia,w4p_entity,source_node,True,False,4.0,0.0
+w4p_entity:260,Universidad de Antioquia - UdeA,w4p_entity,source_node,True,False,6.0,0.0
+w4p_entity:261,Beneficial Returns LLC Colombia,w4p_entity,source_node,True,False,6.0,0.0
+prototype:268,Prototipo Mesa de Articulación Turística de Necoclí,prototype,source_node,True,False,13.0,8.405851568133666e-05
+newsletter:39,Boletín interno No1. Conexiones que transforman,newsletter,source_node,True,False,3.0,0.0
+newsletter:40,Boletín externo No 1: Presentación de Work4Progress plataforma Colombia,newsletter,source_node,True,False,3.0,0.0
+newsletter:41,Boletín externo No. 2 Llega a Cartagena Work4Progress: una alianza internacional para transformar la vida de mujeres y jóvenes emprendedores,newsletter,source_node,True,False,1.0,0.0
+perception:15,Mulatos,perception,source_node,True,False,2.0,0.0
+perception:16,Caribia,perception,source_node,True,False,2.0,0.0
+perception:17,Orlidis Montes Plaza,perception,source_node,True,False,2.0,0.0
+perception:18,Ximena Narvaez Nuñez,perception,source_node,True,False,2.0,0.0
+perception:19,Liduvina García Martínez,perception,source_node,True,False,2.0,0.0
+perception:20,Sonia Narvaez,perception,source_node,True,False,2.0,0.0
+topic:64,Materials industry,topic,source_node,True,False,13.0,0.0006588667491913908
+perception:21,Delis Maria Guzmán Diaz,perception,source_node,True,False,2.0,0.0
+perception:22,Ana Isabel García,perception,source_node,True,False,2.0,0.0
+perception:23,Álvaro García Martínez,perception,source_node,True,False,2.0,0.0
+perception:24,Luz Marina Sarabria,perception,source_node,True,False,2.0,0.0
+perception:25,Matilde Mercado Márquez,perception,source_node,True,False,2.0,0.0
+perception:26,Celia Cruz Diaz Primera,perception,source_node,True,False,2.0,0.0
+perception:27,Carlos Ávila,perception,source_node,True,False,2.0,0.0
+perception:28,Sebastián Sotero Mercado,perception,source_node,True,False,2.0,0.0
+perception:29,Elsy Herrera Perez,perception,source_node,True,False,2.0,0.0
+perception:30,Linoris  Pérez Manchego,perception,source_node,True,False,2.0,0.0
+perception:31,ALBA LUCIA CORDOBA VELEZ,perception,source_node,True,False,2.0,0.0
+perception:32,MÓNICA HERRERA CÓRDOBA,perception,source_node,True,False,2.0,0.0
+perception:33,EYLIN JOHANA ROJAS HERNANDEZ,perception,source_node,True,False,2.0,0.0
+perception:34,MARIA GLORIA LONDOÑO BARRIENTOS,perception,source_node,True,False,2.0,0.0
+perception:35,Omar Suárez Argumedo,perception,source_node,True,False,2.0,0.0
+perception:36,MIRNA CABADIAS ALTAMIRANDA,perception,source_node,True,False,2.0,0.0
+perception:37,MARINA ESPITIA LOPEZ,perception,source_node,True,False,2.0,0.0
+perception:38,NAUDITH CELINA ALVAREZ DE HOYOS,perception,source_node,True,False,2.0,0.0
+perception:39,CARMEN ALICIA PEREZ GOMEZ,perception,source_node,True,False,2.0,0.0
+perception:40,LILIBETH ROQUEME REGINO,perception,source_node,True,False,2.0,0.0
+perception:41,ELENA PATRICIA SIERRA RAMOS,perception,source_node,True,False,2.0,0.0
+perception:42,PIEDAD SIERRA RAMOS,perception,source_node,True,False,2.0,0.0
+perception:43,ADALBERTO CHARRASQUIEL MARTINEZ,perception,source_node,True,False,2.0,0.0
+perception:44,[redacted],perception,source_node,True,False,2.0,0.0
+perception:45,[redacted],perception,source_node,True,False,2.0,0.0
+perception:46,DELFINA DEL CARMEN MARTINEZ LLORENTE,perception,source_node,True,False,2.0,0.0
+perception:47,JUAN DIEGO CHARRASQUIEL MARTINEZ,perception,source_node,True,False,2.0,0.0
+perception:48,RUBIELA DE JESUS OQUENDO ALVAREZ,perception,source_node,True,False,2.0,0.0
+perception:49,SUSANA SUAREZ FLOREZ,perception,source_node,True,False,2.0,0.0
+perception:50,Edier Emilio Suarez Borja,perception,source_node,True,False,2.0,0.0
+perception:51,JHON ALEXANDER CARDONA RESTREPO,perception,source_node,True,False,2.0,0.0
+perception:52,ROSA AMELIA HERNANDEZ CASTRO,perception,source_node,True,False,2.0,0.0
+perception:53,ANA TERESA RAMOS,perception,source_node,True,False,2.0,0.0
+perception:54,NARLIS VARGAS PEREZ,perception,source_node,True,False,2.0,0.0
+perception:55,YUBIS MORENO BERRIO,perception,source_node,True,False,2.0,0.0
+perception:56,Isaias Antonio Gaviria Rodriguez,perception,source_node,True,False,2.0,0.0
+perception:57,DORA CESILIA HERRERA CARRASCAL,perception,source_node,True,False,2.0,0.0
+perception:58,MIRIAN ELENA JULIO SOLAR,perception,source_node,True,False,2.0,0.0
+perception:59,MARLEDIS ALMANZA MARTINEZ,perception,source_node,True,False,2.0,0.0
+perception:60,NEDER LUIS CASTRO FERNANDEZ,perception,source_node,True,False,2.0,0.0
+perception:61,[redacted],perception,source_node,True,False,2.0,0.0
+perception:62,[redacted],perception,source_node,True,False,2.0,0.0
+perception:63,DANIS VARGAS OEREZ,perception,source_node,True,False,2.0,0.0
+perception:64,ROSALBA PEREZ BAENA,perception,source_node,True,False,2.0,0.0
+perception:65,CRUZ MARINA HERNANDEZ CASTRO,perception,source_node,True,False,2.0,0.0
+perception:66,KATHERINE RAMOS PASTRANA,perception,source_node,True,False,2.0,0.0
+perception:67,GEORGINA HUILA JULIO,perception,source_node,True,False,2.0,0.0
+perception:68,CAROLINA HOYOS CHAVERRA,perception,source_node,True,False,2.0,0.0
+perception:69,MARIELA TORDECILLA RADA,perception,source_node,True,False,2.0,0.0
+perception:70,Berludis Nuñez Campo,perception,source_node,True,False,2.0,0.0
+perception:71,Omar Suarez,perception,source_node,True,False,2.0,0.0
+perception:72,Loida Zapata,perception,source_node,True,False,2.0,0.0
+perception:73,Blanca Rosa Manga Ospino,perception,source_node,True,False,2.0,0.0
+perception:77,Productor platanero con encadenamiento comercial,perception,source_node,True,False,2.0,0.0
+perception:78,Productora cacaotera con encadenamiento comercial,perception,source_node,True,False,2.0,0.0
+perception:79,Emprendedora por identificación de oportunidad,perception,source_node,True,False,4.0,0.0
+perception:80,Emprendedora supliendo necesidades básicas,perception,source_node,True,False,4.0,0.0
+perception:81,Emprendedores en contextos escolares,perception,source_node,True,False,6.0,0.0
+perception:82,Mesa Agroempresarial Sostenible,perception,source_node,True,False,10.0,0.0
+sdg:SDG-15,SDG-15,sdg,source_node,True,False,13.0,7.4463996518063534e-06
+sdg:SDG-13,SDG-13,sdg,source_node,True,False,13.0,7.4463996518063534e-06
+sdg:SDG-11,SDG-11,sdg,source_node,True,False,24.0,0.00016977970639525842
+sdg:SDG-08,SDG-08,sdg,source_node,True,False,31.0,0.0010566497811304732
+sdg:SDG-17,SDG-17,sdg,source_node,True,False,17.0,5.827151244890488e-05
+sdg:SDG-03,SDG-03,sdg,source_node,True,False,11.0,0.0
+sdg:SDG-01,SDG-01,sdg,source_node,True,False,29.0,0.000855220860613717
+sdg:SDG-02,SDG-02,sdg,source_node,True,False,21.0,0.0002500794261285411
+sdg:SDG-12,SDG-12,sdg,source_node,True,False,28.0,0.0007577919403954792
+sdg:SDG-04,SDG-04,sdg,source_node,True,False,15.0,0.00011547821250414492
+sdg:SDG-10,SDG-10,sdg,source_node,True,False,12.0,7.27750895249469e-06
+sdg:SDG-14,SDG-14,sdg,source_node,True,False,12.0,7.813982690109033e-05
+prototype:267,Prototipo Mesa agroempresarial sostenible de Necoclí,prototype,source_node,True,False,7.0,0.0
+topic:73,Water and infrastructures,topic,source_node,True,False,9.0,0.0
+cocreation_session:22,Mesa Co-Creación Agro Reto: Fuentes de Financiación,cocreation_session,source_node,True,False,4.0,0.0
+cocreation_session:23,Mesa Co-Creación Agro Reto: Procesos técnicos y tecnológicos,cocreation_session,source_node,True,False,3.0,0.0
+cocreation_session:24,Mesa Co-Creación Turismo Reto: Infraestructura,cocreation_session,source_node,True,False,7.0,0.0
+cocreation_session:25,Mesa Co-Creación Turismo Reto: Mercadeo y comercialización,cocreation_session,source_node,True,False,8.0,0.0
+cocreation_session:26,Mesa Co-Creación Turismo Reto: Apoyo institucional y trabajo colectivo,cocreation_session,source_node,True,False,8.0,0.0
+cocreation_session:27,Mesa Co-Creación Turismo Reto: Capacitación,cocreation_session,source_node,True,False,8.0,0.0
+cocreation_session:28,Grupo Focal Comunitario 1. Ruta 1. Agropecuario Agroindustria,cocreation_session,source_node,True,False,4.0,0.0
+cocreation_session:29,Grupo Focal Comunitario 2. Ruta 1. Agropecuario Agroindustria,cocreation_session,source_node,True,False,4.0,0.0
+cocreation_session:30,Grupo Focal Comunitario 3. Ruta 2 Agropecuario Agroindustria Turismo,cocreation_session,source_node,True,False,5.0,0.0
+cocreation_session:31,Grupo Focal Comunitario 4. Ruta 2 Agropecuario Agroindustria Turismo,cocreation_session,source_node,True,False,5.0,0.0
+cocreation_session:32,Grupo Focal Comunitario 5. Asociaciones,cocreation_session,source_node,True,False,6.0,0.0
+cocreation_session:33,Grupo Focal Comunitario 6. Jóvenes urbanos Agropecuario Agroindustria Turismo,cocreation_session,source_node,True,False,5.0,0.0
+listening_session:100,Entrevista a KELLY MENDOSA SUAREZ,listening_session,source_node,True,False,3.0,0.0
+listening_session:101,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,4.0,0.0
+listening_session:102,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,5.0,0.0
+topic:69,Textile sector,topic,source_node,True,False,24.0,0.0006226208967548317
+listening_session:103,Entrevista a ALEJANDRINA SANTACRUZ MONTOYA,listening_session,source_node,True,False,3.0,0.0
+listening_session:104,Entrevista NEIDER CHANTACA POLO,listening_session,source_node,True,False,3.0,0.0
+listening_session:105,Entrevista a EBELI YESENIA MONTOYA TORRES,listening_session,source_node,True,False,4.0,0.0
+listening_session:106,Grupo Focal Necoclí,listening_session,source_node,True,False,3.0,0.0
+listening_session:107,Grupo Focal Comunitario 2. Ruta 1,listening_session,source_node,True,False,3.0,0.0
+listening_session:108,Grupo Focal Comunitario 3. Ruta 2,listening_session,source_node,True,False,4.0,0.0
+listening_session:109,Grupo Focal Comunitario 4. Ruta 2,listening_session,source_node,True,False,4.0,0.0
+listening_session:110,Grupo Focal Comunitario 5. Asociaciones,listening_session,source_node,True,False,3.0,0.0
+listening_session:111,Grupo Focal Comunitario 6. Jóvenes urbanos,listening_session,source_node,True,False,4.0,0.0
+listening_session:112,Devolución Interactuar,listening_session,source_node,True,False,5.0,0.0
+listening_session:113,Devolución Codespa El Hoyito,listening_session,source_node,True,False,5.0,0.0
+listening_session:114,Devolución Marimonda,listening_session,source_node,True,False,2.0,0.0
+listening_session:115,Devolución El Cativo,listening_session,source_node,True,False,5.0,0.0
+listening_session:116,Devolución Resguardo El Volao,listening_session,source_node,True,False,5.0,0.0
+listening_session:117,Devolución Asociaciones,listening_session,source_node,True,False,5.0,0.0
+listening_session:151,"Jornada de escucha V. Limoncito, Agroinnova-Necoclí",listening_session,source_node,True,False,5.0,0.0
+listening_session:152,"Jornada de escucha, V. Alto Rosario, Agroinnova-Necoclí",listening_session,source_node,True,False,4.0,0.0
+listening_session:153,"Jornada de escucha, Mesa Agroempresarial Sostenible, Agroinnova-Necoclí.",listening_session,source_node,True,False,11.0,0.0
+listening_session:154,"Jornada de escucha, I.E.R Las Changas, Agroinnova-Necoclí",listening_session,source_node,True,False,8.0,0.0
+listening_session:155,"Jornada de escucha, Laboratorio Impulsando oportunidades, Agroinnova-Necoclí.",listening_session,source_node,True,False,6.0,0.0
+listening_session:156,Compilado final Fase de Escucha-Agroinnova Necoclí.,listening_session,source_node,True,False,11.0,0.0
+listening_session:157,Sesión escucha 1 W4P Fase 2 Necoclí,listening_session,source_node,True,False,7.0,0.0
+listening_session:161,Sesión escucha 2 W4P Necocli fase 2,listening_session,source_node,True,False,8.0,0.0
+listening_session:162,Sesión escucha 3 W4P Necoclí fase 2,listening_session,source_node,True,False,6.0,0.0
+listening_session:163,Sesión escucha 4 W4P Necoclí fase 2,listening_session,source_node,True,False,8.0,0.0
+listening_session:164,Sesión escucha 5 W4P fase 2,listening_session,source_node,True,False,7.0,0.0
+listening_session:165,Sesión escucha 6 W4P Necoclí fase 2,listening_session,source_node,True,False,10.0,0.0
+listening_session:166,Sesión escucha 7 W4P Necoclí fase 2,listening_session,source_node,True,False,8.0,0.0
+listening_session:167,Sesión escucha 8 Fase W4P Necoclí fase 2,listening_session,source_node,True,False,9.0,0.0
+listening_session:168,Sesión escucha 9 W4P Necoclí fase 2,listening_session,source_node,True,False,8.0,0.0
+listening_session:169,Sesión escucha 11 W4P Necoclí Fase 2,listening_session,source_node,True,False,8.0,0.0
+listening_session:170,Sesion escucha 10 W4P Necoclí fase 2,listening_session,source_node,True,False,7.0,0.0
+topic:71,Training,topic,source_node,True,False,27.0,0.0004920151717858474
+listening_session:172,Informe consolidado Fase Escucha W4P Necocli Fase 2,listening_session,source_node,True,False,14.0,0.0
+listening_session:175,Informe consolidado Fase Escucha W4P Cartagena,listening_session,source_node,True,False,20.0,0.0
+topic:52,Crafts,topic,source_node,True,False,25.0,0.0006305511184616028
+listening_session:5,Taller preparación fase de escucha W4P Colombia,listening_session,source_node,True,False,2.0,0.0
+listening_session:55,Entrevista Individual - Asotriamor,listening_session,source_node,True,False,3.0,0.0
+listening_session:56,Entrevista CORPORACIÓN SOLOARTE URABÁ,listening_session,source_node,True,False,4.0,0.0
+listening_session:57,Entrevista IST ENLACES DARIÉN SAS,listening_session,source_node,True,False,2.0,0.0
+listening_session:58,Entrevista ASITAPUR,listening_session,source_node,True,False,3.0,0.0
+listening_session:59,Entrevista Agencia de Turismo Mi Huella en el Planeta,listening_session,source_node,True,False,3.0,0.0
+listening_session:60,Entrevista NECOTUR,listening_session,source_node,True,False,3.0,0.0
+listening_session:61,Entrevista YOCOTOURS,listening_session,source_node,True,False,3.0,0.0
+listening_session:62,Entrevista Asociación de Pezca Pez Dorado,listening_session,source_node,True,False,3.0,0.0
+listening_session:63,Entrevista Corporación Cultural El Totomo Encantado,listening_session,source_node,True,False,4.0,0.0
+listening_session:64,Entrevista Agencia Operadora de Turismo TAKNAKUÉT,listening_session,source_node,True,False,4.0,0.0
+listening_session:65,Entrevista ASOPLUN (Asociación de Plataneros de Pueblo Nuevo Unidos),listening_session,source_node,True,False,3.0,0.0
+listening_session:66,Entrevista Empresa de Motocarros Pulmovil SAS,listening_session,source_node,True,False,3.0,0.0
+listening_session:67,Entrevista CORPORACIÓN PLAYA EL PESCADOR,listening_session,source_node,True,False,3.0,0.0
+listening_session:68,Entrevista individual,listening_session,source_node,True,False,3.0,0.0
+listening_session:69,Entrevista individual ESTEFANIA VASQUEZ GIRALDO,listening_session,source_node,True,False,3.0,0.0
+listening_session:70,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,6.0,0.0
+listening_session:71,Sesiones de entrevista Interactuar,listening_session,source_node,True,False,5.0,0.0
+listening_session:72,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,5.0,0.0
+listening_session:73,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,4.0,0.0
+listening_session:74,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,3.0,0.0
+listening_session:75,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,4.0,0.0
+listening_session:76,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,3.0,0.0
+listening_session:77,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,3.0,0.0
+listening_session:78,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,4.0,0.0
+listening_session:79,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,4.0,0.0
+listening_session:80,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,3.0,0.0
+listening_session:81,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,3.0,0.0
+listening_session:82,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,6.0,0.0
+listening_session:83,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,3.0,0.0
+listening_session:84,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,6.0,0.0
+listening_session:85,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,6.0,0.0
+listening_session:86,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,5.0,0.0
+listening_session:87,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,4.0,0.0
+listening_session:88,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,4.0,0.0
+listening_session:89,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,5.0,0.0
+listening_session:90,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,4.0,0.0
+listening_session:91,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,4.0,0.0
+listening_session:92,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,4.0,0.0
+listening_session:93,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,3.0,0.0
+listening_session:94,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,3.0,0.0
+listening_session:95,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,3.0,0.0
+listening_session:96,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,3.0,0.0
+listening_session:97,Entrevistas y caracterización CODESPA,listening_session,source_node,True,False,4.0,0.0
+listening_session:98,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,5.0,0.0
+listening_session:99,Entrevistas y caracterización Interactuar,listening_session,source_node,True,False,3.0,0.0
+workshop:4,Mesa técnica articulación fase de escucha W4P Colombia,workshop,source_node,True,False,1.0,0.0

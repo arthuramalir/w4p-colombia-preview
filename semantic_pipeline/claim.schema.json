@@ -1,0 +1,41 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Listening semantic claim frame",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "claim_id", "passage_id", "document_id", "text_es", "gloss_en", "attribution", "proposition", "facets", "evidence_cues", "evidence", "review"],
+  "properties": {
+    "schema_version": {"const": "1.0"},
+    "claim_id": {"type": "string", "minLength": 8},
+    "passage_id": {"type": "string", "minLength": 8},
+    "document_id": {"type": "string", "minLength": 8},
+    "text_es": {"type": "string", "minLength": 1},
+    "gloss_en": {"type": ["string", "null"]},
+    "attribution": {
+      "type": "object", "additionalProperties": false,
+      "required": ["source_voice", "speaker_text", "reporter_text", "about_text"],
+      "properties": {"source_voice": {"enum": ["report_summary", "facilitator_recorded_account", "direct_participant_quote", "unknown"]}, "speaker_text": {"$ref": "#/$defs/nullableText"}, "reporter_text": {"$ref": "#/$defs/nullableText"}, "about_text": {"$ref": "#/$defs/nullableText"}}
+    },
+    "proposition": {
+      "type": "object", "additionalProperties": false,
+      "required": ["claim_type", "subject_text", "operator_text", "object_text", "target_text", "modality", "negated", "negation_cues", "event_status", "time_text"],
+      "properties": {
+        "claim_type": {"enum": ["need", "capacity", "constraint", "proposed_action", "expected_outcome", "reported_outcome", "measured_outcome", "causal_claim", "unknown"]},
+        "subject_text": {"$ref": "#/$defs/nullableText"}, "operator_text": {"$ref": "#/$defs/nullableText"}, "object_text": {"$ref": "#/$defs/nullableText"}, "target_text": {"$ref": "#/$defs/nullableText"}, "time_text": {"$ref": "#/$defs/nullableText"},
+        "modality": {"enum": ["actual", "hypothetical", "conditional", "negated", "unknown"]},
+        "negated": {"enum": [true, false, "unknown"]},
+        "negation_cues": {"type": "array", "items": {"type": "string"}},
+        "event_status": {"enum": ["reported_state", "proposed", "reported_action", "reported_outcome", "measured_outcome", "expected_outcome", "unknown"]}
+      }
+    },
+    "facets": {
+      "type": "object", "additionalProperties": false,
+      "required": ["sectors", "populations", "barriers", "activities", "outcomes", "resources", "territories"],
+      "properties": {"sectors": {"$ref": "#/$defs/labels"}, "populations": {"$ref": "#/$defs/labels"}, "barriers": {"$ref": "#/$defs/labels"}, "activities": {"$ref": "#/$defs/labels"}, "outcomes": {"$ref": "#/$defs/labels"}, "resources": {"$ref": "#/$defs/labels"}, "territories": {"$ref": "#/$defs/labels"}}
+    },
+    "evidence_cues": {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["facet", "label", "text", "start", "end"], "properties": {"facet": {"enum": ["sectors", "populations", "barriers", "activities", "outcomes", "resources", "territories"]}, "label": {"type": "string"}, "text": {"type": "string"}, "start": {"type": "integer", "minimum": 0}, "end": {"type": "integer", "minimum": 1}}}},
+    "evidence": {"type": "object", "additionalProperties": false, "required": ["span", "quote_match", "source_identity_status"], "properties": {"span": {"type": "object", "required": ["start", "end", "basis"], "properties": {"start": {"type": "integer", "minimum": 0}, "end": {"type": "integer", "minimum": 1}, "basis": {"type": "string"}}}, "quote_match": {"type": "string"}, "source_identity_status": {"type": "string"}}},
+    "review": {"type": "object", "additionalProperties": false, "required": ["status", "method", "is_gold", "reviewer", "notes"], "properties": {"status": {"enum": ["unreviewed_draft", "reviewed", "adjudicated", "rejected"]}, "method": {"type": "string"}, "is_gold": {"type": "boolean"}, "reviewer": {"$ref": "#/$defs/nullableText"}, "notes": {"type": "array", "items": {"type": "string"}}}}
+  },
+  "$defs": {"nullableText": {"type": ["string", "null"]}, "labels": {"type": "array", "uniqueItems": true, "items": {"type": "string"}}}
+}

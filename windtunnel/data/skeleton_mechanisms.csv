@@ -1,0 +1,5 @@
+mechanism_id,name,context_condition,triggers,outcome_pattern,parameter_id
+M_trust_presence,trust via repeated presence,rural + same facilitator >= 3 sessions,+0.15 trust/session,participation up after lag,trust_gain_per_session
+M_demonstration,seeing peers succeed,"any zone, prototype visible nearby",+0.20 trust for witnesses,participation spike,demo_effect_size
+M_fatigue,meeting fatigue,> threshold meetings/quarter/person,-0.25 trust,withdrawal,fatigue_slope
+M_key_person,single-promoter dependency,zone served by exactly one technical promoter,promoter unavailable / leaves,delivery stalls; v_org_capacity drops,key_person_risk

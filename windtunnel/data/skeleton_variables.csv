@@ -1,0 +1,12 @@
+variable_id,name,kind,unit,measured_in_reality
+v_trust_zone,resident trust in program (per zone),stock,0-1,proxy: 65 perceptions
+v_women_participation,women joining sessions,flow,count/quarter,yes - KPIs
+v_org_capacity,partner NGO delivery capacity,stock,0-1,weakly - KPI fields
+v_documented_records,records the org writes,flow,count/quarter,yes - 243/3/10 asymmetry
+v_prototype_births,prototypes created,flow,count/quarter,yes - protots: 11
+v_reporting_burden,reporting effort per quarter,flow,0-1,no
+v_care_burden,care & transport burden limiting women's time,stock,0-1,"no - claims only (5 verbatims, mapped 2026-10-28)"
+v_gender_constraints,"gender-based constraints (violence, economic control)",stock,0-1,"no - claims only (2 verbatims, mapped 2026-10-28)"
+v_package_support,people receiving a funded package,flow,count/quarter,yes - programme intake (not yet linked to outcomes)
+v_paid_work_12m,people in paid work 12 months after support entry,flow,count/quarter,no - synthetic baseline/endline cohort only
+v_job_quality,quality of paid work at 12 months,stock,0-1,no - synthetic quality layer only

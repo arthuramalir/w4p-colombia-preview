@@ -1,0 +1,5 @@
+concept,colombia,platform_173,colombia_counts,platform_173_counts,comparability
+governance/actors,"w4-p-entities, external-entitities, networks","agents, partners, lead agents",59,136,partial; do not equate entity types
+listening evidence,"session-listenings, perceptions, contrast-sessions","sessions, informations, channels, patterns, values",153,84,partial; Colombia has no equivalent channel/quote/value layer
+prototyping,protots,"projects, pilots, prototypes",11,110,partial; Colombia prototypes contain richer narrative/media fields
+impact/evaluation,"evaluation-kpis, evaluator-kpi-term-briefings, stage indicators",portfolio matrix and link_*_indicators tables,25,110,not equivalent; inspect metric definitions before reuse

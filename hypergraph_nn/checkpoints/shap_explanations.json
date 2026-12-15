@@ -1,0 +1,1089 @@
+{
+  "metadata": {
+    "method": "exact group-Shapley (all 2^k coalitions, no sampling, no new dependencies)",
+    "sign_convention": "phi_i = sum_S |S|!(k-|S|-1)!/k! [v(S) - v(S U {i})]; v(S) = score with groups S ablated. Positive phi = presence of the group pushed the score up. Sum(phi) = full - all_ablated.",
+    "baseline_caveat": "'all ablated' = the listed groups only; other nodes, incidence edges and roles stay in place, so topology can still separate nodes (observed all-ablated candidate cosine ~0.972). Attributions measure what the listed groups contribute on top of raw incidence topology: total_effect ~ 0 means similarity comes from topology alone — no feature-level evidence behind it.",
+    "flag_definitions": {
+      "indistinguishable_to_model": "total_effect < 0.02: ablating every listed group barely moves the score — similarity is driven by incidence topology, not features.",
+      "low_semantic_evidence_structural_pattern_only": "semantic groups contribute < 15% of total |attribution| — structural pattern, not semantic evidence.",
+      "mixed": "semantic contribution >= 15% and total_effect >= 0.02."
+    },
+    "scope": "only the listed groups are ablated; all other nodes, incidences and roles held fixed. Eval mode (dropout off).",
+    "evidence_status": "DERIVED — explains the model, never the ecosystem. Not observed relationship strength.",
+    "model": "checkpoints/best.pt",
+    "model_sha256": "ba84371281b3a893b4c7514d6d7ac8c57f59176ef480ea09d861413029f26536",
+    "embeddings_sha256": "c9e1fbd7ae7f4156071bb64819425cd30c418a6537593268a745e6be120a1ea8",
+    "candidates_sha256": "8915adab6ff44e588deb88b35d34847193add62c047328d2b702e30f5b0b7825",
+    "seed": 20261014,
+    "stability": "SINGLE RUN — cross-seed stability not measured (ISSUES.md B16). Do not quote attributions externally until reproduced across seeds.",
+    "groups": {
+      "candidate": [
+        "A_node_type",
+        "A_semantics",
+        "B_node_type",
+        "B_semantics",
+        "joint_neighbourhood",
+        "record_context"
+      ],
+      "link": [
+        "node_type",
+        "node_semantics",
+        "record_type",
+        "other_members"
+      ],
+      "proxy": [
+        "node_type",
+        "node_semantics",
+        "neighbour_types",
+        "record_context"
+      ]
+    }
+  },
+  "candidate_explanations": [
+    {
+      "actors": [
+        "external_entity:6",
+        "external_entity:88"
+      ],
+      "labels": [
+        "Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.",
+        "Fedecacao - Urabà"
+      ],
+      "cosine_full": 0.9768,
+      "cosine_all_ablated": 0.9722,
+      "total_effect": 0.0046,
+      "attributions": {
+        "A_node_type": -0.0134,
+        "A_semantics": -0.0031,
+        "B_node_type": -0.0078,
+        "B_semantics": 0.0027,
+        "joint_neighbourhood": 0.0005,
+        "record_context": 0.0257
+      },
+      "trust": {
+        "semantic_share": 0.109,
+        "structural_share": 0.492,
+        "flag": "indistinguishable_to_model"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:88",
+        "external_entity:6"
+      ],
+      "labels": [
+        "Fedecacao - Urabà",
+        "Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí."
+      ],
+      "cosine_full": 0.9768,
+      "cosine_all_ablated": 0.9722,
+      "total_effect": 0.0046,
+      "attributions": {
+        "A_node_type": -0.0078,
+        "A_semantics": 0.0027,
+        "B_node_type": -0.0134,
+        "B_semantics": -0.0031,
+        "joint_neighbourhood": 0.0005,
+        "record_context": 0.0257
+      },
+      "trust": {
+        "semantic_share": 0.109,
+        "structural_share": 0.492,
+        "flag": "indistinguishable_to_model"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:66",
+        "external_entity:68"
+      ],
+      "labels": [
+        "Corporación Fomentamos",
+        "Banco Agrario"
+      ],
+      "cosine_full": 0.9736,
+      "cosine_all_ablated": 0.9839,
+      "total_effect": -0.0103,
+      "attributions": {
+        "A_node_type": -0.0118,
+        "A_semantics": -0.0007,
+        "B_node_type": -0.0036,
+        "B_semantics": 0.0017,
+        "joint_neighbourhood": 0.0012,
+        "record_context": 0.0029
+      },
+      "trust": {
+        "semantic_share": 0.111,
+        "structural_share": 0.186,
+        "flag": "indistinguishable_to_model"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "w4p_entity:260",
+        "w4p_entity:259"
+      ],
+      "labels": [
+        "Universidad de Antioquia - UdeA",
+        "Puerto Antioquia"
+      ],
+      "cosine_full": 0.8424,
+      "cosine_all_ablated": 0.9862,
+      "total_effect": -0.1438,
+      "attributions": {
+        "A_node_type": 0.0209,
+        "A_semantics": -0.0013,
+        "B_node_type": 0.0127,
+        "B_semantics": 0.0073,
+        "joint_neighbourhood": -0.0039,
+        "record_context": -0.1794
+      },
+      "trust": {
+        "semantic_share": 0.038,
+        "structural_share": 0.813,
+        "flag": "low_semantic_evidence_structural_pattern_only"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "w4p_entity:261",
+        "w4p_entity:259"
+      ],
+      "labels": [
+        "Beneficial Returns LLC Colombia",
+        "Puerto Antioquia"
+      ],
+      "cosine_full": 0.8402,
+      "cosine_all_ablated": 0.9853,
+      "total_effect": -0.1451,
+      "attributions": {
+        "A_node_type": 0.0194,
+        "A_semantics": -0.0014,
+        "B_node_type": 0.0144,
+        "B_semantics": 0.0075,
+        "joint_neighbourhood": -0.0039,
+        "record_context": -0.1811
+      },
+      "trust": {
+        "semantic_share": 0.039,
+        "structural_share": 0.812,
+        "flag": "low_semantic_evidence_structural_pattern_only"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "w4p_entity:218",
+        "w4p_entity:202"
+      ],
+      "labels": [
+        "Fundación Grupo Social",
+        "Fundación Luker"
+      ],
+      "cosine_full": 0.775,
+      "cosine_all_ablated": 0.9746,
+      "total_effect": -0.1996,
+      "attributions": {
+        "A_node_type": 0.0151,
+        "A_semantics": 0.0017,
+        "B_node_type": -0.0057,
+        "B_semantics": 0.0041,
+        "joint_neighbourhood": -0.0004,
+        "record_context": -0.2143
+      },
+      "trust": {
+        "semantic_share": 0.024,
+        "structural_share": 0.89,
+        "flag": "low_semantic_evidence_structural_pattern_only"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "w4p_entity:258",
+        "w4p_entity:255"
+      ],
+      "labels": [
+        "Corporación Universitaria Minuto de Dios - UNIMINUTO",
+        "Fundación Uniban"
+      ],
+      "cosine_full": 0.9855,
+      "cosine_all_ablated": 0.9961,
+      "total_effect": -0.0106,
+      "attributions": {
+        "A_node_type": 0.0175,
+        "A_semantics": 0.0016,
+        "B_node_type": 0.0358,
+        "B_semantics": 0.0008,
+        "joint_neighbourhood": -0.001,
+        "record_context": -0.0653
+      },
+      "trust": {
+        "semantic_share": 0.02,
+        "structural_share": 0.544,
+        "flag": "indistinguishable_to_model"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "w4p_entity:258",
+        "w4p_entity:259"
+      ],
+      "labels": [
+        "Corporación Universitaria Minuto de Dios - UNIMINUTO",
+        "Puerto Antioquia"
+      ],
+      "cosine_full": 0.9767,
+      "cosine_all_ablated": 0.9983,
+      "total_effect": -0.0216,
+      "attributions": {
+        "A_node_type": 0.0291,
+        "A_semantics": 0.0018,
+        "B_node_type": 0.0259,
+        "B_semantics": 0.0006,
+        "joint_neighbourhood": -0.0024,
+        "record_context": -0.0767
+      },
+      "trust": {
+        "semantic_share": 0.018,
+        "structural_share": 0.579,
+        "flag": "low_semantic_evidence_structural_pattern_only"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:77",
+        "external_entity:83"
+      ],
+      "labels": [
+        "Corporación Cultural Totumo Encantado",
+        "Asociación De Productores Cacao Del Municipio De Necoclí Asoprone"
+      ],
+      "cosine_full": 0.9772,
+      "cosine_all_ablated": 0.9979,
+      "total_effect": -0.0207,
+      "attributions": {
+        "A_node_type": -0.0059,
+        "A_semantics": -0.001,
+        "B_node_type": 0.001,
+        "B_semantics": 0.0021,
+        "joint_neighbourhood": 0.0002,
+        "record_context": -0.0172
+      },
+      "trust": {
+        "semantic_share": 0.11,
+        "structural_share": 0.636,
+        "flag": "low_semantic_evidence_structural_pattern_only"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:6",
+        "external_entity:88"
+      ],
+      "labels": [
+        "Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.",
+        "Fedecacao - Urabà"
+      ],
+      "cosine_full": 0.9768,
+      "cosine_all_ablated": 0.9722,
+      "total_effect": 0.0046,
+      "attributions": {
+        "A_node_type": -0.0134,
+        "A_semantics": -0.0031,
+        "B_node_type": -0.0078,
+        "B_semantics": 0.0027,
+        "joint_neighbourhood": 0.0005,
+        "record_context": 0.0257
+      },
+      "trust": {
+        "semantic_share": 0.109,
+        "structural_share": 0.492,
+        "flag": "indistinguishable_to_model"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:83",
+        "external_entity:86"
+      ],
+      "labels": [
+        "Asociación De Productores Cacao Del Municipio De Necoclí Asoprone",
+        "Catifrut"
+      ],
+      "cosine_full": 0.9763,
+      "cosine_all_ablated": 0.9977,
+      "total_effect": -0.0214,
+      "attributions": {
+        "A_node_type": -0.0002,
+        "A_semantics": 0.0024,
+        "B_node_type": -0.0048,
+        "B_semantics": -0.0017,
+        "joint_neighbourhood": 0.0002,
+        "record_context": -0.0174
+      },
+      "trust": {
+        "semantic_share": 0.152,
+        "structural_share": 0.66,
+        "flag": "mixed"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:83",
+        "external_entity:93"
+      ],
+      "labels": [
+        "Asociación De Productores Cacao Del Municipio De Necoclí Asoprone",
+        "Colectivo Necoclí Joven"
+      ],
+      "cosine_full": 0.9759,
+      "cosine_all_ablated": 0.9976,
+      "total_effect": -0.0217,
+      "attributions": {
+        "A_node_type": -0.0004,
+        "A_semantics": 0.0024,
+        "B_node_type": -0.0048,
+        "B_semantics": -0.0016,
+        "joint_neighbourhood": 0.0002,
+        "record_context": -0.0173
+      },
+      "trust": {
+        "semantic_share": 0.15,
+        "structural_share": 0.656,
+        "flag": "low_semantic_evidence_structural_pattern_only"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:52",
+        "external_entity:80"
+      ],
+      "labels": [
+        "Secretaría de Turismo, Productividad y Desarrollo Económico",
+        "Asociación de Campesinos Cosechas de Paz ACAMCOPAZ"
+      ],
+      "cosine_full": 0.9746,
+      "cosine_all_ablated": 0.9947,
+      "total_effect": -0.02,
+      "attributions": {
+        "A_node_type": -0.0022,
+        "A_semantics": 0.0001,
+        "B_node_type": -0.0069,
+        "B_semantics": 0.0,
+        "joint_neighbourhood": 0.0002,
+        "record_context": -0.0113
+      },
+      "trust": {
+        "semantic_share": 0.004,
+        "structural_share": 0.558,
+        "flag": "low_semantic_evidence_structural_pattern_only"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:57",
+        "external_entity:80"
+      ],
+      "labels": [
+        "Corporación Mundial de la Mujer-De Mis Manos",
+        "Asociación de Campesinos Cosechas de Paz ACAMCOPAZ"
+      ],
+      "cosine_full": 0.9748,
+      "cosine_all_ablated": 0.9948,
+      "total_effect": -0.0201,
+      "attributions": {
+        "A_node_type": -0.002,
+        "A_semantics": 0.0001,
+        "B_node_type": -0.007,
+        "B_semantics": 0.0,
+        "joint_neighbourhood": 0.0004,
+        "record_context": -0.0116
+      },
+      "trust": {
+        "semantic_share": 0.004,
+        "structural_share": 0.572,
+        "flag": "low_semantic_evidence_structural_pattern_only"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:83",
+        "external_entity:92"
+      ],
+      "labels": [
+        "Asociación De Productores Cacao Del Municipio De Necoclí Asoprone",
+        "Empresa Pulmóvil S.A.S"
+      ],
+      "cosine_full": 0.9755,
+      "cosine_all_ablated": 0.9975,
+      "total_effect": -0.0221,
+      "attributions": {
+        "A_node_type": -0.0013,
+        "A_semantics": 0.0024,
+        "B_node_type": -0.004,
+        "B_semantics": -0.0017,
+        "joint_neighbourhood": 0.0001,
+        "record_context": -0.0176
+      },
+      "trust": {
+        "semantic_share": 0.153,
+        "structural_share": 0.652,
+        "flag": "mixed"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:51",
+        "external_entity:80"
+      ],
+      "labels": [
+        "Secretaría de agricultura y medio ambiente de Necoclí SAMA",
+        "Asociación de Campesinos Cosechas de Paz ACAMCOPAZ"
+      ],
+      "cosine_full": 0.9743,
+      "cosine_all_ablated": 0.9946,
+      "total_effect": -0.0204,
+      "attributions": {
+        "A_node_type": -0.0024,
+        "A_semantics": 0.0002,
+        "B_node_type": -0.0068,
+        "B_semantics": -0.0001,
+        "joint_neighbourhood": -0.0001,
+        "record_context": -0.0112
+      },
+      "trust": {
+        "semantic_share": 0.011,
+        "structural_share": 0.546,
+        "flag": "low_semantic_evidence_structural_pattern_only"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:66",
+        "external_entity:68"
+      ],
+      "labels": [
+        "Corporación Fomentamos",
+        "Banco Agrario"
+      ],
+      "cosine_full": 0.9736,
+      "cosine_all_ablated": 0.9839,
+      "total_effect": -0.0103,
+      "attributions": {
+        "A_node_type": -0.0118,
+        "A_semantics": -0.0007,
+        "B_node_type": -0.0036,
+        "B_semantics": 0.0017,
+        "joint_neighbourhood": 0.0012,
+        "record_context": 0.0029
+      },
+      "trust": {
+        "semantic_share": 0.111,
+        "structural_share": 0.186,
+        "flag": "indistinguishable_to_model"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:66",
+        "external_entity:94"
+      ],
+      "labels": [
+        "Corporación Fomentamos",
+        "Catifrut"
+      ],
+      "cosine_full": 0.9735,
+      "cosine_all_ablated": 0.9839,
+      "total_effect": -0.0103,
+      "attributions": {
+        "A_node_type": -0.0119,
+        "A_semantics": -0.0007,
+        "B_node_type": -0.0035,
+        "B_semantics": 0.0017,
+        "joint_neighbourhood": 0.0011,
+        "record_context": 0.0029
+      },
+      "trust": {
+        "semantic_share": 0.112,
+        "structural_share": 0.185,
+        "flag": "indistinguishable_to_model"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:66",
+        "external_entity:85"
+      ],
+      "labels": [
+        "Corporación Fomentamos",
+        "Colectivo Necoclí Joven"
+      ],
+      "cosine_full": 0.9734,
+      "cosine_all_ablated": 0.9841,
+      "total_effect": -0.0106,
+      "attributions": {
+        "A_node_type": -0.0118,
+        "A_semantics": -0.0007,
+        "B_node_type": -0.0036,
+        "B_semantics": 0.0017,
+        "joint_neighbourhood": 0.0011,
+        "record_context": 0.0026
+      },
+      "trust": {
+        "semantic_share": 0.114,
+        "structural_share": 0.173,
+        "flag": "indistinguishable_to_model"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:63",
+        "external_entity:78"
+      ],
+      "labels": [
+        "Asohofrucol Urabá",
+        "Asociación Agrícola y Pecuaria Torres y Amigos - Asitapur"
+      ],
+      "cosine_full": 0.9722,
+      "cosine_all_ablated": 0.9982,
+      "total_effect": -0.0259,
+      "attributions": {
+        "A_node_type": -0.0056,
+        "A_semantics": -0.0013,
+        "B_node_type": 0.0033,
+        "B_semantics": 0.0023,
+        "joint_neighbourhood": 0.0003,
+        "record_context": -0.0249
+      },
+      "trust": {
+        "semantic_share": 0.094,
+        "structural_share": 0.671,
+        "flag": "low_semantic_evidence_structural_pattern_only"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "external_entity:63",
+        "external_entity:79"
+      ],
+      "labels": [
+        "Asohofrucol Urabá",
+        "Asociación Agropecuaria Ecológica Sostenible Cativo ECOSOSTENIBLE CATIVO"
+      ],
+      "cosine_full": 0.9722,
+      "cosine_all_ablated": 0.9982,
+      "total_effect": -0.0259,
+      "attributions": {
+        "A_node_type": -0.0056,
+        "A_semantics": -0.0013,
+        "B_node_type": 0.0033,
+        "B_semantics": 0.0023,
+        "joint_neighbourhood": 0.0003,
+        "record_context": -0.0249
+      },
+      "trust": {
+        "semantic_share": 0.094,
+        "structural_share": 0.671,
+        "flag": "low_semantic_evidence_structural_pattern_only"
+      },
+      "intervention_type": "connect_actors"
+    },
+    {
+      "actors": [
+        "w4p_entity:201",
+        "w4p_entity:260"
+      ],
+      "labels": [
+        "Corporación Interactuar",
+        "Universidad de Antioquia - UdeA"
+      ],
+      "cosine_full": 0.8014,
+      "cosine_all_ablated": 0.9549,
+      "total_effect": -0.1536,
+      "attributions": {
+        "A_node_type": 0.0321,
+        "A_semantics": 0.0027,
+        "B_node_type": -0.0046,
+        "B_semantics": 0.004,
+        "joint_neighbourhood": 0.0051,
+        "record_context": -0.1929
+      },
+      "trust": {
+        "semantic_share": 0.027,
+        "structural_share": 0.821,
+        "flag": "low_semantic_evidence_structural_pattern_only"
+      },
+      "intervention_type": "redistribute_coordination"
+    }
+  ],
+  "candidate_summary": [
+    {
+      "index": 1,
+      "type": "connect_actors",
+      "cosine_full": 0.9768,
+      "total_effect": 0.0046,
+      "semantic_share": 0.109,
+      "structural_share": 0.492,
+      "flag": "indistinguishable_to_model"
+    },
+    {
+      "index": 2,
+      "type": "connect_actors",
+      "cosine_full": 0.9768,
+      "total_effect": 0.0046,
+      "semantic_share": 0.109,
+      "structural_share": 0.492,
+      "flag": "indistinguishable_to_model"
+    },
+    {
+      "index": 3,
+      "type": "connect_actors",
+      "cosine_full": 0.9736,
+      "total_effect": -0.0103,
+      "semantic_share": 0.111,
+      "structural_share": 0.186,
+      "flag": "indistinguishable_to_model"
+    },
+    {
+      "index": 4,
+      "type": "connect_actors",
+      "cosine_full": 0.8424,
+      "total_effect": -0.1438,
+      "semantic_share": 0.038,
+      "structural_share": 0.813,
+      "flag": "low_semantic_evidence_structural_pattern_only"
+    },
+    {
+      "index": 5,
+      "type": "connect_actors",
+      "cosine_full": 0.8402,
+      "total_effect": -0.1451,
+      "semantic_share": 0.039,
+      "structural_share": 0.812,
+      "flag": "low_semantic_evidence_structural_pattern_only"
+    },
+    {
+      "index": 6,
+      "type": "connect_actors",
+      "cosine_full": 0.775,
+      "total_effect": -0.1996,
+      "semantic_share": 0.024,
+      "structural_share": 0.89,
+      "flag": "low_semantic_evidence_structural_pattern_only"
+    },
+    {
+      "index": 7,
+      "type": "connect_actors",
+      "cosine_full": 0.9855,
+      "total_effect": -0.0106,
+      "semantic_share": 0.02,
+      "structural_share": 0.544,
+      "flag": "indistinguishable_to_model"
+    },
+    {
+      "index": 8,
+      "type": "connect_actors",
+      "cosine_full": 0.9767,
+      "total_effect": -0.0216,
+      "semantic_share": 0.018,
+      "structural_share": 0.579,
+      "flag": "low_semantic_evidence_structural_pattern_only"
+    },
+    {
+      "index": 9,
+      "type": "connect_actors",
+      "cosine_full": 0.9772,
+      "total_effect": -0.0207,
+      "semantic_share": 0.11,
+      "structural_share": 0.636,
+      "flag": "low_semantic_evidence_structural_pattern_only"
+    },
+    {
+      "index": 10,
+      "type": "connect_actors",
+      "cosine_full": 0.9768,
+      "total_effect": 0.0046,
+      "semantic_share": 0.109,
+      "structural_share": 0.492,
+      "flag": "indistinguishable_to_model"
+    },
+    {
+      "index": 11,
+      "type": "connect_actors",
+      "cosine_full": 0.9763,
+      "total_effect": -0.0214,
+      "semantic_share": 0.152,
+      "structural_share": 0.66,
+      "flag": "mixed"
+    },
+    {
+      "index": 12,
+      "type": "connect_actors",
+      "cosine_full": 0.9759,
+      "total_effect": -0.0217,
+      "semantic_share": 0.15,
+      "structural_share": 0.656,
+      "flag": "low_semantic_evidence_structural_pattern_only"
+    },
+    {
+      "index": 13,
+      "type": "connect_actors",
+      "cosine_full": 0.9746,
+      "total_effect": -0.02,
+      "semantic_share": 0.004,
+      "structural_share": 0.558,
+      "flag": "low_semantic_evidence_structural_pattern_only"
+    },
+    {
+      "index": 14,
+      "type": "connect_actors",
+      "cosine_full": 0.9748,
+      "total_effect": -0.0201,
+      "semantic_share": 0.004,
+      "structural_share": 0.572,
+      "flag": "low_semantic_evidence_structural_pattern_only"
+    },
+    {
+      "index": 15,
+      "type": "connect_actors",
+      "cosine_full": 0.9755,
+      "total_effect": -0.0221,
+      "semantic_share": 0.153,
+      "structural_share": 0.652,
+      "flag": "mixed"
+    },
+    {
+      "index": 16,
+      "type": "connect_actors",
+      "cosine_full": 0.9743,
+      "total_effect": -0.0204,
+      "semantic_share": 0.011,
+      "structural_share": 0.546,
+      "flag": "low_semantic_evidence_structural_pattern_only"
+    },
+    {
+      "index": 17,
+      "type": "connect_actors",
+      "cosine_full": 0.9736,
+      "total_effect": -0.0103,
+      "semantic_share": 0.111,
+      "structural_share": 0.186,
+      "flag": "indistinguishable_to_model"
+    },
+    {
+      "index": 18,
+      "type": "connect_actors",
+      "cosine_full": 0.9735,
+      "total_effect": -0.0103,
+      "semantic_share": 0.112,
+      "structural_share": 0.185,
+      "flag": "indistinguishable_to_model"
+    },
+    {
+      "index": 19,
+      "type": "connect_actors",
+      "cosine_full": 0.9734,
+      "total_effect": -0.0106,
+      "semantic_share": 0.114,
+      "structural_share": 0.173,
+      "flag": "indistinguishable_to_model"
+    },
+    {
+      "index": 20,
+      "type": "connect_actors",
+      "cosine_full": 0.9722,
+      "total_effect": -0.0259,
+      "semantic_share": 0.094,
+      "structural_share": 0.671,
+      "flag": "low_semantic_evidence_structural_pattern_only"
+    },
+    {
+      "index": 21,
+      "type": "connect_actors",
+      "cosine_full": 0.9722,
+      "total_effect": -0.0259,
+      "semantic_share": 0.094,
+      "structural_share": 0.671,
+      "flag": "low_semantic_evidence_structural_pattern_only"
+    },
+    {
+      "index": 22,
+      "type": "redistribute_coordination",
+      "cosine_full": 0.8014,
+      "total_effect": -0.1536,
+      "semantic_share": 0.027,
+      "structural_share": 0.821,
+      "flag": "low_semantic_evidence_structural_pattern_only"
+    }
+  ],
+  "link_explanations": [
+    {
+      "kind": "heldout_true",
+      "node": "network:52",
+      "node_label": "Codespa Colombia 2023",
+      "hyperedge": "prototype:260",
+      "hedge_degree": 5,
+      "node_degree": 84,
+      "score_full": 1.628,
+      "score_all_ablated": 2.7408,
+      "attributions": {
+        "node_type": 0.5766,
+        "node_semantics": 0.0103,
+        "record_type": -1.7035,
+        "other_members": 0.0036
+      }
+    },
+    {
+      "kind": "heldout_true",
+      "node": "topic:75",
+      "node_label": "Agriculture",
+      "hyperedge": "kpi_briefing:48",
+      "hedge_degree": 4,
+      "node_degree": 104,
+      "score_full": 2.8867,
+      "score_all_ablated": 2.8454,
+      "attributions": {
+        "node_type": 0.2729,
+        "node_semantics": 0.0364,
+        "record_type": -0.2579,
+        "other_members": -0.0102
+      }
+    },
+    {
+      "kind": "heldout_true",
+      "node": "perception:58",
+      "node_label": "MIRIAN ELENA JULIO SOLAR",
+      "hyperedge": "listening_session:56",
+      "hedge_degree": 3,
+      "node_degree": 1,
+      "score_full": 1.5767,
+      "score_all_ablated": 1.8288,
+      "attributions": {
+        "node_type": 0.3586,
+        "node_semantics": 0.0173,
+        "record_type": -0.6623,
+        "other_members": 0.0341
+      }
+    },
+    {
+      "kind": "heldout_true",
+      "node": "topic:54",
+      "node_label": "Education",
+      "hyperedge": "external_entity:74",
+      "hedge_degree": 6,
+      "node_degree": 18,
+      "score_full": 3.244,
+      "score_all_ablated": 2.4807,
+      "attributions": {
+        "node_type": 0.3317,
+        "node_semantics": 0.0115,
+        "record_type": 0.3352,
+        "other_members": 0.0849
+      }
+    },
+    {
+      "kind": "heldout_true",
+      "node": "topic:51",
+      "node_label": "Commercialization",
+      "hyperedge": "perception:30",
+      "hedge_degree": 7,
+      "node_degree": 44,
+      "score_full": 1.2995,
+      "score_all_ablated": 2.5639,
+      "attributions": {
+        "node_type": 0.3566,
+        "node_semantics": 0.0231,
+        "record_type": -1.6451,
+        "other_members": 0.001
+      }
+    },
+    {
+      "kind": "corrupt_negative",
+      "node": "external_entity:77",
+      "node_label": "Corporación Cultural Totumo Encantado",
+      "hyperedge": "perception:64",
+      "hedge_degree": 5,
+      "node_degree": 3,
+      "score_full": 1.0248,
+      "score_all_ablated": 2.0684,
+      "attributions": {
+        "node_type": 0.0127,
+        "node_semantics": -0.0082,
+        "record_type": -1.1055,
+        "other_members": 0.0574
+      }
+    },
+    {
+      "kind": "corrupt_negative",
+      "node": "external_entity:94",
+      "node_label": "Catifrut",
+      "hyperedge": "communication_material:58",
+      "hedge_degree": 6,
+      "node_degree": 2,
+      "score_full": 1.5264,
+      "score_all_ablated": 2.671,
+      "attributions": {
+        "node_type": -0.1028,
+        "node_semantics": 0.0399,
+        "record_type": -1.1356,
+        "other_members": 0.054
+      }
+    },
+    {
+      "kind": "corrupt_negative",
+      "node": "listening_session:62",
+      "node_label": "Entrevista Asociación de Pezca Pez Dorado",
+      "hyperedge": "cocreation_session:29",
+      "hedge_degree": 5,
+      "node_degree": 1,
+      "score_full": 0.9144,
+      "score_all_ablated": 3.2091,
+      "attributions": {
+        "node_type": 0.1192,
+        "node_semantics": 0.0128,
+        "record_type": -2.3778,
+        "other_members": -0.0488
+      }
+    },
+    {
+      "kind": "corrupt_negative",
+      "node": "perception:27",
+      "node_label": "Carlos Ávila",
+      "hyperedge": "newsletter:40",
+      "hedge_degree": 5,
+      "node_degree": 1,
+      "score_full": 1.5407,
+      "score_all_ablated": 2.9179,
+      "attributions": {
+        "node_type": 0.1305,
+        "node_semantics": 0.0054,
+        "record_type": -1.3777,
+        "other_members": -0.1354
+      }
+    },
+    {
+      "kind": "corrupt_negative",
+      "node": "listening_session:55",
+      "node_label": "Entrevista Individual - Asotriamor",
+      "hyperedge": "communication_material:54",
+      "hedge_degree": 5,
+      "node_degree": 1,
+      "score_full": 0.9144,
+      "score_all_ablated": 3.2091,
+      "attributions": {
+        "node_type": 0.1192,
+        "node_semantics": 0.0128,
+        "record_type": -2.3778,
+        "other_members": -0.0488
+      }
+    }
+  ],
+  "proxy_audit": {
+    "verdict": "labels are structurally accessible to the model — leakage CONFIRMED (B9)",
+    "mean_attribution_share": {
+      "node_type": 0.099,
+      "node_semantics": 0.108,
+      "neighbour_types": 0.025,
+      "record_context": 0.768
+    },
+    "nodes": [
+      {
+        "node": "network:63",
+        "label": "Interactuar 2023",
+        "degree": 97,
+        "logit_full": -0.0668,
+        "logit_all_ablated": 0.0418,
+        "attributions": {
+          "node_type": 0.0066,
+          "node_semantics": -0.0234,
+          "neighbour_types": 0.0101,
+          "record_context": -0.1018
+        }
+      },
+      {
+        "node": "network:52",
+        "label": "Codespa Colombia 2023",
+        "degree": 84,
+        "logit_full": -0.101,
+        "logit_all_ablated": 0.0418,
+        "attributions": {
+          "node_type": 0.003,
+          "node_semantics": -0.0272,
+          "neighbour_types": 0.0056,
+          "record_context": -0.1241
+        }
+      },
+      {
+        "node": "w4p_entity:175",
+        "label": "Codespa Colombia",
+        "degree": 25,
+        "logit_full": -0.0087,
+        "logit_all_ablated": 0.071,
+        "attributions": {
+          "node_type": 0.0242,
+          "node_semantics": -0.0225,
+          "neighbour_types": 0.0017,
+          "record_context": -0.083
+        }
+      },
+      {
+        "node": "external_entity:6",
+        "label": "Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.",
+        "degree": 1,
+        "logit_full": -0.1198,
+        "logit_all_ablated": 0.2383,
+        "attributions": {
+          "node_type": 0.0771,
+          "node_semantics": -0.0358,
+          "neighbour_types": -0.0046,
+          "record_context": -0.3949
+        }
+      },
+      {
+        "node": "external_entity:89",
+        "label": "Programa Antójate Antioquia_Gobernación de Antioquia",
+        "degree": 1,
+        "logit_full": -0.1035,
+        "logit_all_ablated": 0.251,
+        "attributions": {
+          "node_type": 0.0653,
+          "node_semantics": -0.0083,
+          "neighbour_types": 0.0037,
+          "record_context": -0.4152
+        }
+      },
+      {
+        "node": "w4p_entity:218",
+        "label": "Fundación Grupo Social",
+        "degree": 1,
+        "logit_full": 0.2692,
+        "logit_all_ablated": 0.0876,
+        "attributions": {
+          "node_type": -0.0154,
+          "node_semantics": -0.0131,
+          "neighbour_types": -0.0038,
+          "record_context": 0.214
+        }
+      }
+    ]
+  }
+}

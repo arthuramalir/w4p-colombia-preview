@@ -1,0 +1,75 @@
+{
+  "run_id": "run_20261110T213102_581273Z",
+  "run_status": "completed_with_failures",
+  "methods": {
+    "llm": {
+      "saved_results": 80,
+      "passages_with_output": 63,
+      "propositions_or_cues": 81,
+      "statuses": {
+        "completed": 62,
+        "failed": 17,
+        "partial": 1
+      },
+      "grouping": {
+        "method": "tfidf_kmeans",
+        "seed": 20261110,
+        "input": "generated_english_propositions_only",
+        "meaning": "Geometric candidate groups; not stakeholder agreement or measured conflict",
+        "untranslated_or_empty": 0,
+        "clusters": 8,
+        "incomplete_converter_readings": 0,
+        "unspecified_only_readings": 0,
+        "vectorizer": "TF-IDF word unigrams/bigrams",
+        "features": 913,
+        "label_method": "representative_member_reading_and_status"
+      }
+    },
+    "hyperbase": {
+      "saved_results": 80,
+      "passages_with_output": 16,
+      "propositions_or_cues": 40,
+      "statuses": {
+        "partial": 16,
+        "failed": 64
+      },
+      "grouping": {
+        "method": "tfidf_kmeans",
+        "seed": 20261110,
+        "input": "generated_english_propositions_only",
+        "meaning": "Geometric candidate groups; not stakeholder agreement or measured conflict",
+        "untranslated_or_empty": 39,
+        "clusters": 1,
+        "incomplete_converter_readings": 39,
+        "unspecified_only_readings": 0,
+        "vectorizer": "TF-IDF word unigrams/bigrams",
+        "features": 10,
+        "label_method": "representative_member_reading_and_status"
+      }
+    },
+    "lexical": {
+      "saved_results": 80,
+      "passages_with_output": 52,
+      "propositions_or_cues": 145,
+      "statuses": {
+        "partial": 80
+      },
+      "grouping": {
+        "method": "tfidf_kmeans",
+        "seed": 20261110,
+        "input": "generated_english_propositions_only",
+        "meaning": "Geometric candidate groups; not stakeholder agreement or measured conflict",
+        "untranslated_or_empty": 0,
+        "clusters": 8,
+        "incomplete_converter_readings": 0,
+        "unspecified_only_readings": 0,
+        "vectorizer": "TF-IDF word unigrams/bigrams",
+        "features": 136,
+        "label_method": "representative_member_reading_and_status"
+      }
+    }
+  },
+  "loader_warnings": [],
+  "semantic_accuracy": null,
+  "grouping_code_sha256": "2f884c9dddb2a91093764f516c5a439e07651fd505eae393ac0046b46cd69121"
+}

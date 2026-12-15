@@ -1,0 +1,152 @@
+{
+  "version": "1.0",
+  "case_id": "asoalnec_milk_price",
+  "title": "Why did better milk quality fail to change the sale price?",
+  "steps": [
+    {
+      "title": "Source account",
+      "status": "Institutional report",
+      "body": "The Necoclí listening report says ASOALNEC improved milk quality through better milking practices. It says the improvement did not show up in the sale price because there was no standard negotiated with buyers. The report gives no individual speaker, buyer name, price series or dates for these sales."
+    },
+    {
+      "title": "Extracted interpretation",
+      "status": "Saved model output and working English reading",
+      "body": "The first extracted statement changes milking to breeding. The second labels a reported situation as an action and sets its negation flag to false. The English reading to carry forward is that the report describes an improvement in milk quality, an absence of a price gain and an absence of a negotiated standard. The link between the two absences is the report's explanation."
+    },
+    {
+      "title": "Competing explanation",
+      "status": "Analyst hypothesis",
+      "body": "A buyer might already offer a quality premium but lack an accepted quality test for individual deliveries. That would point to grading or documentation as the immediate obstacle. The passage supplies no buyer account, grade results or payment records to distinguish this possibility from the report's explanation."
+    },
+    {
+      "title": "Recorded actor context",
+      "status": "Passage mention and programme record",
+      "body": "The passage names ASOALNEC. That name matches a recorded alias for the Necoclí dairy association, making it a candidate identity for follow-up. The programme record lists Codespa Colombia 2025 in its network field. The passage leaves the buyer and individual speaker unidentified. Any invitation to a buyer, producer or network representative would require a separate contact and agreement."
+    },
+    {
+      "title": "Response option",
+      "status": "Proposed for discussion",
+      "body": "Invite ASOALNEC and one willing buyer to compare recent delivery receipts with any grading rules. If they find no agreed rule, ask whether they would trial a written quality and price schedule. If a rule exists, ask them to grade the same milk sample together and compare the result with the receipt. Participation and delivery of either option remain open."
+    },
+    {
+      "title": "Feedback question",
+      "status": "Unanswered decision question",
+      "body": "For each of the next four deliveries, did both parties agree on what quality would earn a higher price before delivery, did they accept the same grade, and did the receipt show the corresponding price?"
+    }
+  ],
+  "source": {
+    "record_title_es": "Informe consolidado Fase Escucha W4P Necocli Fase 2",
+    "record_title_en": "Consolidated report on the second Work4Progress listening phase in Necoclí",
+    "record_key": "session-listenings:172",
+    "attachment_ids": [
+      "2534"
+    ],
+    "pdf_filename": "Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf",
+    "viewer_page": 6,
+    "page_index": 5,
+    "page_span": {
+      "start": 2293,
+      "end": 2478,
+      "basis": "raw_pdf_page_text"
+    },
+    "text_es": "ASOALNEC mejoró la calidad de la leche con buenas prácticas de ordeño, pero esta \nmejora no se refleja en el precio de venta porque no existe un estándar negociado con los \ncompradores.",
+    "text_sha256": "f60ae94bb2ead46a69781e9feff5cfe8e684080504fdf3896b867212e6e33d3f",
+    "passage_id": "passage_a1eccd28270def6567e0c7680017f0dbc54ede44a4a0831c9082b75e6dfd2854",
+    "document_id": "doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60",
+    "source_voice": "report_summary",
+    "identity_status": "resolved"
+  },
+  "extraction": {
+    "run_id": "run_20261110T213102_581273Z",
+    "model": "qwen2.5-coder:3b",
+    "model_digest": "f72c60cabf6237b07f6e632b2c48d533cef25eda2efbd34bed21c5e9c01e6225",
+    "prompt_version": "spanish_propositions_v2_compact",
+    "method": "multilingual_llm",
+    "status": "completed",
+    "propositions": [
+      {
+        "subject_en": "ASOALNEC",
+        "relation_en": "improved the quality of milk",
+        "object_en": "good breeding practices",
+        "reading_en": "ASOALNEC improved the quality of milk good breeding practices",
+        "role": "reported_action",
+        "event_status": "reported_action",
+        "negated": false,
+        "time_en": null,
+        "id": "passage_a1eccd28270def6567e0c7680017f0dbc54ede44a4a0831c9082b75e6dfd2854:llm:1",
+        "negation_en": [],
+        "conditions_en": [],
+        "evidence": [
+          {
+            "start": 0,
+            "end": 69,
+            "text": "ASOALNEC mejoró la calidad de la leche con buenas prácticas de ordeño"
+          }
+        ],
+        "attribution": {
+          "source_voice": "report_summary",
+          "reporter_en": null,
+          "speaker_en": null,
+          "about_en": null
+        }
+      },
+      {
+        "subject_en": "ASOALNEC",
+        "relation_en": "did not reflect in milk price",
+        "object_en": "standard negotiated with buyers",
+        "reading_en": "ASOALNEC did not reflect in milk price standard negotiated with buyers",
+        "role": "reported_action",
+        "event_status": "reported_action",
+        "negated": false,
+        "time_en": null,
+        "id": "passage_a1eccd28270def6567e0c7680017f0dbc54ede44a4a0831c9082b75e6dfd2854:llm:2",
+        "negation_en": [],
+        "conditions_en": [],
+        "evidence": [
+          {
+            "start": 76,
+            "end": 184,
+            "text": "esta \nmejora no se refleja en el precio de venta porque no existe un estándar negociado con los \ncompradores"
+          }
+        ],
+        "attribution": {
+          "source_voice": "report_summary",
+          "reporter_en": null,
+          "speaker_en": null,
+          "about_en": null
+        }
+      }
+    ]
+  },
+  "actor_context": {
+    "mentions": [
+      {
+        "actor_id": "external_entity:81",
+        "label": "Asociación Agropecuaria y Lechera de Necoclí ASOALNEC",
+        "basis": "exact recorded-name or alias text; entity resolution and role require review",
+        "spans": [
+          {
+            "start": 0,
+            "end": 8,
+            "text": "ASOALNEC",
+            "alias": "ASOALNEC",
+            "match_type": "recorded_name_alias_candidate"
+          }
+        ]
+      }
+    ],
+    "recorded_actors": [
+      {
+        "actor_id": "network:96",
+        "label": "Codespa Colombia 2025",
+        "role": "network",
+        "record_key": "session-listenings:172"
+      }
+    ]
+  },
+  "feedback": {
+    "record": "With agreement, pair each receipt with its date, price per litre, any premium or deduction, the grade each party accepted and the pricing terms available before sale. Mark missing records and preserve each party's account of a disagreement.",
+    "review": "After the fourth delivery, review the records with both parties. Repeated missing terms support discussing a written schedule. Agreed terms with missing or disputed grades support testing a common grading procedure. If terms and grades agree but the price still differs, ask about deductions or settlement. With incomplete records, keep the explanation open.",
+    "status": "No participant responses, agreements, delivery records or trial outcomes have been collected for this example."
+  }
+}

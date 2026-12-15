@@ -1,0 +1,143 @@
+{
+  "merged_utc": "2026-10-30 19:49 UTC",
+  "adjudication_source": "skeleton_candidates_adjudication_2026-10-30.csv",
+  "adjudication_sha256_16": "9b288415d8ef2ea0",
+  "decided_by": "Julen Larrañaga",
+  "counts": {
+    "accept": 52,
+    "reject": 8
+  },
+  "warrant_effects": [
+    {
+      "object": "candidate:finance_governance_capacity",
+      "claim": "batch_01_p54-64:28",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "L2",
+      "claim": "batch_02:55",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "M_trust_presence",
+      "claim": "batch_03_p00-11:51",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "L2",
+      "claim": "batch_03_p00-11:24",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:care_burden_participation",
+      "claim": "batch_02:19",
+      "status": "UNKNOWN OBJECT — skipped"
+    },
+    {
+      "object": "candidate:community_validation_legitimacy",
+      "claim": "batch_03_p12-23:135",
+      "status": "UNKNOWN OBJECT — skipped"
+    },
+    {
+      "object": "candidate:gender_constraints_participation",
+      "claim": "batch_15a:33",
+      "status": "UNKNOWN OBJECT — skipped"
+    },
+    {
+      "object": "candidate:care_burden_participation",
+      "claim": "batch_16a:9",
+      "status": "UNKNOWN OBJECT — skipped"
+    },
+    {
+      "object": "L2",
+      "claim": "batch_03_p00-11:25",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:key_person_capacity",
+      "claim": "batch_18:70",
+      "status": "UNKNOWN OBJECT — skipped"
+    },
+    {
+      "object": "L4",
+      "claim": "batch_12:51",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:gender_constraints_participation",
+      "claim": "batch_07:35",
+      "status": "UNKNOWN OBJECT — skipped"
+    },
+    {
+      "object": "R3_documentation_funding",
+      "claim": "batch_04:25",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "L2",
+      "claim": "batch_03_p00-11:26",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "candidate:care_burden_participation",
+      "claim": "batch_03_p24-35:74",
+      "status": "UNKNOWN OBJECT — skipped"
+    },
+    {
+      "object": "candidate:care_burden_participation",
+      "claim": "batch_02:39",
+      "status": "UNKNOWN OBJECT — skipped"
+    },
+    {
+      "object": "candidate:care_burden_participation",
+      "claim": "batch_02:21",
+      "status": "UNKNOWN OBJECT — skipped"
+    },
+    {
+      "object": "L4",
+      "claim": "batch_05:24",
+      "status": "already counted — no-op"
+    },
+    {
+      "object": "L4",
+      "claim": "batch_05:92",
+      "status": "already counted — no-op"
+    }
+  ],
+  "warrant_changed": false,
+  "reviewed_pool_added": [
+    "cand_001",
+    "cand_009",
+    "cand_010",
+    "cand_014",
+    "cand_027",
+    "cand_031",
+    "cand_043",
+    "cand_051",
+    "cand_052"
+  ],
+  "rejected": {
+    "cand_007": "Is not recorded as a context",
+    "cand_012": "It makes a conditional relation",
+    "cand_016": "Not limited to context",
+    "cand_021": "Is not related to context alone",
+    "cand_022": "not related only to context",
+    "cand_035": "afirmation ",
+    "cand_037": "creating new information, no context",
+    "cand_040": "The extracted relationship does not represent the content of the excerpt"
+  },
+  "notes_carried": {
+    "cand_007": "Is not recorded as a context",
+    "cand_012": "It makes a conditional relation",
+    "cand_016": "Not limited to context",
+    "cand_021": "Is not related to context alone",
+    "cand_022": "not related only to context",
+    "cand_035": "afirmation ",
+    "cand_037": "creating new information, no context",
+    "cand_040": "The extracted relationship does not represent the content of the excerpt"
+  },
+  "input_hashes": {
+    "staging": "bdb79b934a4d4831",
+    "warrant": "146f42444c384590"
+  }
+}

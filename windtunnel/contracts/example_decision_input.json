@@ -1,0 +1,85 @@
+{
+  "decision_id": "portfolio_2027_q1",
+  "decision_maker": "w4p_program_office",
+  "budget": {"total_cop": 45000000, "currency": "COP"},
+  "primary_outcome": {
+    "outcome_id": "paid_work_transition_12m",
+    "definition_source": "financial_layer/data/outcome_definitions.csv",
+    "unit": "person",
+    "horizon_months": 12,
+    "denominator": "people not in paid work at support entry",
+    "numerator": "in paid work at the 12-month follow-up interview",
+    "missing_outcome_rule": "report follow-up completeness and bounds; never code missing as unemployed",
+    "provenance_class": "synthetic"
+  },
+  "objectives": [
+    {
+      "objective_id": "obj_jobs",
+      "sdg": "SDG8",
+      "statement": "paid work at 12 months after support entry",
+      "indicator_anchor": "paid_work_transition_12m",
+      "role": "primary"
+    },
+    {
+      "objective_id": "obj_gender",
+      "sdg": "SDG5",
+      "statement": "women's economic participation",
+      "indicator_anchor": "v_women_participation",
+      "role": "secondary"
+    },
+    {
+      "objective_id": "obj_territ",
+      "sdg": "SDG11",
+      "statement": "territorial equity",
+      "indicator_anchor": "v_trust_zone",
+      "role": "secondary"
+    }
+  ],
+  "scope": {
+    "zones": ["Necoclí", "El Totumo", "Mulatos"],
+    "networks": ["network:52", "network:63", "network:94", "network:95"],
+    "stages": ["listen", "cocreate", "prototype", "accelerate"]
+  },
+  "cohort": {
+    "cohort_id": "SYN-2027Q1",
+    "path": "financial_layer/data/employment_cohort_synthetic.csv",
+    "n_people": 480,
+    "n_supported": 360,
+    "n_comparison": 120,
+    "baseline_start": "2027-01-04",
+    "endline_completion": "2028-03-21",
+    "followup_completion": 0.8146,
+    "design": "synthetic baseline/endline cohort with a non-randomised comparison group",
+    "provenance_class": "synthetic"
+  },
+  "cost_ledger": {
+    "ledger_id": "LEDGER-2027Q1",
+    "path": "financial_layer/data/employment_cost_ledger_synthetic.csv",
+    "package_ids": ["A1", "A2", "A3", "A4", "A5", "A6", "A7", "M1"],
+    "grant_total_cop": 147000000,
+    "investment_principal_cop": 20000000,
+    "principal_not_recovered_cop": 12000000,
+    "currency": "COP",
+    "price_year": 2026,
+    "provenance_class": "synthetic"
+  },
+  "effect_assumptions": {
+    "source": "financial_layer/data/package_employment_effects.csv",
+    "cases": ["low", "base", "high"],
+    "method": "difference_in_proportions_from_synthetic_cohort",
+    "evidence_status": "synthetic",
+    "causal_claim": false,
+    "notes": "The base case is computed from the synthetic cohort. Low and high are stress cases, not confidence intervals. The comparison group is not randomised, so this is not a causal effect."
+  },
+  "portfolio": [
+    {"intervention_type": "fund_package", "package_id": "A1", "cost_cop": 18000000},
+    {"intervention_type": "fund_package", "package_id": "A3", "cost_cop": 18000000},
+    {"intervention_type": "fund_package", "package_id": "M1", "cost_cop": 9000000}
+  ],
+  "constraints": {
+    "min_zone_coverage": 2,
+    "max_concentration_hhi": 0.6,
+    "risk_posture": "robust"
+  },
+  "horizon_quarters": 12
+}

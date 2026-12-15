@@ -1,0 +1,17 @@
+[server]
+headless = true
+
+[theme]
+base = "light"
+primaryColor = "#101010"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f6f7f7"
+textColor = "#101010"
+linkColor = "#265f88"
+borderColor = "#c7cdcf"
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.25rem"
+font = "sans-serif"
+chartCategoricalColors = ["#e56a80", "#527681", "#73bbae", "#bc2d82", "#4181bb", "#926e9c", "#43b8a4"]
+

@@ -1,0 +1,806 @@
+{
+  "candidates": [
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:6",
+        "external_entity:88"
+      ],
+      "description": "Connect isolated actor 'Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.' (degree 1) with 'Fedecacao - Urabà' in Necoclí (embedding cosine 0.977)",
+      "evidence": {
+        "observed": {
+          "degree_a": 1,
+          "degree_b": 2
+        },
+        "derived": {
+          "embedding_cosine": 0.977
+        }
+      },
+      "assumed_effect": {
+        "isolation_score": "-1 for actor a if a joint hyperedge forms",
+        "note": "assumption, to be varied in scenario engine"
+      },
+      "confidence": 0.8,
+      "risks": [
+        "no observed prior collaboration",
+        "cosine similarity is semantic, not evidence of shared interest"
+      ],
+      "priority": 1.191
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:88",
+        "external_entity:6"
+      ],
+      "description": "Connect isolated actor 'Fedecacao - Urabà' (degree 2) with 'Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.' in Necoclí (embedding cosine 0.977)",
+      "evidence": {
+        "observed": {
+          "degree_a": 2,
+          "degree_b": 1
+        },
+        "derived": {
+          "embedding_cosine": 0.977
+        }
+      },
+      "assumed_effect": {
+        "isolation_score": "-1 for actor a if a joint hyperedge forms",
+        "note": "assumption, to be varied in scenario engine"
+      },
+      "confidence": 0.8,
+      "risks": [
+        "no observed prior collaboration",
+        "cosine similarity is semantic, not evidence of shared interest"
+      ],
+      "priority": 1.191
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:66",
+        "external_entity:68"
+      ],
+      "description": "Connect isolated actor 'Corporación Fomentamos' (degree 2) with 'Banco Agrario' in Necoclí (embedding cosine 0.974)",
+      "evidence": {
+        "observed": {
+          "degree_a": 2,
+          "degree_b": 3
+        },
+        "derived": {
+          "embedding_cosine": 0.974
+        }
+      },
+      "assumed_effect": {
+        "isolation_score": "-1 for actor a if a joint hyperedge forms",
+        "note": "assumption, to be varied in scenario engine"
+      },
+      "confidence": 0.8,
+      "risks": [
+        "no observed prior collaboration",
+        "cosine similarity is semantic, not evidence of shared interest"
+      ],
+      "priority": 1.19
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "w4p_entity:260",
+        "w4p_entity:259"
+      ],
+      "description": "Connect isolated actor 'Universidad de Antioquia - UdeA' (degree 2) with 'Puerto Antioquia' in Necoclí (embedding cosine 0.842)",
+      "evidence": {
+        "observed": {
+          "degree_a": 2,
+          "degree_b": 3
+        },
+        "derived": {
+          "embedding_cosine": 0.842
+        }
+      },
+      "assumed_effect": {
+        "isolation_score": "-1 for actor a if a joint hyperedge forms",
+        "note": "assumption, to be varied in scenario engine"
+      },
+      "confidence": 0.8,
+      "risks": [
+        "no observed prior collaboration",
+        "cosine similarity is semantic, not evidence of shared interest"
+      ],
+      "priority": 1.137
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "w4p_entity:261",
+        "w4p_entity:259"
+      ],
+      "description": "Connect isolated actor 'Beneficial Returns LLC Colombia' (degree 2) with 'Puerto Antioquia' in Necoclí (embedding cosine 0.840)",
+      "evidence": {
+        "observed": {
+          "degree_a": 2,
+          "degree_b": 3
+        },
+        "derived": {
+          "embedding_cosine": 0.84
+        }
+      },
+      "assumed_effect": {
+        "isolation_score": "-1 for actor a if a joint hyperedge forms",
+        "note": "assumption, to be varied in scenario engine"
+      },
+      "confidence": 0.8,
+      "risks": [
+        "no observed prior collaboration",
+        "cosine similarity is semantic, not evidence of shared interest"
+      ],
+      "priority": 1.136
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "w4p_entity:218",
+        "w4p_entity:202"
+      ],
+      "description": "Connect isolated actor 'Fundación Grupo Social' (degree 1) with 'Fundación Luker' in Necoclí (embedding cosine 0.775)",
+      "evidence": {
+        "observed": {
+          "degree_a": 1,
+          "degree_b": 6
+        },
+        "derived": {
+          "embedding_cosine": 0.775
+        }
+      },
+      "assumed_effect": {
+        "isolation_score": "-1 for actor a if a joint hyperedge forms",
+        "note": "assumption, to be varied in scenario engine"
+      },
+      "confidence": 0.79,
+      "risks": [
+        "no observed prior collaboration",
+        "cosine similarity is semantic, not evidence of shared interest"
+      ],
+      "priority": 1.096
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "w4p_entity:258",
+        "w4p_entity:255"
+      ],
+      "description": "'Corporación Universitaria Minuto de Dios - UNIMINUTO' and 'Fundación Uniban' share Necoclí but no hyperedge; cosine 0.985",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 5,
+          "degree_b": 5
+        },
+        "derived": {
+          "embedding_cosine": 0.985
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.045
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "w4p_entity:258",
+        "w4p_entity:259"
+      ],
+      "description": "'Corporación Universitaria Minuto de Dios - UNIMINUTO' and 'Puerto Antioquia' share Necoclí but no hyperedge; cosine 0.977",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 5,
+          "degree_b": 3
+        },
+        "derived": {
+          "embedding_cosine": 0.977
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.042
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:77",
+        "external_entity:83"
+      ],
+      "description": "'Corporación Cultural Totumo Encantado' and 'Asociación De Productores Cacao Del Municipio De Necoclí Asoprone' share Necoclí but no hyperedge; cosine 0.977",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 4,
+          "degree_b": 5
+        },
+        "derived": {
+          "embedding_cosine": 0.977
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.042
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:6",
+        "external_entity:88"
+      ],
+      "description": "'Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.' and 'Fedecacao - Urabà' share Necoclí but no hyperedge; cosine 0.977",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 1,
+          "degree_b": 2
+        },
+        "derived": {
+          "embedding_cosine": 0.977
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.042
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:83",
+        "external_entity:86"
+      ],
+      "description": "'Asociación De Productores Cacao Del Municipio De Necoclí Asoprone' and 'Catifrut' share Necoclí but no hyperedge; cosine 0.976",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 5,
+          "degree_b": 4
+        },
+        "derived": {
+          "embedding_cosine": 0.976
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.042
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:83",
+        "external_entity:93"
+      ],
+      "description": "'Asociación De Productores Cacao Del Municipio De Necoclí Asoprone' and 'Colectivo Necoclí Joven' share Necoclí but no hyperedge; cosine 0.976",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 5,
+          "degree_b": 4
+        },
+        "derived": {
+          "embedding_cosine": 0.976
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.042
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:52",
+        "external_entity:80"
+      ],
+      "description": "'Secretaría de Turismo, Productividad y Desarrollo Económico' and 'Asociación de Campesinos Cosechas de Paz ACAMCOPAZ' share Necoclí but no hyperedge; cosine 0.975",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 5,
+          "degree_b": 3
+        },
+        "derived": {
+          "embedding_cosine": 0.975
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.041
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:57",
+        "external_entity:80"
+      ],
+      "description": "'Corporación Mundial de la Mujer-De Mis Manos' and 'Asociación de Campesinos Cosechas de Paz ACAMCOPAZ' share Necoclí but no hyperedge; cosine 0.975",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 5,
+          "degree_b": 3
+        },
+        "derived": {
+          "embedding_cosine": 0.975
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.041
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:83",
+        "external_entity:92"
+      ],
+      "description": "'Asociación De Productores Cacao Del Municipio De Necoclí Asoprone' and 'Empresa Pulmóvil S.A.S' share Necoclí but no hyperedge; cosine 0.975",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 5,
+          "degree_b": 4
+        },
+        "derived": {
+          "embedding_cosine": 0.975
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.041
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:51",
+        "external_entity:80"
+      ],
+      "description": "'Secretaría de agricultura y medio ambiente de Necoclí SAMA' and 'Asociación de Campesinos Cosechas de Paz ACAMCOPAZ' share Necoclí but no hyperedge; cosine 0.974",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 5,
+          "degree_b": 3
+        },
+        "derived": {
+          "embedding_cosine": 0.974
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.041
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:66",
+        "external_entity:68"
+      ],
+      "description": "'Corporación Fomentamos' and 'Banco Agrario' share Necoclí but no hyperedge; cosine 0.974",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 2,
+          "degree_b": 3
+        },
+        "derived": {
+          "embedding_cosine": 0.974
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.041
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:66",
+        "external_entity:94"
+      ],
+      "description": "'Corporación Fomentamos' and 'Catifrut' share Necoclí but no hyperedge; cosine 0.974",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 2,
+          "degree_b": 3
+        },
+        "derived": {
+          "embedding_cosine": 0.974
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.041
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:66",
+        "external_entity:85"
+      ],
+      "description": "'Corporación Fomentamos' and 'Colectivo Necoclí Joven' share Necoclí but no hyperedge; cosine 0.973",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 2,
+          "degree_b": 3
+        },
+        "derived": {
+          "embedding_cosine": 0.973
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.041
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:63",
+        "external_entity:78"
+      ],
+      "description": "'Asohofrucol Urabá' and 'Asociación Agrícola y Pecuaria Torres y Amigos - Asitapur' share Necoclí but no hyperedge; cosine 0.972",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 4,
+          "degree_b": 5
+        },
+        "derived": {
+          "embedding_cosine": 0.972
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.04
+    },
+    {
+      "intervention_type": "connect_actors",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "external_entity:63",
+        "external_entity:79"
+      ],
+      "description": "'Asohofrucol Urabá' and 'Asociación Agropecuaria Ecológica Sostenible Cativo ECOSOSTENIBLE CATIVO' share Necoclí but no hyperedge; cosine 0.972",
+      "evidence": {
+        "observed": {
+          "shared_hyperedges": 0,
+          "degree_a": 4,
+          "degree_b": 5
+        },
+        "derived": {
+          "embedding_cosine": 0.972
+        }
+      },
+      "assumed_effect": {
+        "new_collaboration": "possible if a joint session is convened",
+        "note": "assumption"
+      },
+      "confidence": 0.7,
+      "risks": [
+        "semantic similarity may be coincidental (topic overlap)",
+        "both actors may already be at capacity"
+      ],
+      "priority": 1.04
+    },
+    {
+      "intervention_type": "redistribute_coordination",
+      "target_zone": "Necoclí",
+      "target_actors": [
+        "w4p_entity:201",
+        "w4p_entity:260"
+      ],
+      "description": "Shift part of coordination in Necoclí from 'Corporación Interactuar' (HHI 0.42, 54% of coord roles) to 'Universidad de Antioquia - UdeA' (0 coord roles, cosine 0.801)",
+      "evidence": {
+        "observed": {
+          "herfindahl": 0.4183673469387755,
+          "top_share": 0.5357142857142857,
+          "n_coord_roles": 28
+        },
+        "derived": {
+          "target_coord_roles": 0,
+          "embedding_cosine": 0.801
+        }
+      },
+      "assumed_effect": {
+        "herfindahl": "-0.05 to -0.15 if roles move as assumed",
+        "note": "assumption; depends on actor willingness"
+      },
+      "confidence": 0.35,
+      "risks": [
+        "actors may not accept redistributed roles",
+        "knowledge transfer is not automatic"
+      ],
+      "priority": 0.49
+    }
+  ],
+  "evidence_note": "evidence.observed = from API hypergraph; evidence.derived = deterministic or embedding-derived; assumed_effect = scenario assumptions, not forecasts.",
+  "filter_note": "pairs with embedding cosine >= 0.995 are dropped before ranking: the encoder cannot distinguish them (same type, same neighbourhood, no linked claims). Isolation partners must clear cosine 0.45; coordination peers 0.3.",
+  "degenerate_pairs_dropped": [
+    {
+      "actor_a": "external_entity:54",
+      "actor_b": "external_entity:63"
+    },
+    {
+      "actor_a": "external_entity:54",
+      "actor_b": "external_entity:70"
+    },
+    {
+      "actor_a": "external_entity:54",
+      "actor_b": "external_entity:72"
+    },
+    {
+      "actor_a": "external_entity:61",
+      "actor_b": "external_entity:68"
+    },
+    {
+      "actor_a": "external_entity:61",
+      "actor_b": "external_entity:85"
+    },
+    {
+      "actor_a": "external_entity:61",
+      "actor_b": "external_entity:94"
+    },
+    {
+      "actor_a": "external_entity:62",
+      "actor_b": "external_entity:68"
+    },
+    {
+      "actor_a": "external_entity:62",
+      "actor_b": "external_entity:85"
+    },
+    {
+      "actor_a": "external_entity:62",
+      "actor_b": "external_entity:94"
+    },
+    {
+      "actor_a": "external_entity:63",
+      "actor_b": "external_entity:86"
+    },
+    {
+      "actor_a": "external_entity:63",
+      "actor_b": "external_entity:92"
+    },
+    {
+      "actor_a": "external_entity:63",
+      "actor_b": "external_entity:93"
+    },
+    {
+      "actor_a": "external_entity:64",
+      "actor_b": "external_entity:68"
+    },
+    {
+      "actor_a": "external_entity:64",
+      "actor_b": "external_entity:85"
+    },
+    {
+      "actor_a": "external_entity:64",
+      "actor_b": "external_entity:94"
+    },
+    {
+      "actor_a": "external_entity:65",
+      "actor_b": "external_entity:68"
+    },
+    {
+      "actor_a": "external_entity:65",
+      "actor_b": "external_entity:85"
+    },
+    {
+      "actor_a": "external_entity:65",
+      "actor_b": "external_entity:94"
+    },
+    {
+      "actor_a": "external_entity:68",
+      "actor_b": "external_entity:71"
+    },
+    {
+      "actor_a": "external_entity:68",
+      "actor_b": "external_entity:73"
+    },
+    {
+      "actor_a": "external_entity:68",
+      "actor_b": "external_entity:74"
+    },
+    {
+      "actor_a": "external_entity:68",
+      "actor_b": "external_entity:90"
+    },
+    {
+      "actor_a": "external_entity:68",
+      "actor_b": "external_entity:95"
+    },
+    {
+      "actor_a": "external_entity:70",
+      "actor_b": "external_entity:86"
+    },
+    {
+      "actor_a": "external_entity:70",
+      "actor_b": "external_entity:92"
+    },
+    {
+      "actor_a": "external_entity:70",
+      "actor_b": "external_entity:93"
+    },
+    {
+      "actor_a": "external_entity:71",
+      "actor_b": "external_entity:85"
+    },
+    {
+      "actor_a": "external_entity:71",
+      "actor_b": "external_entity:94"
+    },
+    {
+      "actor_a": "external_entity:72",
+      "actor_b": "external_entity:86"
+    },
+    {
+      "actor_a": "external_entity:72",
+      "actor_b": "external_entity:92"
+    },
+    {
+      "actor_a": "external_entity:72",
+      "actor_b": "external_entity:93"
+    },
+    {
+      "actor_a": "external_entity:73",
+      "actor_b": "external_entity:85"
+    },
+    {
+      "actor_a": "external_entity:73",
+      "actor_b": "external_entity:94"
+    },
+    {
+      "actor_a": "external_entity:74",
+      "actor_b": "external_entity:85"
+    },
+    {
+      "actor_a": "external_entity:74",
+      "actor_b": "external_entity:94"
+    },
+    {
+      "actor_a": "external_entity:85",
+      "actor_b": "external_entity:90"
+    },
+    {
+      "actor_a": "external_entity:85",
+      "actor_b": "external_entity:95"
+    },
+    {
+      "actor_a": "external_entity:90",
+      "actor_b": "external_entity:94"
+    },
+    {
+      "actor_a": "external_entity:94",
+      "actor_b": "external_entity:95"
+    },
+    {
+      "actor_a": "w4p_entity:177",
+      "actor_b": "w4p_entity:259"
+    },
+    {
+      "actor_a": "w4p_entity:260",
+      "actor_b": "w4p_entity:261"
+    }
+  ],
+  "n_candidates": 22
+}

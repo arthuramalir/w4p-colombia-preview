@@ -1,0 +1,24 @@
+Prototipo:
+Vitrina Turística 
+Es una plataforma digital denominada Necoclí 
+Tiene Magia que organiza y promociona rutas 
+turísticas, servicios locales y experiencias del 
+municipio. Conecta operadores turísticos con 
+mercados regionales e internacionales.
+Deﬁnición
+Actores
+Necoclí
+Corporación Necoclí Tiene Magia, Redes lideradas 
+por Interactuar y Codespa, Corporación Totumo 
+Encantado, Corporación Solo Arte Urabá, Cootumar, 
+Pullmóvil y empresarios turísticos.
+¿Qué busca solucionar?
+La plataforma busca solucionar la falta de canales 
+digitales eficientes para promocionar el turismo en 
+Necoclí, ya que los prestadores enfrentan dificultades 
+para comercializar sus servicios y atraer visitantes 
+debido a la limitada visibilidad en medios existentes.
+* Es un prototipo colaborativo entre las redes lideradas por 
+Interactuar y Codespa, que articula los prototipos Red 
+Colaborativa de Turismo y Rutas y Senderos Turísticos, 
+ofreciendo visibilidad y promoción a visitantes y turistas.

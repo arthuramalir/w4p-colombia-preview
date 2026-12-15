@@ -1,0 +1,18 @@
+{
+  "seed": 42,
+  "best_epoch": 21,
+  "validation_auc_degree_matched": 0.638182801514332,
+  "split_sha256": "05caf3b9cf49be21b643c8ca056ad37dcb61d4d2b13d39a923438b3d9500b7f2",
+  "raw_role_rows": 1547,
+  "unique_memberships": 1472,
+  "duplicate_role_rows": 75,
+  "eligible_memberships": 1456,
+  "masked_memberships": 218,
+  "context_memberships": 1254,
+  "context_role_rows": 1315,
+  "same_type_match_rate": 1.0,
+  "exact_degree_match_rate": 0.3348623853211009,
+  "mean_abs_context_degree_gap": 46.22477064220183,
+  "mean_abs_log1p_degree_gap": 0.8385871214096094,
+  "mean_degree_ratio_factor": 2.3130965423795273
+}

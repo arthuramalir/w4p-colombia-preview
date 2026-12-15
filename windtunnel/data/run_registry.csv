@@ -1,0 +1,2 @@
+run_id,created_utc,purpose,n_sims,registry_version,registry_hash,status,sealed_utc,verdicts,notes
+run_0001,2026-10-20T18:01:01Z,"M0 smoke test - registry plumbing only, no engine",0,1,30b55b0fc74c9d28,planned,,,demonstration run

@@ -1,0 +1,826 @@
+{
+  "question": "What barriers to training participation are described, which responses are proposed, which actions are reported, and which Mapping actors are explicitly connected?",
+  "scope": "Selected evaluation passages only; not an exhaustive search of the programme.",
+  "method": "Transparent Spanish lexical routing + legacy claim type + typed graph traversal; unreviewed baseline.",
+  "results": {
+    "reported_barriers": [
+      {
+        "passage_id": "passage_e7d1d5f5759cb618861b230b6137f3bdca6f8111a08469dd6b71ca2b09b368ae",
+        "document_id": "doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60",
+        "legacy_claim_ids": [
+          "batch_03_p24-35:75"
+        ],
+        "text_es": "La carga del trabajo doméstico y el cuidado de los hijos sigue siendo una barrera para la \nparticipación femenina en capacitaciones y talleres (ASITAPUR, ACAMCOPAZ, \nECOSOSTENIBLE)",
+        "gloss_en": "the burden of domestic work and childcare remains a barrier to women's participation in training and workshops",
+        "source_pdf": "Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf",
+        "source_page": 30,
+        "source_field": "pdf_text",
+        "source_record_keys": [
+          "session-listenings:172"
+        ],
+        "source_voice": "report_summary",
+        "concepts": [
+          "care"
+        ],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "resolved",
+        "mapping_actors_mentioned": [
+          {
+            "id": "external_entity:78",
+            "label": "Asociación Agrícola y Pecuaria Torres y Amigos - Asitapur",
+            "basis": "exact recorded-name or alias text; entity resolution and role require review",
+            "spans": [
+              {
+                "start": 144,
+                "end": 152,
+                "text": "ASITAPUR",
+                "alias": "Asitapur",
+                "match_type": "recorded_name_alias_candidate"
+              }
+            ]
+          },
+          {
+            "id": "external_entity:79",
+            "label": "Asociación Agropecuaria Ecológica Sostenible Cativo ECOSOSTENIBLE CATIVO",
+            "basis": "exact recorded-name or alias text; entity resolution and role require review",
+            "spans": [
+              {
+                "start": 166,
+                "end": 179,
+                "text": "ECOSOSTENIBLE",
+                "alias": "ECOSOSTENIBLE",
+                "match_type": "recorded_name_alias_candidate"
+              }
+            ]
+          },
+          {
+            "id": "external_entity:80",
+            "label": "Asociación de Campesinos Cosechas de Paz ACAMCOPAZ",
+            "basis": "exact recorded-name or alias text; entity resolution and role require review",
+            "spans": [
+              {
+                "start": 154,
+                "end": 163,
+                "text": "ACAMCOPAZ",
+                "alias": "ACAMCOPAZ",
+                "match_type": "recorded_name_alias_candidate"
+              }
+            ]
+          }
+        ],
+        "mapping_actors_same_record": [
+          {
+            "id": "network:96",
+            "label": "Codespa Colombia 2025",
+            "role": "network",
+            "record_key": "session-listenings:172",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          }
+        ],
+        "territories": [],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      },
+      {
+        "passage_id": "passage_1978d517c5392aee0e826b66485daeaa4daa0dc9fbd58da9ef63cabbef062381",
+        "document_id": "doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60",
+        "legacy_claim_ids": [
+          "batch_03_p24-35:85"
+        ],
+        "text_es": "Analizar alternativas que reduzcan las barreras asociadas a las labores de cuidado, \nespecialmente \ndurante actividades de formación, \nparticipación comunitaria y \nfortalecimiento organizacional, considerando que esta fue una de las limitaciones más \nrecurrentes identificadas por las participantes.",
+        "gloss_en": "analyse alternatives to reduce care-work barriers, one of the most recurrent limitations reported",
+        "source_pdf": "Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf",
+        "source_page": 31,
+        "source_field": "pdf_text",
+        "source_record_keys": [
+          "session-listenings:172"
+        ],
+        "source_voice": "report_summary",
+        "concepts": [
+          "care"
+        ],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "resolved",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [
+          {
+            "id": "network:96",
+            "label": "Codespa Colombia 2025",
+            "role": "network",
+            "record_key": "session-listenings:172",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          }
+        ],
+        "territories": [],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      }
+    ],
+    "proposed_responses": [
+      {
+        "passage_id": "passage_1978d517c5392aee0e826b66485daeaa4daa0dc9fbd58da9ef63cabbef062381",
+        "document_id": "doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60",
+        "legacy_claim_ids": [
+          "batch_03_p24-35:85"
+        ],
+        "text_es": "Analizar alternativas que reduzcan las barreras asociadas a las labores de cuidado, \nespecialmente \ndurante actividades de formación, \nparticipación comunitaria y \nfortalecimiento organizacional, considerando que esta fue una de las limitaciones más \nrecurrentes identificadas por las participantes.",
+        "gloss_en": "analyse alternatives to reduce care-work barriers, one of the most recurrent limitations reported",
+        "source_pdf": "Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf",
+        "source_page": 31,
+        "source_field": "pdf_text",
+        "source_record_keys": [
+          "session-listenings:172"
+        ],
+        "source_voice": "report_summary",
+        "concepts": [
+          "care"
+        ],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "resolved",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [
+          {
+            "id": "network:96",
+            "label": "Codespa Colombia 2025",
+            "role": "network",
+            "record_key": "session-listenings:172",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          }
+        ],
+        "territories": [],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      }
+    ],
+    "other_training_proposals": [
+      {
+        "passage_id": "passage_c4bd843be2df9899b0a1b298e27d308dbabc4ed1f05f17c221703cee2b8c08a2",
+        "document_id": "doc_bf73b37a2e1102c86ecd603d4fd9963cd8a3320eed8915846bd639633e6e95ba",
+        "legacy_claim_ids": [
+          "batch_15c:44"
+        ],
+        "text_es": "Organizar grupos de estudio y capacitación en colaboración con \ninstituciones educativas.",
+        "gloss_en": "Proposal: organise study and training groups with educational institutions.",
+        "source_pdf": "uploads_2024_04_Avances_plataforma_W4_P_Colombia_Necocli_2024_1_5c9fd4b52c.pdf",
+        "source_page": 21,
+        "source_field": "pdf_text",
+        "source_record_keys": [
+          "events:3"
+        ],
+        "source_voice": "report_summary",
+        "concepts": [],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "resolved",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "events:3",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:63",
+            "label": "Interactuar 2023",
+            "role": "network",
+            "record_key": "events:3",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "w4p_entity:218",
+            "label": "Fundación Grupo Social",
+            "role": "responsible",
+            "record_key": "events:3",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          }
+        ],
+        "territories": [
+          "Necoclí"
+        ],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      },
+      {
+        "passage_id": "passage_44417153969bf5f9df7cf87017514e0007a66bd4a3c81a2e3bcc4fd9fe3c76c1",
+        "document_id": "doc_9436888f467c202672237e4a1b7ad8f2eb8a4650239f64a48744bffd84bce81c",
+        "legacy_claim_ids": [
+          "batch_18:123"
+        ],
+        "text_es": "Capacitación y liderazgo: Brindar \nherramientas formativas para que\nlas \nmujeres \nasuman \nroles \nde\nplanificación, \ngestión \ny \nguía\nturística.  ",
+        "gloss_en": "women need training tools to take on planning, management and tour-guide roles",
+        "source_pdf": "Fase_de_escucha_sesion_10_9d1ca97d01.pdf",
+        "source_page": 0,
+        "source_field": "pdf_text",
+        "source_record_keys": [
+          "session-listenings:169"
+        ],
+        "source_voice": "report_summary",
+        "concepts": [],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "resolved",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [
+          {
+            "id": "network:96",
+            "label": "Codespa Colombia 2025",
+            "role": "network",
+            "record_key": "session-listenings:169",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          }
+        ],
+        "territories": [
+          "Necoclí"
+        ],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      },
+      {
+        "passage_id": "passage_75b356b5fdce99e03137e488d83b8de31f9a9c415b030a61ccd28cf6a79bb58f",
+        "document_id": "doc_0c12b4ed4500eb8fbc7ed5e3481c4c3aebc26f69352d3130790d07c7afe0f8fd",
+        "legacy_claim_ids": [
+          "batch_11:25"
+        ],
+        "text_es": "Implementar procesos de capacitación y asistencia técnica enfocados en el mejoramiento de las prácticas \nagrícolas, incluyendo el manejo de plagas y enfermedades (como fitoftora y moniliasis), fertilización de \nsuelos, drenaje, poda y control de malezas.",
+        "gloss_en": "implement training and technical assistance on pests, fertilization, drainage, pruning and weeds",
+        "source_pdf": "Ficha_de_registro_V_Alto_Rosario_12_de_marzo_docx_29977e0d1c.pdf",
+        "source_page": 7,
+        "source_field": "pdf_text",
+        "source_record_keys": [
+          "session-listenings:152"
+        ],
+        "source_voice": "report_summary",
+        "concepts": [],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "resolved",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [
+          {
+            "id": "network:95",
+            "label": "Uniban 2025",
+            "role": "network",
+            "record_key": "session-listenings:152",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          }
+        ],
+        "territories": [
+          "Necoclí"
+        ],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      },
+      {
+        "passage_id": "passage_ac67418c177c8e51d268423ab9e6d201e4bb919252605e9ba33c8ff2e5b5e7a6",
+        "document_id": "doc_84d0eba89e56f184483b0a2fb2a983bff5a5be864c218ce6da487e6692635dc1",
+        "legacy_claim_ids": [
+          "batch_18:71"
+        ],
+        "text_es": "Asegurar que la asistencia técnica \nincremente los ingresos de los \nproductores, de manera que perciban el \nvalor económico del acompañamiento.",
+        "gloss_en": "technical assistance should increase producers' incomes so they perceive its economic value",
+        "source_pdf": "Promotoria_Tecnica_Veredal_edb0e21b91.pdf",
+        "source_page": 2,
+        "source_field": "pdf_text",
+        "source_record_keys": [
+          "protots:254"
+        ],
+        "source_voice": "report_summary",
+        "concepts": [],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "resolved",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [
+          {
+            "id": "prototype:254",
+            "label": "Prototipo Promotoría Técnica Veredal",
+            "role": "subject",
+            "record_key": "protots:254",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "protots:254",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "w4p_entity:175",
+            "label": "Codespa Colombia",
+            "role": "responsible",
+            "record_key": "protots:254",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "prototype:254",
+            "label": "Prototipo Promotoría Técnica Veredal",
+            "role": "interconnection",
+            "record_key": "protots:254",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          }
+        ],
+        "territories": [
+          "Necoclí"
+        ],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      }
+    ],
+    "reported_actions": [
+      {
+        "passage_id": "passage_02ff81412abd1c5107bd712880ab9cec19ab706d0c1ce2ca07525f08fd485346",
+        "document_id": "doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60",
+        "legacy_claim_ids": [
+          "batch_03_p00-11:39"
+        ],
+        "text_es": "Se capacitó en identificación, causa, tratamiento y prevención de la mastitis bovina y \nmanejo del despunte en vacas lecheras con extracción manual",
+        "gloss_en": "producers received training on causes, treatment and prevention of bovine mastitis and manual-milking practices",
+        "source_pdf": "Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf",
+        "source_page": 8,
+        "source_field": "pdf_text",
+        "source_record_keys": [
+          "session-listenings:172"
+        ],
+        "source_voice": "report_summary",
+        "concepts": [],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "resolved",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [
+          {
+            "id": "network:96",
+            "label": "Codespa Colombia 2025",
+            "role": "network",
+            "record_key": "session-listenings:172",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          }
+        ],
+        "territories": [],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      },
+      {
+        "passage_id": "passage_2013c94ccc35d880b8e1dc90e15b20893b707798f715f7f4593edb27144192cc",
+        "document_id": "doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60",
+        "legacy_claim_ids": [
+          "batch_03_p24-35:94"
+        ],
+        "text_es": "La asociación ha desarrollado procesos de formación en elaboración de \nabonos orgánicos, identificando una base de conocimiento que puede \nfortalecerse para la producción comunitaria de insumos agrícolas \nsostenibles.",
+        "gloss_en": "the association has trained in organic fertiliser production, building knowledge for community input production",
+        "source_pdf": "Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf",
+        "source_page": 32,
+        "source_field": "pdf_text",
+        "source_record_keys": [
+          "session-listenings:172"
+        ],
+        "source_voice": "report_summary",
+        "concepts": [],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "resolved",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [
+          {
+            "id": "network:96",
+            "label": "Codespa Colombia 2025",
+            "role": "network",
+            "record_key": "session-listenings:172",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          }
+        ],
+        "territories": [],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      }
+    ],
+    "reported_outcomes": [],
+    "related_response_candidates": [
+      {
+        "passage_id": "passage_263a8eb9f9b913d71fb6475a769b1a94955c72dba2d8da6c0f4802af2e72ad24",
+        "document_id": "doc_9a750f17bd7964b7369dba97a86db58213574fa37589df88c3395e7d8e2ac680",
+        "legacy_claim_ids": [
+          "batch_07:12"
+        ],
+        "text_es": "Proporcion\nar servicios \nde cuidado \ninfantil y \nfamiliar \nasequibles \ny \naccesibles \npara \nmujeres \nemprended\noras y \njóvenes \ntrabajadora\ns, para que \npuedan \nequilibrar \nsus \nresponsabil\nidades \nlaborales y \nfamiliares.",
+        "gloss_en": "provide affordable childcare so women and young workers can balance work and family",
+        "source_pdf": "Narrativas_grupos_focales_Red_Codespa_17bda52816.pdf",
+        "source_page": 3,
+        "source_field": "pdf_text",
+        "source_record_keys": [
+          "session-cocreations:28",
+          "session-cocreations:29",
+          "session-cocreations:30",
+          "session-cocreations:31",
+          "session-cocreations:32",
+          "session-cocreations:33",
+          "session-listenings:106",
+          "session-listenings:107",
+          "session-listenings:108",
+          "session-listenings:109",
+          "session-listenings:110",
+          "session-listenings:111"
+        ],
+        "source_voice": "report_summary",
+        "concepts": [
+          "care"
+        ],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": false,
+        "source_identity_status": "resolved",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "session-cocreations:28",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "w4p_entity:175",
+            "label": "Codespa Colombia",
+            "role": "participant",
+            "record_key": "session-cocreations:28",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "session-cocreations:29",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "w4p_entity:175",
+            "label": "Codespa Colombia",
+            "role": "participant",
+            "record_key": "session-cocreations:29",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "session-cocreations:30",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "w4p_entity:175",
+            "label": "Codespa Colombia",
+            "role": "participant",
+            "record_key": "session-cocreations:30",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "session-cocreations:31",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "w4p_entity:175",
+            "label": "Codespa Colombia",
+            "role": "participant",
+            "record_key": "session-cocreations:31",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "session-cocreations:32",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "w4p_entity:175",
+            "label": "Codespa Colombia",
+            "role": "participant",
+            "record_key": "session-cocreations:32",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "external_entity:81",
+            "label": "Asociación Agropecuaria y Lechera de Necoclí ASOALNEC",
+            "role": "participant",
+            "record_key": "session-cocreations:32",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "external_entity:83",
+            "label": "Asociación De Productores Cacao Del Municipio De Necoclí Asoprone",
+            "role": "participant",
+            "record_key": "session-cocreations:32",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "session-cocreations:33",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "w4p_entity:175",
+            "label": "Codespa Colombia",
+            "role": "participant",
+            "record_key": "session-cocreations:33",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "session-listenings:106",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "session-listenings:107",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "session-listenings:108",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "session-listenings:109",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "session-listenings:110",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          },
+          {
+            "id": "network:52",
+            "label": "Codespa Colombia 2023",
+            "role": "network",
+            "record_key": "session-listenings:111",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          }
+        ],
+        "territories": [
+          "Necoclí"
+        ],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      }
+    ],
+    "needs_context": [
+      {
+        "passage_id": "passage_0ddcc0476a60194ef27985013124b4ad5d5b3a333608001595823c1eb9017da7",
+        "document_id": "doc_f4d98257c456745dc86e0538fda5e55d5fbca30de0cc5f7a473ce74859fa9e60",
+        "legacy_claim_ids": [
+          "batch_03_p00-11:1"
+        ],
+        "text_es": "La segunda fase de escucha del proyecto Work for Progress (W4P) en Necoclí se desarrolló entre \nmarzo y junio de 2026, involucrando a más de 132 participantes en seis talleres con \norganizaciones beneficiarias de la Fase 1, tres comunidades nuevas y una sesión con los actores \nde la mesa de turismo.",
+        "gloss_en": "second listening phase (Mar-Jun 2026) involved over 132 participants across six workshops, three new communities and one tourism-mesa session",
+        "source_pdf": "Informe_Fase_Escucha_W4_P_Necocli_Red_Codespa_12062026_92d54b63ec.pdf",
+        "source_page": 2,
+        "source_field": "pdf_text",
+        "source_record_keys": [
+          "session-listenings:172"
+        ],
+        "source_voice": "report_summary",
+        "concepts": [],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "resolved",
+        "mapping_actors_mentioned": [
+          {
+            "id": "external_entity:6",
+            "label": "Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.",
+            "basis": "exact recorded-name or alias text; entity resolution and role require review",
+            "spans": [
+              {
+                "start": 59,
+                "end": 62,
+                "text": "W4P",
+                "alias": "W4P",
+                "match_type": "recorded_name_alias_candidate"
+              }
+            ]
+          }
+        ],
+        "mapping_actors_same_record": [
+          {
+            "id": "network:96",
+            "label": "Codespa Colombia 2025",
+            "role": "network",
+            "record_key": "session-listenings:172",
+            "basis": "recorded_association; no delivery, exposure or causal inference"
+          }
+        ],
+        "territories": [],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      },
+      {
+        "passage_id": "passage_1a52a3b57ecf02c5db5a5b68a21a46f413ce725596870c12d39e30638202ca20",
+        "document_id": "record_d9aace71febd3521e3df054c6714e0087e480bdfedd2d49ec6cd8912e6b7a5a2",
+        "legacy_claim_ids": [],
+        "text_es": "La gran inversión en publicidad, mejorar el posicionamiento de la marca Planeación estratégica, liderazgo, destinos turísticos internacionales, servicio al clienteprocesos comunitarios, posicionamiento SEO, Costoe de experiencias turísticas, postulación y captación de recursos internacionales Escasés re cursos al iniciar el proyecto, mucho plagio de marca",
+        "gloss_en": "The large investment in advertising; improving brand positioning. Strategic planning, leadership, international tourist destinations, customer service, community processes, SEO positioning, costing tourism experiences, applying for and attracting international resources. Limited resources when starting the project; frequent copying of the brand.",
+        "source_pdf": null,
+        "source_page": null,
+        "source_field": "retos",
+        "source_record_keys": [
+          "perceptions:33"
+        ],
+        "source_voice": "facilitator_recorded_account",
+        "concepts": [],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "record_field_identified",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [],
+        "territories": [
+          "Necoclí"
+        ],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      },
+      {
+        "passage_id": "passage_abf59894729d6c7c0301772778af33de0784125a1f9055a00b2ae89bd29a9c11",
+        "document_id": "record_d68472c0c4dd1fe59d48eb5accd6f24befe753c0653b10a1471dc04fd04332bc",
+        "legacy_claim_ids": [],
+        "text_es": "Fortalecimiento económico y capacitación",
+        "gloss_en": "Financial strengthening and training.",
+        "source_pdf": null,
+        "source_page": null,
+        "source_field": "oportunidades",
+        "source_record_keys": [
+          "perceptions:31"
+        ],
+        "source_voice": "facilitator_recorded_account",
+        "concepts": [],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "record_field_identified",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [],
+        "territories": [
+          "Necoclí"
+        ],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      },
+      {
+        "passage_id": "passage_4dfc4eb45888c140e770e016285ae55fe2eb981ffe08c83e160e48dc409cb8b1",
+        "document_id": "record_939e422d5cf41e1ba0b32e7cfb47bba65fb7a704eaeec81cb8f1f712dc7ed814",
+        "legacy_claim_ids": [],
+        "text_es": "Recuersos económicos y capacitaciones",
+        "gloss_en": "Financial resources and training.",
+        "source_pdf": null,
+        "source_page": null,
+        "source_field": "oportunidades",
+        "source_record_keys": [
+          "perceptions:52"
+        ],
+        "source_voice": "facilitator_recorded_account",
+        "concepts": [],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "record_field_identified",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [],
+        "territories": [
+          "Necoclí"
+        ],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      }
+    ],
+    "source_ambiguities": [
+      {
+        "passage_id": "provisional_passage_1f7f42a271d3f9ba76b4746a175d76b2dfb7f7eccc6f7948f0394c686867e882",
+        "document_id": "doc_b5185fce00d077aee1d6bbe4b7c812cab0ae88c25a43f252b3fe81a3e558de47",
+        "legacy_claim_ids": [
+          "batch_10:14"
+        ],
+        "text_es": "Estará conformado mínimo por (3) \nproductores, que tengan experiencia y formación en la actividad productiva y reconocimiento \ny prestigio por parte de la Asociación.",
+        "gloss_en": "the technical committee has at least three experienced, trained producers",
+        "source_pdf": "REGLAMENTO_FONDO_ROTATORIO_ASITAPUR_277a5e4a7e.pdf",
+        "source_page": 7,
+        "source_field": "pdf_text",
+        "source_record_keys": [
+          "protots:255"
+        ],
+        "source_voice": "report_summary",
+        "concepts": [],
+        "review_status": "draft_query_routing_unreviewed",
+        "training_explicit": true,
+        "source_identity_status": "ambiguous_spans",
+        "mapping_actors_mentioned": [],
+        "mapping_actors_same_record": [],
+        "territories": [
+          "Necoclí"
+        ],
+        "unknowns": [
+          "No independently verified delivery or effect is established by this query.",
+          "The role of a mentioned or associated actor needs passage-level review."
+        ]
+      }
+    ]
+  },
+  "response_barrier_candidates": [
+    {
+      "barrier_passage_id": "passage_e7d1d5f5759cb618861b230b6137f3bdca6f8111a08469dd6b71ca2b09b368ae",
+      "response_passage_id": "passage_1978d517c5392aee0e826b66485daeaa4daa0dc9fbd58da9ef63cabbef062381",
+      "shared_concepts": [
+        "care"
+      ],
+      "status": "comparison_candidate_unreviewed",
+      "cross_source": false,
+      "territories_barrier": [],
+      "territories_response": [],
+      "meaning": "Shared subject matter only; not a delivered response to this barrier or the same historical episode."
+    },
+    {
+      "barrier_passage_id": "passage_e7d1d5f5759cb618861b230b6137f3bdca6f8111a08469dd6b71ca2b09b368ae",
+      "response_passage_id": "passage_263a8eb9f9b913d71fb6475a769b1a94955c72dba2d8da6c0f4802af2e72ad24",
+      "shared_concepts": [
+        "care"
+      ],
+      "status": "comparison_candidate_unreviewed",
+      "cross_source": true,
+      "territories_barrier": [],
+      "territories_response": [
+        "Necoclí"
+      ],
+      "meaning": "Shared subject matter only; not a delivered response to this barrier or the same historical episode."
+    },
+    {
+      "barrier_passage_id": "passage_1978d517c5392aee0e826b66485daeaa4daa0dc9fbd58da9ef63cabbef062381",
+      "response_passage_id": "passage_263a8eb9f9b913d71fb6475a769b1a94955c72dba2d8da6c0f4802af2e72ad24",
+      "shared_concepts": [
+        "care"
+      ],
+      "status": "comparison_candidate_unreviewed",
+      "cross_source": true,
+      "territories_barrier": [],
+      "territories_response": [
+        "Necoclí"
+      ],
+      "meaning": "Shared subject matter only; not a delivered response to this barrier or the same historical episode."
+    }
+  ],
+  "counts": {
+    "reported_barriers": 2,
+    "proposed_responses": 1,
+    "other_training_proposals": 4,
+    "reported_actions": 2,
+    "reported_outcomes": 0,
+    "related_response_candidates": 1,
+    "needs_context": 4,
+    "source_ambiguities": 1
+  },
+  "verified_delivery_count": null,
+  "interpretation": "Related care proposals are candidates for comparison, not proof of a response to a particular training barrier."
+}

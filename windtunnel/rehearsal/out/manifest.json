@@ -1,0 +1,89 @@
+{
+  "seed": 20261021,
+  "persons": 300,
+  "fingerprints": {
+    "trust_survey": "non-response 15%; post items inflated +0.07 (social desirability); zone sample = min(30, reachable pool)",
+    "trust_panel": "instrument v2: waves 1-3 in-person (complete); final wave 15% non-response; final wave probes saturation at full exposure",
+    "attendance_panel": "inviter missing on 8% of first-time rows; invitation effect on attendance modeled (0.55 vs 0.25)",
+    "forms_audit": "self-reported hours (no external validator)",
+    "learning_roster": "recall-limited: ties reported, not observed; funding ties concentrated on org_a",
+    "adoption_records": "document scan only - informal adoption invisible"
+  },
+  "tables": {
+    "trust_survey": {
+      "rows": 101,
+      "cols": [
+        "person_id",
+        "zone",
+        "attended_session",
+        "n_sessions",
+        "pre_i1",
+        "pre_i2",
+        "pre_i3",
+        "pre_i4",
+        "pre_i5",
+        "post_i1",
+        "post_i2",
+        "post_i3",
+        "post_i4",
+        "post_i5"
+      ]
+    },
+    "trust_panel": {
+      "rows": 379,
+      "cols": [
+        "person_id",
+        "zone",
+        "wave",
+        "n_at_wave",
+        "item_1",
+        "item_2",
+        "item_3",
+        "item_4",
+        "item_5"
+      ]
+    },
+    "attendance_panel": {
+      "rows": 1426,
+      "cols": [
+        "session_id",
+        "zone",
+        "quarter",
+        "person_id",
+        "first_time",
+        "invited_by",
+        "within_qtr_sofar"
+      ]
+    },
+    "forms_audit": {
+      "rows": 40,
+      "cols": [
+        "partner_id",
+        "week",
+        "records_written",
+        "form_hours",
+        "delivery_ratio"
+      ]
+    },
+    "learning_roster": {
+      "rows": 425,
+      "cols": [
+        "tie_type",
+        "respondent_id",
+        "respondent_org",
+        "alter_org",
+        "theme"
+      ]
+    },
+    "adoption_records": {
+      "rows": 120,
+      "cols": [
+        "doc_id",
+        "partner_id",
+        "doc_kind",
+        "quarter",
+        "adopted"
+      ]
+    }
+  }
+}

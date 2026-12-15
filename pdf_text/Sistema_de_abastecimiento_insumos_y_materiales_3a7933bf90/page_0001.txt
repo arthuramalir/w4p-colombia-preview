@@ -1,0 +1,30 @@
+SISTEMA DE ABASTECIMIENTO Y DISTRIBUCIÓN DE INSUMOS Y MATERIAS 
+PRIMAS 
+ 
+Objetivo 
+El presente documento describe un modelo de negocio orientado a la creación de un 
+sistema de abastecimiento y distribución de insumos y materias primas en el sector 
+agropecuario de Necoclí. Este modelo tiene como objetivo principal facilitar el acceso a 
+insumos de calidad a precios competitivos, promoviendo la colaboración entre los 
+campesinos de la región. En este sentido, se busca establecer una estructura que 
+permita a los productores agrícolas optimizar sus recursos y mejorar su productividad. 
+ 
+Alcance 
+El alcance del proyecto se limita a un periodo de seis meses, durante el cual se llevarán 
+a cabo actividades fundamentales como el diagnóstico y mapeo de necesidades, la 
+creación de una red comunitaria para la consolidación de pedidos, y la formulación de 
+estrategias logísticas eficientes. A pesar de que la implementación del modelo se dejará 
+para una etapa posterior, se desarrollarán entregables claves que incluirán un manual 
+operativo, la utilización de herramientas tecnológicas accesibles como WhatsApp para 
+la gestión de pedidos, y la identificación de proveedores locales que ofrezcan productos 
+sostenibles. 
+ 
+Los productos ofrecidos en este modelo contemplan insumos agrícolas, herramientas 
+necesarias para la producción, y servicios de capacitación en buenas prácticas agrícolas. 
+Además, se propondrá la creación de centros de acopio comunitarios que servirán como 
+puntos de distribución y almacenamiento temporal. Este enfoque no solo busca mejorar 
+las condiciones económicas de los campesinos, sino también fomentar un sentido de 
+comunidad y autogestión que garantice la sostenibilidad del modelo a largo plazo. La 
+propuesta está diseñada para ser replicable en otras regiones con características 
+similares, contribuyendo así al desarrollo socioeconómico del sector agroindustrial en 
+Necoclí.

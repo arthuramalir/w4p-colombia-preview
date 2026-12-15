@@ -1,0 +1,594 @@
+{
+  "status": "completed",
+  "scope": "evaluation_sample_only",
+  "network": "disabled_for_model_loading",
+  "split_integrity": {
+    "status": "passed",
+    "passages": 80,
+    "split_counts": {
+      "development": 62,
+      "test": 18
+    },
+    "document_groups": 72,
+    "leakage_groups": 71
+  },
+  "sample_fingerprint": "0c93fe2bd875c08a8c7cc8a978ea41331da488979e0195dc9c65aea264907a34",
+  "retrieval": {
+    "semantic_evaluation": {
+      "status": "not_computed_no_reviewed_gold",
+      "precision_at_k": null,
+      "reason": "Existing machine tags and draft annotations are not relevance judgments."
+    },
+    "candidate_rows": 120,
+    "top_k": 5,
+    "assessment_split": "test",
+    "spanish_vs_bilingual_overlap": [
+      {
+        "query_id": "training_barriers",
+        "method": "tfidf",
+        "top5_jaccard": 1.0
+      },
+      {
+        "query_id": "training_barriers",
+        "method": "minilm",
+        "top5_jaccard": 0.6666666666666666
+      },
+      {
+        "query_id": "care_proposals",
+        "method": "tfidf",
+        "top5_jaccard": 1.0
+      },
+      {
+        "query_id": "care_proposals",
+        "method": "minilm",
+        "top5_jaccard": 0.6666666666666666
+      },
+      {
+        "query_id": "training_actions",
+        "method": "tfidf",
+        "top5_jaccard": 0.6666666666666666
+      },
+      {
+        "query_id": "training_actions",
+        "method": "minilm",
+        "top5_jaccard": 0.6666666666666666
+      },
+      {
+        "query_id": "credit_barriers",
+        "method": "tfidf",
+        "top5_jaccard": 1.0
+      },
+      {
+        "query_id": "credit_barriers",
+        "method": "minilm",
+        "top5_jaccard": 0.42857142857142855
+      },
+      {
+        "query_id": "market_access",
+        "method": "tfidf",
+        "top5_jaccard": 0.6666666666666666
+      },
+      {
+        "query_id": "market_access",
+        "method": "minilm",
+        "top5_jaccard": 0.6666666666666666
+      },
+      {
+        "query_id": "support_accounts",
+        "method": "tfidf",
+        "top5_jaccard": 0.6666666666666666
+      },
+      {
+        "query_id": "support_accounts",
+        "method": "minilm",
+        "top5_jaccard": 0.6666666666666666
+      }
+    ]
+  },
+  "clustering": {
+    "tfidf/spanish": {
+      "status": "computed_diagnostic_only",
+      "algorithm": "KMeans",
+      "fit_split": "development",
+      "assessment_split": "test",
+      "k_fixed": 6,
+      "seeds": [
+        7,
+        42,
+        101
+      ],
+      "n_init": 10,
+      "heldout_seed_pair_ari": [
+        0.08081395348837209,
+        -0.003994293865905849,
+        0.021595555089632037
+      ],
+      "heldout_seed_ari_mean": 0.03280507157069943,
+      "heldout_cosine_silhouette": -0.03149684368127578,
+      "clusters": [
+        {
+          "cluster": 0,
+          "size": 5,
+          "distinct_documents": 5,
+          "largest_document_share": 0.2,
+          "passage_ids": [
+            "passage_c4bd843be2df9899b0a1b298e27d308dbabc4ed1f05f17c221703cee2b8c08a2",
+            "passage_0d4612cb69939530afaa0a34c0b8aeed81741d74c1befa2f0e8a27e3dfdd5b64",
+            "passage_46c56a7d2634e4d614378c34925f71a4ce79d1a7a4d8618e06ec2f785134f043",
+            "passage_75739d0a5f7fdbe3c7306abf51f10f5111d9d42dbbdc8d3d08de31993de39d19",
+            "passage_22d814eacd5f36b7a26af5402d598c1e538c2f617efd347d2de70fd25ebb0b6b"
+          ]
+        },
+        {
+          "cluster": 1,
+          "size": 7,
+          "distinct_documents": 7,
+          "largest_document_share": 0.14285714285714285,
+          "passage_ids": [
+            "passage_5e703c6ea79a51e42de4a512c50accc74d3caf662ea8356b910fbe0bebc844c8",
+            "passage_912498afaa962aef619f4d85280b19543f3cd0040e0e17596b5213af72c87a60",
+            "passage_fc1d714136acaa9cd6ebc508aadea83a1b633d8c3f3f7a4e0bac2e9fb4589728",
+            "passage_d1025598f045b4f8d4d5ee3939d0a8034fd067bba1a20ee3cccd4634d6c2d7dc",
+            "passage_dac1b446e3c7342323faaff0bd64731a9c5fc1885aa4cfc3f8975cd759bad584",
+            "passage_4ad997de13646d61323c6f3141a4a2ddcd97621e5c1962c47b5aff2bdee3fabe"
+          ]
+        },
+        {
+          "cluster": 3,
+          "size": 5,
+          "distinct_documents": 5,
+          "largest_document_share": 0.2,
+          "passage_ids": [
+            "passage_4f27eb9fcb9b940f6977559bc532bead082f109f44ab76c7ac9d8768b06589a4",
+            "passage_e46dcf9c333493c83c3f916adadf0515bb55b1434d7e0d1d53c8f3192998f323",
+            "passage_be84db935ab38b79bb1a78cd96e01eca10d5958883f4217846dc42de511ba5f7",
+            "passage_95e01b5740d6ece218db16f74cc77c5bdeac84242446bc747c97495f38e00070",
+            "passage_652d10c6dc99346bf535e4415420e0de16415b7838e1b4462cc22e7ff09aaa1b"
+          ]
+        },
+        {
+          "cluster": 5,
+          "size": 1,
+          "distinct_documents": 1,
+          "largest_document_share": 1.0,
+          "passage_ids": [
+            "passage_3f158856cb5e90de2e4808b53bfb7ccc12b9439b469b7731212106ee9aa56389"
+          ]
+        }
+      ],
+      "semantic_quality": "not_computed_without_independent_review",
+      "interpretation": "Seed agreement and silhouette describe geometry; neither establishes coherent concerns or agreement between people."
+    },
+    "tfidf/spanish_gloss": {
+      "status": "computed_diagnostic_only",
+      "algorithm": "KMeans",
+      "fit_split": "development",
+      "assessment_split": "test",
+      "k_fixed": 6,
+      "seeds": [
+        7,
+        42,
+        101
+      ],
+      "n_init": 10,
+      "heldout_seed_pair_ari": [
+        -0.05223880597014925,
+        0.09695210449927431,
+        0.03472931562819203
+      ],
+      "heldout_seed_ari_mean": 0.026480871385772365,
+      "heldout_cosine_silhouette": -0.012619334950038245,
+      "clusters": [
+        {
+          "cluster": 1,
+          "size": 1,
+          "distinct_documents": 1,
+          "largest_document_share": 1.0,
+          "passage_ids": [
+            "passage_75739d0a5f7fdbe3c7306abf51f10f5111d9d42dbbdc8d3d08de31993de39d19"
+          ]
+        },
+        {
+          "cluster": 3,
+          "size": 17,
+          "distinct_documents": 17,
+          "largest_document_share": 0.058823529411764705,
+          "passage_ids": [
+            "passage_4f27eb9fcb9b940f6977559bc532bead082f109f44ab76c7ac9d8768b06589a4",
+            "passage_c4bd843be2df9899b0a1b298e27d308dbabc4ed1f05f17c221703cee2b8c08a2",
+            "passage_0d4612cb69939530afaa0a34c0b8aeed81741d74c1befa2f0e8a27e3dfdd5b64",
+            "passage_e46dcf9c333493c83c3f916adadf0515bb55b1434d7e0d1d53c8f3192998f323",
+            "passage_5e703c6ea79a51e42de4a512c50accc74d3caf662ea8356b910fbe0bebc844c8",
+            "passage_912498afaa962aef619f4d85280b19543f3cd0040e0e17596b5213af72c87a60"
+          ]
+        }
+      ],
+      "semantic_quality": "not_computed_without_independent_review",
+      "interpretation": "Seed agreement and silhouette describe geometry; neither establishes coherent concerns or agreement between people."
+    },
+    "minilm/spanish": {
+      "status": "computed_diagnostic_only",
+      "algorithm": "KMeans",
+      "fit_split": "development",
+      "assessment_split": "test",
+      "k_fixed": 6,
+      "seeds": [
+        7,
+        42,
+        101
+      ],
+      "n_init": 10,
+      "heldout_seed_pair_ari": [
+        0.35723598435462844,
+        0.30750240021944863,
+        0.3625
+      ],
+      "heldout_seed_ari_mean": 0.3424127948580257,
+      "heldout_cosine_silhouette": -0.11377651244401932,
+      "clusters": [
+        {
+          "cluster": 0,
+          "size": 1,
+          "distinct_documents": 1,
+          "largest_document_share": 1.0,
+          "passage_ids": [
+            "passage_d1025598f045b4f8d4d5ee3939d0a8034fd067bba1a20ee3cccd4634d6c2d7dc"
+          ]
+        },
+        {
+          "cluster": 1,
+          "size": 5,
+          "distinct_documents": 5,
+          "largest_document_share": 0.2,
+          "passage_ids": [
+            "passage_0d4612cb69939530afaa0a34c0b8aeed81741d74c1befa2f0e8a27e3dfdd5b64",
+            "passage_e46dcf9c333493c83c3f916adadf0515bb55b1434d7e0d1d53c8f3192998f323",
+            "passage_46c56a7d2634e4d614378c34925f71a4ce79d1a7a4d8618e06ec2f785134f043",
+            "passage_95e01b5740d6ece218db16f74cc77c5bdeac84242446bc747c97495f38e00070",
+            "passage_2aa3fc55d47887a42296baf98902d7f7eb02cf00372357609e63eaaec48e0f08"
+          ]
+        },
+        {
+          "cluster": 2,
+          "size": 2,
+          "distinct_documents": 2,
+          "largest_document_share": 0.5,
+          "passage_ids": [
+            "passage_4f27eb9fcb9b940f6977559bc532bead082f109f44ab76c7ac9d8768b06589a4",
+            "passage_22d814eacd5f36b7a26af5402d598c1e538c2f617efd347d2de70fd25ebb0b6b"
+          ]
+        },
+        {
+          "cluster": 3,
+          "size": 5,
+          "distinct_documents": 5,
+          "largest_document_share": 0.2,
+          "passage_ids": [
+            "passage_c4bd843be2df9899b0a1b298e27d308dbabc4ed1f05f17c221703cee2b8c08a2",
+            "passage_5e703c6ea79a51e42de4a512c50accc74d3caf662ea8356b910fbe0bebc844c8",
+            "passage_912498afaa962aef619f4d85280b19543f3cd0040e0e17596b5213af72c87a60",
+            "passage_fc1d714136acaa9cd6ebc508aadea83a1b633d8c3f3f7a4e0bac2e9fb4589728",
+            "passage_dac1b446e3c7342323faaff0bd64731a9c5fc1885aa4cfc3f8975cd759bad584"
+          ]
+        },
+        {
+          "cluster": 4,
+          "size": 1,
+          "distinct_documents": 1,
+          "largest_document_share": 1.0,
+          "passage_ids": [
+            "passage_4ad997de13646d61323c6f3141a4a2ddcd97621e5c1962c47b5aff2bdee3fabe"
+          ]
+        },
+        {
+          "cluster": 5,
+          "size": 4,
+          "distinct_documents": 4,
+          "largest_document_share": 0.25,
+          "passage_ids": [
+            "passage_75739d0a5f7fdbe3c7306abf51f10f5111d9d42dbbdc8d3d08de31993de39d19",
+            "passage_be84db935ab38b79bb1a78cd96e01eca10d5958883f4217846dc42de511ba5f7",
+            "passage_3f158856cb5e90de2e4808b53bfb7ccc12b9439b469b7731212106ee9aa56389",
+            "passage_652d10c6dc99346bf535e4415420e0de16415b7838e1b4462cc22e7ff09aaa1b"
+          ]
+        }
+      ],
+      "semantic_quality": "not_computed_without_independent_review",
+      "interpretation": "Seed agreement and silhouette describe geometry; neither establishes coherent concerns or agreement between people."
+    },
+    "minilm/spanish_gloss": {
+      "status": "computed_diagnostic_only",
+      "algorithm": "KMeans",
+      "fit_split": "development",
+      "assessment_split": "test",
+      "k_fixed": 6,
+      "seeds": [
+        7,
+        42,
+        101
+      ],
+      "n_init": 10,
+      "heldout_seed_pair_ari": [
+        0.16865898717670072,
+        0.042952460383653045,
+        0.6009563138448163
+      ],
+      "heldout_seed_ari_mean": 0.27085592046839,
+      "heldout_cosine_silhouette": -0.029698185622692108,
+      "clusters": [
+        {
+          "cluster": 1,
+          "size": 2,
+          "distinct_documents": 2,
+          "largest_document_share": 0.5,
+          "passage_ids": [
+            "passage_4f27eb9fcb9b940f6977559bc532bead082f109f44ab76c7ac9d8768b06589a4",
+            "passage_d1025598f045b4f8d4d5ee3939d0a8034fd067bba1a20ee3cccd4634d6c2d7dc"
+          ]
+        },
+        {
+          "cluster": 2,
+          "size": 7,
+          "distinct_documents": 7,
+          "largest_document_share": 0.14285714285714285,
+          "passage_ids": [
+            "passage_c4bd843be2df9899b0a1b298e27d308dbabc4ed1f05f17c221703cee2b8c08a2",
+            "passage_0d4612cb69939530afaa0a34c0b8aeed81741d74c1befa2f0e8a27e3dfdd5b64",
+            "passage_e46dcf9c333493c83c3f916adadf0515bb55b1434d7e0d1d53c8f3192998f323",
+            "passage_46c56a7d2634e4d614378c34925f71a4ce79d1a7a4d8618e06ec2f785134f043",
+            "passage_75739d0a5f7fdbe3c7306abf51f10f5111d9d42dbbdc8d3d08de31993de39d19",
+            "passage_95e01b5740d6ece218db16f74cc77c5bdeac84242446bc747c97495f38e00070"
+          ]
+        },
+        {
+          "cluster": 3,
+          "size": 5,
+          "distinct_documents": 5,
+          "largest_document_share": 0.2,
+          "passage_ids": [
+            "passage_be84db935ab38b79bb1a78cd96e01eca10d5958883f4217846dc42de511ba5f7",
+            "passage_3f158856cb5e90de2e4808b53bfb7ccc12b9439b469b7731212106ee9aa56389",
+            "passage_652d10c6dc99346bf535e4415420e0de16415b7838e1b4462cc22e7ff09aaa1b",
+            "passage_4ad997de13646d61323c6f3141a4a2ddcd97621e5c1962c47b5aff2bdee3fabe",
+            "passage_2aa3fc55d47887a42296baf98902d7f7eb02cf00372357609e63eaaec48e0f08"
+          ]
+        },
+        {
+          "cluster": 5,
+          "size": 4,
+          "distinct_documents": 4,
+          "largest_document_share": 0.25,
+          "passage_ids": [
+            "passage_5e703c6ea79a51e42de4a512c50accc74d3caf662ea8356b910fbe0bebc844c8",
+            "passage_912498afaa962aef619f4d85280b19543f3cd0040e0e17596b5213af72c87a60",
+            "passage_fc1d714136acaa9cd6ebc508aadea83a1b633d8c3f3f7a4e0bac2e9fb4589728",
+            "passage_dac1b446e3c7342323faaff0bd64731a9c5fc1885aa4cfc3f8975cd759bad584"
+          ]
+        }
+      ],
+      "semantic_quality": "not_computed_without_independent_review",
+      "interpretation": "Seed agreement and silhouette describe geometry; neither establishes coherent concerns or agreement between people."
+    }
+  },
+  "models": {
+    "tfidf": {
+      "status": "computed",
+      "fit_split": "development",
+      "parameters": {
+        "ngram_range": [
+          1,
+          2
+        ],
+        "strip_accents": "unicode",
+        "sublinear_tf": true
+      }
+    },
+    "minilm": {
+      "status": "computed",
+      "model_id": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "local_files_only": true,
+      "max_seq_length": 128,
+      "representations": {
+        "spanish": {
+          "shape": [
+            80,
+            384
+          ],
+          "truncated_inputs": 0,
+          "token_length_max": 117,
+          "ordered_passage_ids": [
+            "passage_a1eccd28270def6567e0c7680017f0dbc54ede44a4a0831c9082b75e6dfd2854",
+            "passage_0f081bf8f05c43133793c48cb645640b49a63d4369fdb705b1f8b00d5af61477",
+            "passage_0aa9221717f53105d5a3ad4756e6a32cf17f4d9dcf5a43f08b253167c7fea462",
+            "passage_e7d1d5f5759cb618861b230b6137f3bdca6f8111a08469dd6b71ca2b09b368ae",
+            "passage_1978d517c5392aee0e826b66485daeaa4daa0dc9fbd58da9ef63cabbef062381",
+            "passage_263a8eb9f9b913d71fb6475a769b1a94955c72dba2d8da6c0f4802af2e72ad24",
+            "passage_4f27eb9fcb9b940f6977559bc532bead082f109f44ab76c7ac9d8768b06589a4",
+            "passage_3243dcc9420862e9fd4153b8ebefb93e9764a526cb7badf31b77fbea9d15305e",
+            "passage_02ff81412abd1c5107bd712880ab9cec19ab706d0c1ce2ca07525f08fd485346",
+            "passage_2013c94ccc35d880b8e1dc90e15b20893b707798f715f7f4593edb27144192cc",
+            "passage_0ddcc0476a60194ef27985013124b4ad5d5b3a333608001595823c1eb9017da7",
+            "passage_c4bd843be2df9899b0a1b298e27d308dbabc4ed1f05f17c221703cee2b8c08a2",
+            "passage_44417153969bf5f9df7cf87017514e0007a66bd4a3c81a2e3bcc4fd9fe3c76c1",
+            "provisional_passage_1f7f42a271d3f9ba76b4746a175d76b2dfb7f7eccc6f7948f0394c686867e882",
+            "provisional_passage_3b1c8947499902bb0ad76c4f21b619f336f263ad3cc56f2075cfee8a86399694",
+            "passage_c082d3cf3bf20f0d36da3f22f0814a518f8afd2a39193980102a7da38f4c599e",
+            "passage_0d4612cb69939530afaa0a34c0b8aeed81741d74c1befa2f0e8a27e3dfdd5b64",
+            "passage_3d7521a4a555ed7507dc2c2d7138a235ce72cbd8751e2d3416f69a97583ea0b3",
+            "passage_ae0711f38e04b4232e9c1ca8224179b0962edf62b12a09d76e5739de850617c1",
+            "passage_7dfd9fa820208e93c7e79ec439ed91603a96c369f6b56104fac4f7ea2b2097d0",
+            "passage_a1cb10ae5a1d8a5d3f35bdbb925a2e2bf74ded042418f03f74c991864f1c5d7e",
+            "passage_e46dcf9c333493c83c3f916adadf0515bb55b1434d7e0d1d53c8f3192998f323",
+            "passage_5e703c6ea79a51e42de4a512c50accc74d3caf662ea8356b910fbe0bebc844c8",
+            "passage_266dc1c26bd86f30cc80cdc4c24fa233c5b0154b072bfa622dc8bf5cbf33fa12",
+            "passage_912498afaa962aef619f4d85280b19543f3cd0040e0e17596b5213af72c87a60",
+            "passage_a34b12af3cb72403270603a30317f3a7dcdc7dd2bb715c1b41a39d7818ab8424",
+            "passage_fc1d714136acaa9cd6ebc508aadea83a1b633d8c3f3f7a4e0bac2e9fb4589728",
+            "passage_46c56a7d2634e4d614378c34925f71a4ce79d1a7a4d8618e06ec2f785134f043",
+            "passage_808cb5d13d34fb855bd00936a0c982db430bde6af1fa89df5caae83280141a4e",
+            "passage_bc96836b4f0295b4d44941a940618ad69eca5af5e8b78823d1503c3bac916e4d",
+            "passage_4ff105cbcc79f6dba7f25dd8bd229cb053bbd662f7300c9273607cf8516aca81",
+            "passage_7ff9284d14ba4d2ca136f1f2594902e1cc6095312b3a7ae95d1e907e7f80a34e",
+            "passage_6bbf10d8f1b3c4af9b5ea7d6cfb9299287717c1b4f33df4be163e9530518350e",
+            "passage_e13dab7fdc29a637be4f646e4dd79c112964c8c0c7aaee4d01cebea35759d8c5",
+            "passage_87584817be1a70b3726cc5afa66871e7783713e458bb8de5b7c7638f3eceb40f",
+            "passage_75b356b5fdce99e03137e488d83b8de31f9a9c415b030a61ccd28cf6a79bb58f",
+            "passage_8bb970581bffd26184373d3d172bc3ea386b62b5040a5177f236cd3b755cca03",
+            "passage_9ba1fc5f9ed7ca8f8ce2e4472d6ca7e01cec2308a08ece40594d9d6d5f24aab0",
+            "passage_49788694dd9ae9b05ec84d8bea526d24202f27e20c029c361b5aa98009a62935",
+            "passage_0681969803f4e5184228898f913a6e3ca087df42a1fd6e3f0c3e1ea6fc69806f",
+            "passage_d1025598f045b4f8d4d5ee3939d0a8034fd067bba1a20ee3cccd4634d6c2d7dc",
+            "passage_75739d0a5f7fdbe3c7306abf51f10f5111d9d42dbbdc8d3d08de31993de39d19",
+            "passage_b6ac8465c280ab61405d581a4782adbaff08fb13a9e40097e546a82932a68340",
+            "passage_ac67418c177c8e51d268423ab9e6d201e4bb919252605e9ba33c8ff2e5b5e7a6",
+            "passage_56b785cc6b60ce27198c39aeed8513a957e878c0a55e64fe5d505bbb91cd45e1",
+            "passage_443d9ea59eebf9a8ab82fc1f38fc94d76962ede04453409d442f12c839a4d467",
+            "passage_a5be55ece2913d5aa0e4a8cb78cdf54f138ffe3678bea74dcaa8719d9d91e167",
+            "passage_dac1b446e3c7342323faaff0bd64731a9c5fc1885aa4cfc3f8975cd759bad584",
+            "passage_be84db935ab38b79bb1a78cd96e01eca10d5958883f4217846dc42de511ba5f7",
+            "passage_95e01b5740d6ece218db16f74cc77c5bdeac84242446bc747c97495f38e00070",
+            "passage_b97abb4384b971e94da7695dad27d03f5b828751b00ad62052fcab389cc54c1f",
+            "passage_7d8537945954f2a71b13889d9e1519fac1c0e0fcbcf27db97da4de61fb3238ee",
+            "passage_1af52ac33b03bbce05861293ffd4cf8c55f8addbf807c018f01b14f57a4f74f7",
+            "passage_315ced988c43096c7d223f03a43f282e6bdc93e9c467e3c16a4390614f2b547e",
+            "passage_5f8fa60484abc147edb1d7476655de032dd9b9e27f0a7c4881e564af330d8c4d",
+            "passage_0b558a5832f348d8f2c634bf18a1387b3e5cbbd9e7fb8d784123511962ae079d",
+            "passage_68fd733d18cc9f1d1cd920ef8ee8fb42b93e2c9f13c28cc37a50dcbcf6155562",
+            "passage_db7440bde34b3eeff475660b52c651339465182e569506b5c2f5630c4d0249bd",
+            "passage_5520d8f18d993b2b5f590a4bc98391a0a610f9189da2a017dd55091fb4eff507",
+            "passage_9ccfbf97636eb21ecd66d54ad5ad3ee296c073a28b459273ed19acd38464d474",
+            "passage_3f158856cb5e90de2e4808b53bfb7ccc12b9439b469b7731212106ee9aa56389",
+            "passage_652d10c6dc99346bf535e4415420e0de16415b7838e1b4462cc22e7ff09aaa1b",
+            "passage_16707eb5ee0101dfd6e2945a7024de278028e2193b18dfd24dad0efdcee6e4ee",
+            "passage_1a52a3b57ecf02c5db5a5b68a21a46f413ce725596870c12d39e30638202ca20",
+            "passage_bf5acc1289a0ca28dccac65098e7b03dc6c13f9e861f63bdf1a193a58340a8f5",
+            "passage_22d814eacd5f36b7a26af5402d598c1e538c2f617efd347d2de70fd25ebb0b6b",
+            "passage_405d52edc30ed77a42e08a5b902eebd5a403bc47505ba582ea1115ce2b615b04",
+            "passage_77b3e7584ac362e539445debf73fb3b5f002b756efe9b6264ce3e0047ea73846",
+            "passage_4ad997de13646d61323c6f3141a4a2ddcd97621e5c1962c47b5aff2bdee3fabe",
+            "passage_230693b9990d447f7bd3b3e83fbba12f05c3e522a867d63d757140abbc35b84b",
+            "passage_2aa3fc55d47887a42296baf98902d7f7eb02cf00372357609e63eaaec48e0f08",
+            "passage_1df638c1d9e3c01762f366f33e78495ffcee24911527fcbbf6ae8667f3da503e",
+            "passage_dcb9fb237d23cbb11ea33d9d78e5ca338710e5a3ec044965995d0a2e3c1b78ba",
+            "passage_38c90f6498418e2c8977e8a970b64b9a3121eff24583158774f5db75858957e2",
+            "passage_a328db6c1786a6673e845cbe95df3cd864b0fa6e9a6f46eb9c8ce3c2ff789fa3",
+            "passage_abf59894729d6c7c0301772778af33de0784125a1f9055a00b2ae89bd29a9c11",
+            "passage_4dfc4eb45888c140e770e016285ae55fe2eb981ffe08c83e160e48dc409cb8b1",
+            "passage_cec0fcae57523f2c3709fe5c2ee374f81a8aa741cb1e34e5db425f11157a8b07",
+            "passage_c121bb383c5ac85d80f7d369c2df9de0e24a1de1fb67d676ddbdab88923cbb9a",
+            "passage_d257784ab6b7a3cacd7b7f26bd7867921e03b9e0b5aeb6a357726b328ca08067"
+          ],
+          "vectors_sha256": "4a1bb359818ebef9bebd13b9522568edfc18ab0e47ea3d0d45d1eacbda767aa3"
+        },
+        "spanish_gloss": {
+          "shape": [
+            80,
+            384
+          ],
+          "truncated_inputs": 3,
+          "token_length_max": 191,
+          "ordered_passage_ids": [
+            "passage_a1eccd28270def6567e0c7680017f0dbc54ede44a4a0831c9082b75e6dfd2854",
+            "passage_0f081bf8f05c43133793c48cb645640b49a63d4369fdb705b1f8b00d5af61477",
+            "passage_0aa9221717f53105d5a3ad4756e6a32cf17f4d9dcf5a43f08b253167c7fea462",
+            "passage_e7d1d5f5759cb618861b230b6137f3bdca6f8111a08469dd6b71ca2b09b368ae",
+            "passage_1978d517c5392aee0e826b66485daeaa4daa0dc9fbd58da9ef63cabbef062381",
+            "passage_263a8eb9f9b913d71fb6475a769b1a94955c72dba2d8da6c0f4802af2e72ad24",
+            "passage_4f27eb9fcb9b940f6977559bc532bead082f109f44ab76c7ac9d8768b06589a4",
+            "passage_3243dcc9420862e9fd4153b8ebefb93e9764a526cb7badf31b77fbea9d15305e",
+            "passage_02ff81412abd1c5107bd712880ab9cec19ab706d0c1ce2ca07525f08fd485346",
+            "passage_2013c94ccc35d880b8e1dc90e15b20893b707798f715f7f4593edb27144192cc",
+            "passage_0ddcc0476a60194ef27985013124b4ad5d5b3a333608001595823c1eb9017da7",
+            "passage_c4bd843be2df9899b0a1b298e27d308dbabc4ed1f05f17c221703cee2b8c08a2",
+            "passage_44417153969bf5f9df7cf87017514e0007a66bd4a3c81a2e3bcc4fd9fe3c76c1",
+            "provisional_passage_1f7f42a271d3f9ba76b4746a175d76b2dfb7f7eccc6f7948f0394c686867e882",
+            "provisional_passage_3b1c8947499902bb0ad76c4f21b619f336f263ad3cc56f2075cfee8a86399694",
+            "passage_c082d3cf3bf20f0d36da3f22f0814a518f8afd2a39193980102a7da38f4c599e",
+            "passage_0d4612cb69939530afaa0a34c0b8aeed81741d74c1befa2f0e8a27e3dfdd5b64",
+            "passage_3d7521a4a555ed7507dc2c2d7138a235ce72cbd8751e2d3416f69a97583ea0b3",
+            "passage_ae0711f38e04b4232e9c1ca8224179b0962edf62b12a09d76e5739de850617c1",
+            "passage_7dfd9fa820208e93c7e79ec439ed91603a96c369f6b56104fac4f7ea2b2097d0",
+            "passage_a1cb10ae5a1d8a5d3f35bdbb925a2e2bf74ded042418f03f74c991864f1c5d7e",
+            "passage_e46dcf9c333493c83c3f916adadf0515bb55b1434d7e0d1d53c8f3192998f323",
+            "passage_5e703c6ea79a51e42de4a512c50accc74d3caf662ea8356b910fbe0bebc844c8",
+            "passage_266dc1c26bd86f30cc80cdc4c24fa233c5b0154b072bfa622dc8bf5cbf33fa12",
+            "passage_912498afaa962aef619f4d85280b19543f3cd0040e0e17596b5213af72c87a60",
+            "passage_a34b12af3cb72403270603a30317f3a7dcdc7dd2bb715c1b41a39d7818ab8424",
+            "passage_fc1d714136acaa9cd6ebc508aadea83a1b633d8c3f3f7a4e0bac2e9fb4589728",
+            "passage_46c56a7d2634e4d614378c34925f71a4ce79d1a7a4d8618e06ec2f785134f043",
+            "passage_808cb5d13d34fb855bd00936a0c982db430bde6af1fa89df5caae83280141a4e",
+            "passage_bc96836b4f0295b4d44941a940618ad69eca5af5e8b78823d1503c3bac916e4d",
+            "passage_4ff105cbcc79f6dba7f25dd8bd229cb053bbd662f7300c9273607cf8516aca81",
+            "passage_7ff9284d14ba4d2ca136f1f2594902e1cc6095312b3a7ae95d1e907e7f80a34e",
+            "passage_6bbf10d8f1b3c4af9b5ea7d6cfb9299287717c1b4f33df4be163e9530518350e",
+            "passage_e13dab7fdc29a637be4f646e4dd79c112964c8c0c7aaee4d01cebea35759d8c5",
+            "passage_87584817be1a70b3726cc5afa66871e7783713e458bb8de5b7c7638f3eceb40f",
+            "passage_75b356b5fdce99e03137e488d83b8de31f9a9c415b030a61ccd28cf6a79bb58f",
+            "passage_8bb970581bffd26184373d3d172bc3ea386b62b5040a5177f236cd3b755cca03",
+            "passage_9ba1fc5f9ed7ca8f8ce2e4472d6ca7e01cec2308a08ece40594d9d6d5f24aab0",
+            "passage_49788694dd9ae9b05ec84d8bea526d24202f27e20c029c361b5aa98009a62935",
+            "passage_0681969803f4e5184228898f913a6e3ca087df42a1fd6e3f0c3e1ea6fc69806f",
+            "passage_d1025598f045b4f8d4d5ee3939d0a8034fd067bba1a20ee3cccd4634d6c2d7dc",
+            "passage_75739d0a5f7fdbe3c7306abf51f10f5111d9d42dbbdc8d3d08de31993de39d19",
+            "passage_b6ac8465c280ab61405d581a4782adbaff08fb13a9e40097e546a82932a68340",
+            "passage_ac67418c177c8e51d268423ab9e6d201e4bb919252605e9ba33c8ff2e5b5e7a6",
+            "passage_56b785cc6b60ce27198c39aeed8513a957e878c0a55e64fe5d505bbb91cd45e1",
+            "passage_443d9ea59eebf9a8ab82fc1f38fc94d76962ede04453409d442f12c839a4d467",
+            "passage_a5be55ece2913d5aa0e4a8cb78cdf54f138ffe3678bea74dcaa8719d9d91e167",
+            "passage_dac1b446e3c7342323faaff0bd64731a9c5fc1885aa4cfc3f8975cd759bad584",
+            "passage_be84db935ab38b79bb1a78cd96e01eca10d5958883f4217846dc42de511ba5f7",
+            "passage_95e01b5740d6ece218db16f74cc77c5bdeac84242446bc747c97495f38e00070",
+            "passage_b97abb4384b971e94da7695dad27d03f5b828751b00ad62052fcab389cc54c1f",
+            "passage_7d8537945954f2a71b13889d9e1519fac1c0e0fcbcf27db97da4de61fb3238ee",
+            "passage_1af52ac33b03bbce05861293ffd4cf8c55f8addbf807c018f01b14f57a4f74f7",
+            "passage_315ced988c43096c7d223f03a43f282e6bdc93e9c467e3c16a4390614f2b547e",
+            "passage_5f8fa60484abc147edb1d7476655de032dd9b9e27f0a7c4881e564af330d8c4d",
+            "passage_0b558a5832f348d8f2c634bf18a1387b3e5cbbd9e7fb8d784123511962ae079d",
+            "passage_68fd733d18cc9f1d1cd920ef8ee8fb42b93e2c9f13c28cc37a50dcbcf6155562",
+            "passage_db7440bde34b3eeff475660b52c651339465182e569506b5c2f5630c4d0249bd",
+            "passage_5520d8f18d993b2b5f590a4bc98391a0a610f9189da2a017dd55091fb4eff507",
+            "passage_9ccfbf97636eb21ecd66d54ad5ad3ee296c073a28b459273ed19acd38464d474",
+            "passage_3f158856cb5e90de2e4808b53bfb7ccc12b9439b469b7731212106ee9aa56389",
+            "passage_652d10c6dc99346bf535e4415420e0de16415b7838e1b4462cc22e7ff09aaa1b",
+            "passage_16707eb5ee0101dfd6e2945a7024de278028e2193b18dfd24dad0efdcee6e4ee",
+            "passage_1a52a3b57ecf02c5db5a5b68a21a46f413ce725596870c12d39e30638202ca20",
+            "passage_bf5acc1289a0ca28dccac65098e7b03dc6c13f9e861f63bdf1a193a58340a8f5",
+            "passage_22d814eacd5f36b7a26af5402d598c1e538c2f617efd347d2de70fd25ebb0b6b",
+            "passage_405d52edc30ed77a42e08a5b902eebd5a403bc47505ba582ea1115ce2b615b04",
+            "passage_77b3e7584ac362e539445debf73fb3b5f002b756efe9b6264ce3e0047ea73846",
+            "passage_4ad997de13646d61323c6f3141a4a2ddcd97621e5c1962c47b5aff2bdee3fabe",
+            "passage_230693b9990d447f7bd3b3e83fbba12f05c3e522a867d63d757140abbc35b84b",
+            "passage_2aa3fc55d47887a42296baf98902d7f7eb02cf00372357609e63eaaec48e0f08",
+            "passage_1df638c1d9e3c01762f366f33e78495ffcee24911527fcbbf6ae8667f3da503e",
+            "passage_dcb9fb237d23cbb11ea33d9d78e5ca338710e5a3ec044965995d0a2e3c1b78ba",
+            "passage_38c90f6498418e2c8977e8a970b64b9a3121eff24583158774f5db75858957e2",
+            "passage_a328db6c1786a6673e845cbe95df3cd864b0fa6e9a6f46eb9c8ce3c2ff789fa3",
+            "passage_abf59894729d6c7c0301772778af33de0784125a1f9055a00b2ae89bd29a9c11",
+            "passage_4dfc4eb45888c140e770e016285ae55fe2eb981ffe08c83e160e48dc409cb8b1",
+            "passage_cec0fcae57523f2c3709fe5c2ee374f81a8aa741cb1e34e5db425f11157a8b07",
+            "passage_c121bb383c5ac85d80f7d369c2df9de0e24a1de1fb67d676ddbdab88923cbb9a",
+            "passage_d257784ab6b7a3cacd7b7f26bd7867921e03b9e0b5aeb6a357726b328ca08067"
+          ],
+          "vectors_sha256": "b78a044e3fab36bfa208b399c30c6d7e47e259986dd23462e8250d0b55c3a59b"
+        }
+      },
+      "config_commit_hash": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42"
+    },
+    "e5": {
+      "status": "not_run_optional_model",
+      "model_id": "intfloat/multilingual-e5-base",
+      "reason": "Not requested; no weights downloaded."
+    },
+    "bge_m3": {
+      "status": "not_run_optional_model",
+      "model_id": "BAAI/bge-m3",
+      "reason": "Not requested; no weights downloaded."
+    }
+  },
+  "runtime_versions": {
+    "numpy": "2.0.2",
+    "scikit-learn": "1.7.2",
+    "sentence-transformers": "5.6.0",
+    "torch": "2.9.1"
+  }
+}

@@ -1,0 +1,43 @@
+.stMainBlockContainer {padding-top: 3.8rem; max-width: 1480px; padding-bottom:3rem}
+.w4p {font: 17px Arial,sans-serif; margin:0 0 .35rem}
+.stMain h1,.stMain h2,.stMain h3 {font-family:Arial,sans-serif;letter-spacing:-.025em;font-weight:500}
+.stMain h1 {font-size:clamp(2rem,3.2vw,3rem);padding:0 0 .6rem}
+.stMain h3 {font-size:1.3rem;padding:.45rem 0 0}
+.stMain [data-testid="stCaptionContainer"] p, .stMain [data-testid="stCaptionContainer"] {color:#495357!important;font-size:.92rem}
+.stMain button[kind=primary], .stMain button[kind=secondary], .stMain button[kind=primaryFormSubmit] {border-radius:30px;padding:.4rem 1.15rem}
+.stMain button[kind=tertiary] {padding:0; min-height:1.6rem; text-align:left}
+.stMain button[kind=tertiary]:hover {text-decoration:underline}
+.stMain [class*="st-key-launch_"] button:before {content:""; width:13px;height:13px;background:#e56a80;border-radius:100%; margin-right:.55rem; flex-shrink:0}
+.stMain .st-key-launch_Tourism button:before {border-radius:0;background:#527681}
+.stMain [class*="st-key-launch_Bayesian"] button:before {background:#4080bb}
+.stMain [data-testid="stButtonGroup"] button {border:0!important;border-radius:0!important;background:white!important;color:#111!important}
+.stMain [data-testid="stButtonGroup"] button[aria-checked=true],.stMain [data-testid="stButtonGroup"] button[kind*="Active"] {box-shadow:inset 0 -2px black;font-weight:bold}
+@media(max-width:700px){.w4p{font-size:15px}}
+
+.stMain h2 {font-size:1.65rem;line-height:1.24}
+.stMain .st-key-study_view {border-bottom:1px solid #ccd6d9;padding-bottom:2px}
+.stMain .st-key-study_view button p {font-size:1.05rem;font-weight:500}
+.stMain .st-key-study_view button[aria-checked=true] p {font-weight:650}
+.stMain [class*="st-key-section_"] button p {font-size:.98rem;color:#385863}
+.stMain [class*="st-key-section_"] button[aria-checked=true] {box-shadow:inset 0 -2px #387f78}
+.stMain [data-testid="stButtonGroup"] button:hover {background:#f0f6f6!important}
+.stMain [data-testid="stMetricValue"] {font-size:1.75rem}
+.stMain [data-testid="stCaptionContainer"] *, .stMain [data-testid="stCaptionContainer"] {color:#465560!important;opacity:1}
+.stMain [data-testid="stWidgetLabel"] p {font-size:.98rem}
+.stMain [data-testid="stText"] {font:inherit;line-height:1.5}
+@media (max-width: 900px) {
+ .stMainBlockContainer {padding-inline:1.15rem}
+ .stMain [data-testid="stButtonGroup"] button {padding-inline:.5rem}
+ .stMain .st-key-study_view button p {font-size:.95rem}
+}
+
+.stMain .st-key-study_view button:last-child {margin-left:.9rem}
+.stMain .st-key-study_view button:last-child p {font-size:.92rem;color:#546469}
+.stMain [class*="st-key-library_"] button {border-color:#527681;color:#254e59}
+.stMain [class*="st-key-recent_"] button {color:#265f88}
+.stMain [class*="st-key-recent_"] button p {text-align:left}
+
+.stMain .st-key-pv_case ~ div [data-testid="stDivider"] hr,
+.stMain [data-testid="stVerticalBlock"]:has(.st-key-pv_case) [data-testid="stDivider"] hr {margin-block:.35rem}
+.stMain [data-testid="stHorizontalBlock"]:has([class*="st-key-library_"]) [data-testid="stVerticalBlock"] {gap:.35rem}
+

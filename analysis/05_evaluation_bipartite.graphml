@@ -1,0 +1,651 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d13" for="edge" attr.name="evidence_type" attr.type="string"/>
+<key id="d12" for="edge" attr.name="role" attr.type="string"/>
+<key id="d11" for="edge" attr.name="edge_type" attr.type="string"/>
+<key id="d10" for="node" attr.name="is_inferred" attr.type="string"/>
+<key id="d9" for="node" attr.name="is_observed" attr.type="string"/>
+<key id="d8" for="node" attr.name="native_id" attr.type="string"/>
+<key id="d7" for="node" attr.name="degree" attr.type="double"/>
+<key id="d6" for="node" attr.name="view" attr.type="string"/>
+<key id="d5" for="node" attr.name="source_record_id" attr.type="string"/>
+<key id="d4" for="node" attr.name="source_endpoint" attr.type="string"/>
+<key id="d3" for="node" attr.name="hyperedge_type" attr.type="string"/>
+<key id="d2" for="node" attr.name="node_kind" attr.type="string"/>
+<key id="d1" for="node" attr.name="node_type" attr.type="string"/>
+<key id="d0" for="node" attr.name="label" attr.type="string"/>
+<graph edgedefault="undirected"><node id="hyperedge:evaluation-kpis:145">
+  <data key="d0">evaluation-kpis 145</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">145</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="kpi_period:145">
+  <data key="d1">kpi_period</data>
+  <data key="d0">Medición KPIS I trimestre 2025</data>
+  <data key="d8">145</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="network:52">
+  <data key="d1">network</data>
+  <data key="d0">Codespa Colombia 2023</data>
+  <data key="d8">52</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:146">
+  <data key="d0">evaluation-kpis 146</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">146</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="kpi_period:146">
+  <data key="d1">kpi_period</data>
+  <data key="d0">Medición KPIS III trimestre 2025</data>
+  <data key="d8">146</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:148">
+  <data key="d0">evaluation-kpis 148</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">148</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="kpi_period:148">
+  <data key="d1">kpi_period</data>
+  <data key="d0">KPI's W4P Red Interactuar trim 1-2025</data>
+  <data key="d8">148</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="network:63">
+  <data key="d1">network</data>
+  <data key="d0">Interactuar 2023</data>
+  <data key="d8">63</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="prototype:258">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Laboratorio Impulsando Oportunidades</data>
+  <data key="d8">258</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:149">
+  <data key="d0">evaluation-kpis 149</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">149</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="kpi_period:149">
+  <data key="d1">kpi_period</data>
+  <data key="d0">kpi's w4p Red Interactuar trim 2-2025</data>
+  <data key="d8">149</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:150">
+  <data key="d0">evaluation-kpis 150</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">150</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">4.0</data>
+</node>
+<node id="kpi_period:150">
+  <data key="d1">kpi_period</data>
+  <data key="d0">Trimestre III 2025-kpi's W4P Red Interactuar</data>
+  <data key="d8">150</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="prototype:260">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Red Colaborativa de Turismo</data>
+  <data key="d8">260</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="prototype:259">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Escuela Agroempresarial Sostenible</data>
+  <data key="d8">259</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:151">
+  <data key="d0">evaluation-kpis 151</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">151</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="kpi_period:151">
+  <data key="d1">kpi_period</data>
+  <data key="d0">KPIs W4P Red Codespa trim 4   12 - 2025</data>
+  <data key="d8">151</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:152">
+  <data key="d0">evaluation-kpis 152</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">152</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="kpi_period:152">
+  <data key="d1">kpi_period</data>
+  <data key="d0">Trimestre IV 2025 -KPI's W4P Red Interactuar</data>
+  <data key="d8">152</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:165">
+  <data key="d0">evaluation-kpis 165</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">165</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="kpi_period:165">
+  <data key="d1">kpi_period</data>
+  <data key="d0">KPIS W4P RED CONVIVENTIA Q1-2026</data>
+  <data key="d8">165</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="network:94">
+  <data key="d1">network</data>
+  <data key="d0">Conviventia 2025</data>
+  <data key="d8">94</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:168">
+  <data key="d0">evaluation-kpis 168</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">168</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="kpi_period:168">
+  <data key="d1">kpi_period</data>
+  <data key="d0">KPIS W4P Red Uniban Fundación Q1 - 2026</data>
+  <data key="d8">168</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="network:95">
+  <data key="d1">network</data>
+  <data key="d0">Uniban 2025</data>
+  <data key="d8">95</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">3.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:169">
+  <data key="d0">evaluation-kpis 169</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">169</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="kpi_period:169">
+  <data key="d1">kpi_period</data>
+  <data key="d0">KPIs RED CODESPA Q1 -2026</data>
+  <data key="d8">169</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="network:96">
+  <data key="d1">network</data>
+  <data key="d0">Codespa Colombia 2025</data>
+  <data key="d8">96</data>
+  <data key="d4">networks</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:178">
+  <data key="d0">evaluation-kpis 178</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">178</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="kpi_period:178">
+  <data key="d1">kpi_period</data>
+  <data key="d0">KPIs RED CODESPA T2 -2026</data>
+  <data key="d8">178</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:181">
+  <data key="d0">evaluation-kpis 181</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">181</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="kpi_period:181">
+  <data key="d1">kpi_period</data>
+  <data key="d0">KPIS W4P Red Uniban Fundación Q2 - 2026</data>
+  <data key="d8">181</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:183">
+  <data key="d0">evaluation-kpis 183</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">183</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="kpi_period:183">
+  <data key="d1">kpi_period</data>
+  <data key="d0">KPIS W4P RED CONVIVENTIA Q2 - 2026</data>
+  <data key="d8">183</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:199">
+  <data key="d0">evaluation-kpis 199</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">199</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">2.0</data>
+</node>
+<node id="kpi_period:199">
+  <data key="d1">kpi_period</data>
+  <data key="d0">KPIS W4P Red Uniban Fundacion Q3 - 2026</data>
+  <data key="d8">199</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="hyperedge:evaluation-kpis:91">
+  <data key="d0">evaluation-kpis 91</data>
+  <data key="d1">hyperedge</data>
+  <data key="d2">hyperedge</data>
+  <data key="d3">evaluation-kpis</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d5">91</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">8.0</data>
+</node>
+<node id="kpi_period:91">
+  <data key="d1">kpi_period</data>
+  <data key="d0">Medición KPIS II trimestre 2025</data>
+  <data key="d8">91</data>
+  <data key="d4">evaluation-kpis</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="prototype:254">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Promotoría Técnica Veredal</data>
+  <data key="d8">254</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="prototype:251">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Rutas y Senderos Turísticos</data>
+  <data key="d8">251</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="prototype:252">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Sabores que conectan</data>
+  <data key="d8">252</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="prototype:253">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Sistema de Abastecimiento y Distribución de Insumos</data>
+  <data key="d8">253</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="prototype:250">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Vitrina Turística</data>
+  <data key="d8">250</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<node id="prototype:255">
+  <data key="d1">prototype</data>
+  <data key="d0">Prototipo Inversión inteligente</data>
+  <data key="d8">255</data>
+  <data key="d4">prototypes</data>
+  <data key="d9">True</data>
+  <data key="d10">False</data>
+  <data key="d6">05_evaluation</data>
+  <data key="d7">1.0</data>
+</node>
+<edge source="hyperedge:evaluation-kpis:145" target="kpi_period:145">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:145" target="network:52">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:evaluation-kpis:146">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:evaluation-kpis:151">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:52" target="hyperedge:evaluation-kpis:91">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:146" target="kpi_period:146">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:148" target="kpi_period:148">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:148" target="network:63">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:148" target="prototype:258">
+  <data key="d11">incidence</data>
+  <data key="d12">prototype</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:evaluation-kpis:149">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:evaluation-kpis:150">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:63" target="hyperedge:evaluation-kpis:152">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:149" target="kpi_period:149">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:150" target="kpi_period:150">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:150" target="prototype:260">
+  <data key="d11">incidence</data>
+  <data key="d12">prototype</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:150" target="prototype:259">
+  <data key="d11">incidence</data>
+  <data key="d12">prototype</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:151" target="kpi_period:151">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:152" target="kpi_period:152">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:165" target="kpi_period:165">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:165" target="network:94">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:94" target="hyperedge:evaluation-kpis:183">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:168" target="kpi_period:168">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:168" target="network:95">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:95" target="hyperedge:evaluation-kpis:181">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:95" target="hyperedge:evaluation-kpis:199">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:169" target="kpi_period:169">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:169" target="network:96">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="network:96" target="hyperedge:evaluation-kpis:178">
+  <data key="d11">incidence</data>
+  <data key="d12">network</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:178" target="kpi_period:178">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:181" target="kpi_period:181">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:183" target="kpi_period:183">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:199" target="kpi_period:199">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:91" target="kpi_period:91">
+  <data key="d11">incidence</data>
+  <data key="d12">subject</data>
+  <data key="d13">direct_api_record</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:91" target="prototype:254">
+  <data key="d11">incidence</data>
+  <data key="d12">prototype</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:91" target="prototype:251">
+  <data key="d11">incidence</data>
+  <data key="d12">prototype</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:91" target="prototype:252">
+  <data key="d11">incidence</data>
+  <data key="d12">prototype</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:91" target="prototype:253">
+  <data key="d11">incidence</data>
+  <data key="d12">prototype</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:91" target="prototype:250">
+  <data key="d11">incidence</data>
+  <data key="d12">prototype</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+<edge source="hyperedge:evaluation-kpis:91" target="prototype:255">
+  <data key="d11">incidence</data>
+  <data key="d12">prototype</data>
+  <data key="d13">direct_api_relation</data>
+</edge>
+</graph></graphml>

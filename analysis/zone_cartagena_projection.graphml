@@ -1,0 +1,1558 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d10" for="edge" attr.name="is_inferred" attr.type="string"/>
+<key id="d9" for="edge" attr.name="is_observed" attr.type="string"/>
+<key id="d8" for="edge" attr.name="hyperedge_type" attr.type="string"/>
+<key id="d7" for="edge" attr.name="edge_type" attr.type="string"/>
+<key id="d6" for="node" attr.name="zone_view" attr.type="string"/>
+<key id="d5" for="node" attr.name="is_inferred" attr.type="string"/>
+<key id="d4" for="node" attr.name="is_observed" attr.type="string"/>
+<key id="d3" for="node" attr.name="source_endpoint" attr.type="string"/>
+<key id="d2" for="node" attr.name="native_id" attr.type="string"/>
+<key id="d1" for="node" attr.name="label" attr.type="string"/>
+<key id="d0" for="node" attr.name="node_type" attr.type="string"/>
+<graph edgedefault="undirected"><node id="network:94">
+  <data key="d0">network</data>
+  <data key="d1">Conviventia 2025</data>
+  <data key="d2">94</data>
+  <data key="d3">networks</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="zone:47">
+  <data key="d0">zone</data>
+  <data key="d1">Cartagena</data>
+  <data key="d2">47</data>
+  <data key="d3">zones</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="w4p_entity:256">
+  <data key="d0">w4p_entity</data>
+  <data key="d1">Conviventia</data>
+  <data key="d2">256</data>
+  <data key="d3">leader_entity</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="w4p_entity:258">
+  <data key="d0">w4p_entity</data>
+  <data key="d1">Corporación Universitaria Minuto de Dios - UNIMINUTO</data>
+  <data key="d2">258</data>
+  <data key="d3">w4p_entities</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="w4p_entity:175">
+  <data key="d0">w4p_entity</data>
+  <data key="d1">Codespa Colombia</data>
+  <data key="d2">175</data>
+  <data key="d3">leader_entity</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="newsletter:41">
+  <data key="d0">newsletter</data>
+  <data key="d1">Boletín externo No. 2 Llega a Cartagena Work4Progress: una alianza internacional para transformar la vida de mujeres y jóvenes emprendedores</data>
+  <data key="d2">41</data>
+  <data key="d3">newsletters</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="listening_session:175">
+  <data key="d0">listening_session</data>
+  <data key="d1">Informe consolidado Fase Escucha W4P Cartagena</data>
+  <data key="d2">175</data>
+  <data key="d3">session-listenings</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:51">
+  <data key="d0">topic</data>
+  <data key="d1">Commercialization</data>
+  <data key="d2">51</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:49">
+  <data key="d0">topic</data>
+  <data key="d1">Circular economy</data>
+  <data key="d2">49</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:70">
+  <data key="d0">topic</data>
+  <data key="d1">Tourism</data>
+  <data key="d2">70</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:48">
+  <data key="d0">topic</data>
+  <data key="d1">Business services</data>
+  <data key="d2">48</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:50">
+  <data key="d0">topic</data>
+  <data key="d1">Collective entrepreneurship (women's groups)</data>
+  <data key="d2">50</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:53">
+  <data key="d0">topic</data>
+  <data key="d1">Diversity, Equity and Inclusion</data>
+  <data key="d2">53</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:54">
+  <data key="d0">topic</data>
+  <data key="d1">Education</data>
+  <data key="d2">54</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:56">
+  <data key="d0">topic</data>
+  <data key="d1">Financial</data>
+  <data key="d2">56</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:59">
+  <data key="d0">topic</data>
+  <data key="d1">Gender equality and inclusion</data>
+  <data key="d2">59</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:61">
+  <data key="d0">topic</data>
+  <data key="d1">Innovation and new technologies</data>
+  <data key="d2">61</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:62">
+  <data key="d0">topic</data>
+  <data key="d1">Job placement</data>
+  <data key="d2">62</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:52">
+  <data key="d0">topic</data>
+  <data key="d1">Crafts</data>
+  <data key="d2">52</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:58">
+  <data key="d0">topic</data>
+  <data key="d1">Food products processing</data>
+  <data key="d2">58</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:68">
+  <data key="d0">topic</data>
+  <data key="d1">Services</data>
+  <data key="d2">68</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:69">
+  <data key="d0">topic</data>
+  <data key="d1">Textile sector</data>
+  <data key="d2">69</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:71">
+  <data key="d0">topic</data>
+  <data key="d1">Training</data>
+  <data key="d2">71</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:72">
+  <data key="d0">topic</data>
+  <data key="d1">Transversal activities</data>
+  <data key="d2">72</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<node id="topic:74">
+  <data key="d0">topic</data>
+  <data key="d1">Youth inclusion</data>
+  <data key="d2">74</data>
+  <data key="d3">topics</data>
+  <data key="d4">True</data>
+  <data key="d5">False</data>
+  <data key="d6">zone:47</data>
+</node>
+<edge source="network:94" target="zone:47">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="w4p_entity:256">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">networks</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="w4p_entity:258">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">networks</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="w4p_entity:175">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">networks</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="listening_session:175">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:51">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:49">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:70">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:48">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:50">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:53">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:54">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:56">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:59">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:61">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="network:94" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="w4p_entity:256">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">networks</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="w4p_entity:258">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">networks</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="w4p_entity:175">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">networks</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="newsletter:41">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">newsletters</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="listening_session:175">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:51">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:49">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:70">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:48">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:50">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:53">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:54">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:56">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:59">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:61">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="zone:47" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="w4p_entity:256" target="w4p_entity:258">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">networks</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="w4p_entity:256" target="w4p_entity:175">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">networks</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="w4p_entity:258" target="w4p_entity:175">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">networks</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:51">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:49">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:70">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:48">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:50">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:53">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:54">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:56">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:59">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:61">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="listening_session:175" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:49">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:70">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:48">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:50">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:53">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:54">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:56">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:59">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:61">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:51" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:70">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:48">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:50">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:53">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:54">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:56">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:59">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:61">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:49" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:48">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:50">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:53">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:54">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:56">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:59">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:61">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:70" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:50">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:53">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:54">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:56">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:59">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:61">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:48" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:53">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:54">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:56">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:59">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:61">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:50" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:53" target="topic:54">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:53" target="topic:56">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:53" target="topic:59">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:53" target="topic:61">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:53" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:53" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:53" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:53" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:53" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:53" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:53" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:53" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:54" target="topic:56">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:54" target="topic:59">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:54" target="topic:61">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:54" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:54" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:54" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:54" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:54" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:54" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:54" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:54" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:56" target="topic:59">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:56" target="topic:61">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:56" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:56" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:56" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:56" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:56" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:56" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:56" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:56" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:59" target="topic:61">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:59" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:59" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:59" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:59" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:59" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:59" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:59" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:59" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:61" target="topic:62">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:61" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:61" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:61" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:61" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:61" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:61" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:61" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:62" target="topic:52">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:62" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:62" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:62" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:62" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:62" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:62" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:52" target="topic:58">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:52" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:52" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:52" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:52" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:52" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:58" target="topic:68">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:58" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:58" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:58" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:58" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:68" target="topic:69">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:68" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:68" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:68" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:69" target="topic:71">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:69" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:69" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:71" target="topic:72">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:71" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+<edge source="topic:72" target="topic:74">
+  <data key="d7">zone_record_projection</data>
+  <data key="d8">session-listenings</data>
+  <data key="d9">False</data>
+  <data key="d10">True</data>
+</edge>
+</graph></graphml>

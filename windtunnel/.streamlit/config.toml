@@ -1,0 +1,78 @@
+# ── The Operator's Notebook ──────────────────────────────────────────────────
+# Theme method: custom font faces + colors in config.toml
+# (Braglia, "The Streamlit Theming Method That Changes Everything", 2025).
+# Space Grotesk (body/headers) + Space Mono (code), warm earthy palette.
+#
+# Fonts are referenced by CDN URL on purpose: `[server] enableStaticServing`
+# does NOT serve ./static in Streamlit 1.58.0 (verified 2026-10-21 — a probe
+# file at /static/_probe.txt returned the app's index.html instead of the
+# bytes). Offline, the browser falls back to system fonts; nothing breaks.
+
+[server]
+headless = true
+# enableStaticServing is OFF: it does not serve ./static in Streamlit 1.58.0
+# (verified 2026-10-21 — a probe at /static/_probe.txt returned the app's
+# index.html, not the bytes). Fonts below use CDN URLs instead.
+
+# ── Font faces ───────────────────────────────────────────────────────────────
+[[theme.fontFaces]]
+family = "SpaceGrotesk"
+url = "https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk/files/space-grotesk-latin-400-normal.woff2"
+weight = 400
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SpaceGroteskHeader"
+url = "https://cdn.jsdelivr.net/npm/@fontsource/space-grotesk/files/space-grotesk-latin-600-normal.woff2"
+weight = 600
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SpaceMono"
+url = "https://cdn.jsdelivr.net/npm/@fontsource/space-mono/files/space-mono-latin-400-normal.woff2"
+weight = 400
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SpaceMono"
+url = "https://cdn.jsdelivr.net/npm/@fontsource/space-mono/files/space-mono-latin-700-normal.woff2"
+weight = 700
+style = "normal"
+
+[[theme.fontFaces]]
+family = "SpaceMono"
+url = "https://cdn.jsdelivr.net/npm/@fontsource/space-mono/files/space-mono-latin-400-italic.woff2"
+weight = 400
+style = "italic"
+
+[[theme.fontFaces]]
+family = "SpaceMono"
+url = "https://cdn.jsdelivr.net/npm/@fontsource/space-mono/files/space-mono-latin-700-italic.woff2"
+weight = 700
+style = "italic"
+
+# ── Palette: warm, professional, easy on the eyes ────────────────────────────
+[theme]
+primaryColor = "#bb5a38"            # terracotta accent
+backgroundColor = "#f4f3ed"         # soft cream — the notebook page
+secondaryBackgroundColor = "#ecebe3"  # cards and sections
+textColor = "#3d3a2a"               # dark brown, not harsh black
+linkColor = "#bb5a38"               # links wear the accent
+borderColor = "#d3d2ca"             # gentle definition
+showWidgetBorder = true
+showSidebarBorder = true
+baseRadius = "0.6rem"
+font = "SpaceGrotesk"
+headingFont = "SpaceGroteskHeader"
+codeFont = "SpaceMono"
+codeBackgroundColor = "#ecebe4"
+
+# Earthy chart palette so figures sit on the cream page instead of fighting it
+chartCategoricalColors = [
+    "#bb5a38", "#8a7a4f", "#4e6e58", "#6b5b95", "#c08a2e", "#7a5c3e", "#3d5a6c",
+]
+
+[theme.sidebar]
+backgroundColor = "#e8e7dd"
+secondaryBackgroundColor = "#ecebe3"
+codeBackgroundColor = "#e3e2d8"

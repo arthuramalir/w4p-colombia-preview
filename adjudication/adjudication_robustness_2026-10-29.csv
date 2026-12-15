@@ -1,0 +1,61 @@
+candidate_id,role,bears_on,gloss_en,arthur,Mikel Alvarez,Beñat,unanimous,touches_live_skeleton
+cand_001,candidate,candidate:finance_governance_capacity,access to credit without basic financial management skills can worsen producers situation,accept,accept,accept,True,True
+cand_003,supports,L2,low associativity and institutional distrust keep businesses isolated,accept,accept,accept,True,True
+cand_005,supports,M_trust_presence,changes in productive practices are more effective when knowledge is passed on by someone who knows the territory and relates directly to farming families,accept,accept,accept,True,True
+cand_008,supports,L2,"trust enables knowledge sharing, collective processes, risk taking and innovation",accept,accept,accept,True,True
+cand_009,candidate,candidate:care_burden_participation,transport and care costs mean many jobs do not ensure economic sustainability,accept,accept,accept,True,True
+cand_010,candidate,candidate:community_validation_legitimacy,the community endorsement legitimates and reinforces the results as a baseline for future interventions,accept,accept,accept,True,True
+cand_011,qualifies,candidate:gender_constraints_participation,women's leadership is identified as essential for heritage preservation and responsible tourism,accept,accept,accept,True,True
+cand_014,candidate,candidate:care_burden_participation,care burden leads to greater male participation in training activities,accept,accept,defer,False,True
+cand_017,supports,L2,"ASITAPUR's revolving fund worked because of group cohesion, joint work and changes in responsibility and leadership",accept,defer,accept,False,True
+cand_027,candidate,candidate:key_person_capacity,dependence on a single promoter concentrates knowledge and creates vulnerability for the model's sustainability,accept,accept,accept,True,True
+cand_028,qualifies,L4,"the prototype's success depends on later implementation of digital marketing, SEO and a media plan",accept,defer,accept,False,True
+cand_031,candidate,candidate:gender_constraints_participation,domestic violence and economic control further limit women's capacity to start or keep businesses,accept,accept,accept,True,True
+cand_038,supports,R3_documentation_funding,records are the basis of traceability because they demonstrate correct practice,accept,accept,accept,True,True
+cand_041,supports,L2,"where trust is weak, initiatives tend to fragment and depend on permanent external support",accept,accept,accept,True,True
+cand_043,candidate,candidate:care_burden_participation,prioritising household and care activities pushes women's business role and tourism participation into the background,accept,defer,accept,False,True
+cand_051,candidate,candidate:care_burden_participation,"care duties, economic limits and family contexts directly affect persistence in training and jobs",accept,accept,accept,True,True
+cand_052,candidate,candidate:care_burden_participation,family responsibilities directly affect the educational and work trajectories of carers,accept,accept,accept,True,True
+cand_053,supports,L4,positive results from W4P prototypes generated credibility and trust among participants,accept,accept,accept,True,True
+cand_054,supports,L4,previous positive results (especially W4P) have generated high trust among actors,accept,accept,accept,True,True
+cand_002,unclassified,,"articulation with festivals, routes and platforms is fundamental to make the gastronomic offer recognisable",accept,defer,accept,False,False
+cand_004,unclassified,,"route sustainability depends on strengthening quality, organisation, formalisation and infrastructure",accept,defer,accept,False,False
+cand_006,unclassified,,"if existing productive capacities are connected with commercialisation, technical gains could become higher local incomes",accept,defer,accept,False,False
+cand_007,unclassified,,impact will be limited if collective buying stays restricted to supply,accept,defer,accept,False,False
+cand_012,unclassified,,"the project can work if built on residents' digital, writing and storytelling talent",accept,defer,accept,False,False
+cand_013,unclassified,,the flower ritual could become the route's emotional identity hallmark,reject,defer,accept,False,False
+cand_015,unclassified,,"without crop insurance, drainage and post-emergency finance, scaling remains threatened by destruction cycles",accept,accept,accept,True,False
+cand_016,unclassified,,standardised records and terms aligned to production cycles are key conditions for sustainability,accept,accept,accept,True,False
+cand_018,unclassified,,"scaling depends on formalisation, standardisation, branding and digital visibility of the whole chain",accept,defer,accept,False,False
+cand_019,unclassified,,"gastronomy can generate economic value if integrated into routes, events and digital promotion",accept,accept,accept,True,False
+cand_020,unclassified,,"a stronger digital presence could significantly widen market access for productive, tourism and gastronomy initiatives",accept,accept,accept,True,False
+cand_021,unclassified,,young people engage enthusiastically when they see agriculture as a viable business option,accept,defer,accept,False,False
+cand_022,unclassified,,"the economic sustainability gap requires market access, productive financing, value added and linkages with anchor firms",accept,defer,accept,False,False
+cand_023,unclassified,,risk of transport and logistics bottlenecks once production recovers,accept,defer,accept,False,False
+cand_024,unclassified,,no demarcations or education on agrochemical use,accept,defer,defer,False,False
+cand_025,unclassified,,no strategies defined to mitigate climate change,accept,defer,defer,False,False
+cand_026,unclassified,,no waste management plan for households or crops,accept,defer,accept,False,False
+cand_029,unclassified,,improved milk quality is not reflected in a higher sale price because it is not a standard negotiated with the buyer,accept,defer,accept,False,False
+cand_030,unclassified,,no concrete strategies implemented for social risks,accept,defer,defer,False,False
+cand_032,unclassified,,participants report no barriers to their participation in NecoFruit,accept,defer,accept,False,False
+cand_033,unclassified,,participants perceive no significant barriers to women's participation in the organisation,accept,defer,accept,False,False
+cand_034,unclassified,,strengthening territorial leadership and local knowledge transfer could reduce dependence on external support,accept,accept,accept,True,False
+cand_035,unclassified,,maintaining water quality and quantity protects the environment and helps produce safe produce,accept,defer,defer,False,False
+cand_036,unclassified,,"more tools in deal closing, marketing, accounting, pricing and processing would allow higher incomes, quality and production",accept,defer,accept,False,False
+cand_037,unclassified,,producers recognize their land's potential; without the climate emergency production would be normal,accept,defer,defer,False,False
+cand_039,unclassified,,strengthening community financing mechanisms could let organisations mobilise their own resources,accept,accept,accept,True,False
+cand_040,unclassified,,"no clear mitigation strategies are evident, leaving the organisation highly vulnerable to extreme weather",accept,defer,accept,False,False
+cand_042,unclassified,,"joint commercialisation could improve bargaining power, market access and value capture",accept,accept,accept,True,False
+cand_044,unclassified,,intergenerational training and leadership could ensure continuity and reduce external dependence,accept,accept,accept,True,False
+cand_045,unclassified,,the prototype would scale if a demonstration farm is implemented,accept,defer,accept,False,False
+cand_046,unclassified,,implement an organisational maturity assessment instrument before activating the fund,accept,defer,accept,False,False
+cand_047,unclassified,,"if prototypes are articulated as one territorial value chain, sustainability and economic impact will rise significantly",accept,accept,accept,True,False
+cand_048,unclassified,,none of these projects is currently active,accept,defer,defer,False,False
+cand_049,unclassified,,"if actors coordinate, projects with greater reach can be developed",accept,accept,accept,True,False
+cand_050,unclassified,,"using agricultural, tourism and processing by-products as inputs could cut costs and diversify income",accept,defer,accept,False,False
+cand_055,unclassified,,no association oriented to processing or value addition was identified,accept,defer,defer,False,False
+cand_056,unclassified,,"integrating cultural, gastronomic, productive and environmental assets into tourism could diversify the offer and raise incomes",accept,defer,accept,False,False
+cand_057,unclassified,,"sustainability depends on a territory-wide promotion and marketing ecosystem, not just a platform",accept,defer,accept,False,False
+cand_058,unclassified,,scaling depends on evolving from a credit mechanism into a strategic development instrument,accept,defer,accept,False,False
+cand_059,unclassified,,"if a member defaults, the arrears are recorded as a negative precedent for future credit",accept,defer,accept,False,False
+cand_060,unclassified,,a uniform methodology would limit the relevance and effectiveness of accompaniment,accept,accept,accept,True,False

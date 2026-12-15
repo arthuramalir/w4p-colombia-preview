@@ -1,0 +1,38 @@
+comercialización de los atractivos del municipio. El alcance incluye el desarrollo 
+de una plataforma digital. Además, se realizarán capacitaciones para operadores 
+turísticos locales, fortaleciendo la calidad del servicio. Al finalizar, se espera 
+contar con una vitrina operativa y un plan de sostenibilidad que impulse el 
+crecimiento del turismo. 
+Objetivo: 
+Desarrollar una Vitrina de marketing digital para Necoclí en un plazo de 5 a 6 
+meses. Esta plataforma tendrá las siguientes características: 
+• Página web principal: 
+   
+- Historia de Necoclí. 
+- Eventos culturales y festividades. 
+   
+- Rutas turísticas con sitios de interés. 
+• Micrositios individuales: 
+   
+- Cada servicio (hoteles, restaurantes, etc.) tendrá su propio espacio. 
+  
+- Detalles del servicio: descripción, fotos, precios, reseñas. 
+- Opción de reservas. 
+- Enlaces a redes sociales del proveedor. 
+• Funcionalidades básicas: 
+  
+- Navegación intuitiva entre la página principal y los micrositios. 
+- Búsqueda y filtrado de servicios por categoría. 
+- Integración de mapas para ubicar los servicios. 
+- Diseño responsive (adaptable a dispositivos móviles y desktop). 
+ 
+Fase 1: Levantamiento de información y diagnóstico 
+La idea es comprender las necesidades de los beneficiarios y los recursos 
+disponibles en Necoclí. 
+• Identificar a los beneficiarios: 
+    
+- Proveedores locales: hoteles, restaurantes, guías turísticos, etc. 
+    
+- Turistas: ¿Qué información buscan al visitar Necoclí? 
+    
+- Comunidad: residentes y líderes locales.

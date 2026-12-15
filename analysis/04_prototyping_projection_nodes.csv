@@ -1,0 +1,40 @@
+Id,node_type,label,native_id,source_endpoint,is_observed,is_inferred,view,degree
+prototype:250,prototype,Prototipo Vitrina Turística,250,prototypes,True,False,04_prototyping,11.0
+zone:37,zone,Necoclí,37,zones,True,False,04_prototyping,38.0
+network:52,network,Codespa Colombia 2023,52,networks,True,False,04_prototyping,26.0
+w4p_entity:175,w4p_entity,Codespa Colombia,175,leader_entity,True,False,04_prototyping,26.0
+topic:48,topic,Business services,48,topics,True,False,04_prototyping,13.0
+topic:51,topic,Commercialization,51,topics,True,False,04_prototyping,29.0
+topic:68,topic,Services,68,topics,True,False,04_prototyping,11.0
+topic:70,topic,Tourism,70,topics,True,False,04_prototyping,26.0
+sdg:SDG-15,sdg,SDG-15,SDG-15,sdgs,True,False,04_prototyping,13.0
+sdg:SDG-13,sdg,SDG-13,SDG-13,sdgs,True,False,04_prototyping,13.0
+sdg:SDG-11,sdg,SDG-11,SDG-11,sdgs,True,False,04_prototyping,24.0
+sdg:SDG-08,sdg,SDG-08,SDG-08,sdgs,True,False,04_prototyping,31.0
+prototype:251,prototype,Prototipo Rutas y Senderos Turísticos,251,prototypes,True,False,04_prototyping,10.0
+sdg:SDG-17,sdg,SDG-17,SDG-17,sdgs,True,False,04_prototyping,17.0
+prototype:252,prototype,Prototipo Sabores que conectan,252,prototypes,True,False,04_prototyping,11.0
+topic:58,topic,Food products processing,58,topics,True,False,04_prototyping,11.0
+sdg:SDG-03,sdg,SDG-03,SDG-03,sdgs,True,False,04_prototyping,11.0
+sdg:SDG-01,sdg,SDG-01,SDG-01,sdgs,True,False,04_prototyping,29.0
+sdg:SDG-02,sdg,SDG-02,SDG-02,sdgs,True,False,04_prototyping,21.0
+sdg:SDG-12,sdg,SDG-12,SDG-12,sdgs,True,False,04_prototyping,28.0
+prototype:253,prototype,Prototipo Sistema de Abastecimiento y Distribución de Insumos,253,prototypes,True,False,04_prototyping,9.0
+topic:75,topic,Agriculture,75,topics,True,False,04_prototyping,13.0
+topic:49,topic,Circular economy,49,topics,True,False,04_prototyping,13.0
+prototype:254,prototype,Prototipo Promotoría Técnica Veredal,254,prototypes,True,False,04_prototyping,5.0
+topic:47,topic,Animal husbandry,47,topics,True,False,04_prototyping,5.0
+prototype:255,prototype,Prototipo Inversión inteligente,255,prototypes,True,False,04_prototyping,8.0
+topic:56,topic,Financial,56,topics,True,False,04_prototyping,8.0
+prototype:258,prototype,Prototipo Laboratorio Impulsando Oportunidades,258,prototypes,True,False,04_prototyping,10.0
+network:63,network,Interactuar 2023,63,networks,True,False,04_prototyping,14.0
+w4p_entity:201,w4p_entity,Corporación Interactuar,201,leader_entity,True,False,04_prototyping,14.0
+sdg:SDG-04,sdg,SDG-04,SDG-04,sdgs,True,False,04_prototyping,15.0
+sdg:SDG-10,sdg,SDG-10,SDG-10,sdgs,True,False,04_prototyping,12.0
+prototype:259,prototype,Prototipo Escuela Agroempresarial Sostenible,259,prototypes,True,False,04_prototyping,8.0
+prototype:260,prototype,Prototipo Red Colaborativa de Turismo,260,prototypes,True,False,04_prototyping,7.0
+sdg:SDG-14,sdg,SDG-14,SDG-14,sdgs,True,False,04_prototyping,12.0
+prototype:267,prototype,Prototipo Mesa agroempresarial sostenible de Necoclí,267,protots,True,False,04_prototyping,7.0
+prototype:268,prototype,Prototipo Mesa de Articulación Turística de Necoclí,268,prototypes,True,False,04_prototyping,9.0
+network:96,network,Codespa Colombia 2025,96,networks,True,False,04_prototyping,9.0
+topic:73,topic,Water and infrastructures,73,topics,True,False,04_prototyping,9.0

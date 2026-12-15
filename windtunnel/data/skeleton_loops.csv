@@ -1,0 +1,5 @@
+loop_id,links,character,control_parameter
+R1_trust_participation,"L1,L2",the growth engine; tipping point where gain product crosses 1,gain_g1
+R2_success_trust,"L4,L1",prototypes -> visible success -> trust -> participation,gain_g2
+B1_paperwork_trap,"L3,L1",reporting strangles delivery while dashboards stay green,crowding_out_g
+R3_documentation_funding,L5,what gets recorded gets funded gets recorded,recording_cost

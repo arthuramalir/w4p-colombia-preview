@@ -1,0 +1,337 @@
+Id,label,node_type,node_kind,hyperedge_type,source_endpoint,source_record_id,view,degree,native_id,is_observed,is_inferred
+hyperedge:contrast-sessions:18,contrast-sessions 18,hyperedge,hyperedge,contrast-sessions,contrast-sessions,18,02_listening,7.0,,,
+contrast_session:18,Sesión constraste,contrast_session,,,contrast-sessions,,02_listening,1.0,18,True,False
+zone:37,Necoclí,zone,,,zones,,02_listening,151.0,37,True,False
+network:63,Interactuar 2023,network,,,networks,,02_listening,40.0,63,True,False
+topic:75,Agriculture,topic,,,topics,,02_listening,79.0,75,True,False
+topic:70,Tourism,topic,,,topics,,02_listening,44.0,70,True,False
+topic:68,Services,topic,,,topics,,02_listening,57.0,68,True,False
+topic:51,Commercialization,topic,,,topics,,02_listening,32.0,51,True,False
+hyperedge:contrast-sessions:19,contrast-sessions 19,hyperedge,hyperedge,contrast-sessions,contrast-sessions,19,02_listening,6.0,,,
+contrast_session:19,Jornada de Contraste - Mesa económica Plataforma W4P,contrast_session,,,contrast-sessions,,02_listening,1.0,19,True,False
+network:52,Codespa Colombia 2023,network,,,networks,,02_listening,25.0,52,True,False
+hyperedge:contrast-sessions:20,contrast-sessions 20,hyperedge,hyperedge,contrast-sessions,contrast-sessions,20,02_listening,5.0,,,
+contrast_session:20,"Jornada de Contraste, V. Limoncito, Agroinnova-Necoclí",contrast_session,,,contrast-sessions,,02_listening,1.0,20,True,False
+network:95,Uniban 2025,network,,,networks,,02_listening,8.0,95,True,False
+topic:76,Climate Change,topic,,,topics,,02_listening,15.0,76,True,False
+hyperedge:contrast-sessions:21,contrast-sessions 21,hyperedge,hyperedge,contrast-sessions,contrast-sessions,21,02_listening,15.0,,,
+contrast_session:21,Sesión de contraste W4P Necocli fase 2,contrast_session,,,contrast-sessions,,02_listening,1.0,21,True,False
+topic:47,Animal husbandry,topic,,,topics,,02_listening,4.0,47,True,False
+topic:48,Business services,topic,,,topics,,02_listening,16.0,48,True,False
+topic:49,Circular economy,topic,,,topics,,02_listening,17.0,49,True,False
+topic:50,Collective entrepreneurship (women's groups),topic,,,topics,,02_listening,13.0,50,True,False
+topic:59,Gender equality and inclusion,topic,,,topics,,02_listening,5.0,59,True,False
+topic:58,Food products processing,topic,,,topics,,02_listening,19.0,58,True,False
+topic:61,Innovation and new technologies,topic,,,topics,,02_listening,6.0,61,True,False
+topic:72,Transversal activities,topic,,,topics,,02_listening,7.0,72,True,False
+topic:74,Youth inclusion,topic,,,topics,,02_listening,6.0,74,True,False
+hyperedge:contrast-sessions:22,contrast-sessions 22,hyperedge,hyperedge,contrast-sessions,contrast-sessions,22,02_listening,12.0,,,
+contrast_session:22,"Jornada de contraste, Mesa Agroempresarial Sostenible, Agroinnova-Necoclí",contrast_session,,,contrast-sessions,,02_listening,1.0,22,True,False
+topic:53,"Diversity, Equity and Inclusion",topic,,,topics,,02_listening,4.0,53,True,False
+topic:54,Education,topic,,,topics,,02_listening,7.0,54,True,False
+hyperedge:perceptions:15,perceptions 15,hyperedge,hyperedge,perceptions,perceptions,15,02_listening,3.0,,,
+perception:15,Mulatos,perception,,,perceptions,,02_listening,1.0,15,True,False
+hyperedge:perceptions:16,perceptions 16,hyperedge,hyperedge,perceptions,perceptions,16,02_listening,3.0,,,
+perception:16,Caribia,perception,,,perceptions,,02_listening,1.0,16,True,False
+hyperedge:perceptions:17,perceptions 17,hyperedge,hyperedge,perceptions,perceptions,17,02_listening,3.0,,,
+perception:17,Orlidis Montes Plaza,perception,,,perceptions,,02_listening,1.0,17,True,False
+hyperedge:perceptions:18,perceptions 18,hyperedge,hyperedge,perceptions,perceptions,18,02_listening,3.0,,,
+perception:18,Ximena Narvaez Nuñez,perception,,,perceptions,,02_listening,1.0,18,True,False
+hyperedge:perceptions:19,perceptions 19,hyperedge,hyperedge,perceptions,perceptions,19,02_listening,3.0,,,
+perception:19,Liduvina García Martínez,perception,,,perceptions,,02_listening,1.0,19,True,False
+hyperedge:perceptions:20,perceptions 20,hyperedge,hyperedge,perceptions,perceptions,20,02_listening,3.0,,,
+perception:20,Sonia Narvaez,perception,,,perceptions,,02_listening,1.0,20,True,False
+topic:64,Materials industry,topic,,,topics,,02_listening,12.0,64,True,False
+hyperedge:perceptions:21,perceptions 21,hyperedge,hyperedge,perceptions,perceptions,21,02_listening,3.0,,,
+perception:21,Delis Maria Guzmán Diaz,perception,,,perceptions,,02_listening,1.0,21,True,False
+hyperedge:perceptions:22,perceptions 22,hyperedge,hyperedge,perceptions,perceptions,22,02_listening,3.0,,,
+perception:22,Ana Isabel García,perception,,,perceptions,,02_listening,1.0,22,True,False
+hyperedge:perceptions:23,perceptions 23,hyperedge,hyperedge,perceptions,perceptions,23,02_listening,3.0,,,
+perception:23,Álvaro García Martínez,perception,,,perceptions,,02_listening,1.0,23,True,False
+hyperedge:perceptions:24,perceptions 24,hyperedge,hyperedge,perceptions,perceptions,24,02_listening,3.0,,,
+perception:24,Luz Marina Sarabria,perception,,,perceptions,,02_listening,1.0,24,True,False
+hyperedge:perceptions:25,perceptions 25,hyperedge,hyperedge,perceptions,perceptions,25,02_listening,3.0,,,
+perception:25,Matilde Mercado Márquez,perception,,,perceptions,,02_listening,1.0,25,True,False
+hyperedge:perceptions:26,perceptions 26,hyperedge,hyperedge,perceptions,perceptions,26,02_listening,3.0,,,
+perception:26,Celia Cruz Diaz Primera,perception,,,perceptions,,02_listening,1.0,26,True,False
+hyperedge:perceptions:27,perceptions 27,hyperedge,hyperedge,perceptions,perceptions,27,02_listening,3.0,,,
+perception:27,Carlos Ávila,perception,,,perceptions,,02_listening,1.0,27,True,False
+hyperedge:perceptions:28,perceptions 28,hyperedge,hyperedge,perceptions,perceptions,28,02_listening,3.0,,,
+perception:28,Sebastián Sotero Mercado,perception,,,perceptions,,02_listening,1.0,28,True,False
+hyperedge:perceptions:29,perceptions 29,hyperedge,hyperedge,perceptions,perceptions,29,02_listening,3.0,,,
+perception:29,Elsy Herrera Perez,perception,,,perceptions,,02_listening,1.0,29,True,False
+hyperedge:perceptions:30,perceptions 30,hyperedge,hyperedge,perceptions,perceptions,30,02_listening,3.0,,,
+perception:30,Linoris  Pérez Manchego,perception,,,perceptions,,02_listening,1.0,30,True,False
+hyperedge:perceptions:31,perceptions 31,hyperedge,hyperedge,perceptions,perceptions,31,02_listening,3.0,,,
+perception:31,ALBA LUCIA CORDOBA VELEZ,perception,,,perceptions,,02_listening,1.0,31,True,False
+hyperedge:perceptions:32,perceptions 32,hyperedge,hyperedge,perceptions,perceptions,32,02_listening,3.0,,,
+perception:32,MÓNICA HERRERA CÓRDOBA,perception,,,perceptions,,02_listening,1.0,32,True,False
+hyperedge:perceptions:33,perceptions 33,hyperedge,hyperedge,perceptions,perceptions,33,02_listening,3.0,,,
+perception:33,EYLIN JOHANA ROJAS HERNANDEZ,perception,,,perceptions,,02_listening,1.0,33,True,False
+hyperedge:perceptions:34,perceptions 34,hyperedge,hyperedge,perceptions,perceptions,34,02_listening,3.0,,,
+perception:34,MARIA GLORIA LONDOÑO BARRIENTOS,perception,,,perceptions,,02_listening,1.0,34,True,False
+hyperedge:perceptions:35,perceptions 35,hyperedge,hyperedge,perceptions,perceptions,35,02_listening,3.0,,,
+perception:35,Omar Suárez Argumedo,perception,,,perceptions,,02_listening,1.0,35,True,False
+hyperedge:perceptions:36,perceptions 36,hyperedge,hyperedge,perceptions,perceptions,36,02_listening,3.0,,,
+perception:36,MIRNA CABADIAS ALTAMIRANDA,perception,,,perceptions,,02_listening,1.0,36,True,False
+hyperedge:perceptions:37,perceptions 37,hyperedge,hyperedge,perceptions,perceptions,37,02_listening,3.0,,,
+perception:37,MARINA ESPITIA LOPEZ,perception,,,perceptions,,02_listening,1.0,37,True,False
+hyperedge:perceptions:38,perceptions 38,hyperedge,hyperedge,perceptions,perceptions,38,02_listening,3.0,,,
+perception:38,NAUDITH CELINA ALVAREZ DE HOYOS,perception,,,perceptions,,02_listening,1.0,38,True,False
+hyperedge:perceptions:39,perceptions 39,hyperedge,hyperedge,perceptions,perceptions,39,02_listening,3.0,,,
+perception:39,CARMEN ALICIA PEREZ GOMEZ,perception,,,perceptions,,02_listening,1.0,39,True,False
+hyperedge:perceptions:40,perceptions 40,hyperedge,hyperedge,perceptions,perceptions,40,02_listening,3.0,,,
+perception:40,LILIBETH ROQUEME REGINO,perception,,,perceptions,,02_listening,1.0,40,True,False
+hyperedge:perceptions:41,perceptions 41,hyperedge,hyperedge,perceptions,perceptions,41,02_listening,3.0,,,
+perception:41,ELENA PATRICIA SIERRA RAMOS,perception,,,perceptions,,02_listening,1.0,41,True,False
+hyperedge:perceptions:42,perceptions 42,hyperedge,hyperedge,perceptions,perceptions,42,02_listening,3.0,,,
+perception:42,PIEDAD SIERRA RAMOS,perception,,,perceptions,,02_listening,1.0,42,True,False
+hyperedge:perceptions:43,perceptions 43,hyperedge,hyperedge,perceptions,perceptions,43,02_listening,3.0,,,
+perception:43,ADALBERTO CHARRASQUIEL MARTINEZ,perception,,,perceptions,,02_listening,1.0,43,True,False
+hyperedge:perceptions:44,perceptions 44,hyperedge,hyperedge,perceptions,perceptions,44,02_listening,3.0,,,
+perception:44,[redacted],perception,,,perceptions,,02_listening,1.0,44,True,False
+hyperedge:perceptions:45,perceptions 45,hyperedge,hyperedge,perceptions,perceptions,45,02_listening,3.0,,,
+perception:45,[redacted],perception,,,perceptions,,02_listening,1.0,45,True,False
+hyperedge:perceptions:46,perceptions 46,hyperedge,hyperedge,perceptions,perceptions,46,02_listening,3.0,,,
+perception:46,DELFINA DEL CARMEN MARTINEZ LLORENTE,perception,,,perceptions,,02_listening,1.0,46,True,False
+hyperedge:perceptions:47,perceptions 47,hyperedge,hyperedge,perceptions,perceptions,47,02_listening,3.0,,,
+perception:47,JUAN DIEGO CHARRASQUIEL MARTINEZ,perception,,,perceptions,,02_listening,1.0,47,True,False
+hyperedge:perceptions:48,perceptions 48,hyperedge,hyperedge,perceptions,perceptions,48,02_listening,3.0,,,
+perception:48,RUBIELA DE JESUS OQUENDO ALVAREZ,perception,,,perceptions,,02_listening,1.0,48,True,False
+hyperedge:perceptions:49,perceptions 49,hyperedge,hyperedge,perceptions,perceptions,49,02_listening,3.0,,,
+perception:49,SUSANA SUAREZ FLOREZ,perception,,,perceptions,,02_listening,1.0,49,True,False
+hyperedge:perceptions:50,perceptions 50,hyperedge,hyperedge,perceptions,perceptions,50,02_listening,3.0,,,
+perception:50,Edier Emilio Suarez Borja,perception,,,perceptions,,02_listening,1.0,50,True,False
+hyperedge:perceptions:51,perceptions 51,hyperedge,hyperedge,perceptions,perceptions,51,02_listening,3.0,,,
+perception:51,JHON ALEXANDER CARDONA RESTREPO,perception,,,perceptions,,02_listening,1.0,51,True,False
+hyperedge:perceptions:52,perceptions 52,hyperedge,hyperedge,perceptions,perceptions,52,02_listening,3.0,,,
+perception:52,ROSA AMELIA HERNANDEZ CASTRO,perception,,,perceptions,,02_listening,1.0,52,True,False
+hyperedge:perceptions:53,perceptions 53,hyperedge,hyperedge,perceptions,perceptions,53,02_listening,3.0,,,
+perception:53,ANA TERESA RAMOS,perception,,,perceptions,,02_listening,1.0,53,True,False
+hyperedge:perceptions:54,perceptions 54,hyperedge,hyperedge,perceptions,perceptions,54,02_listening,3.0,,,
+perception:54,NARLIS VARGAS PEREZ,perception,,,perceptions,,02_listening,1.0,54,True,False
+hyperedge:perceptions:55,perceptions 55,hyperedge,hyperedge,perceptions,perceptions,55,02_listening,3.0,,,
+perception:55,YUBIS MORENO BERRIO,perception,,,perceptions,,02_listening,1.0,55,True,False
+hyperedge:perceptions:56,perceptions 56,hyperedge,hyperedge,perceptions,perceptions,56,02_listening,3.0,,,
+perception:56,Isaias Antonio Gaviria Rodriguez,perception,,,perceptions,,02_listening,1.0,56,True,False
+hyperedge:perceptions:57,perceptions 57,hyperedge,hyperedge,perceptions,perceptions,57,02_listening,3.0,,,
+perception:57,DORA CESILIA HERRERA CARRASCAL,perception,,,perceptions,,02_listening,1.0,57,True,False
+hyperedge:perceptions:58,perceptions 58,hyperedge,hyperedge,perceptions,perceptions,58,02_listening,3.0,,,
+perception:58,MIRIAN ELENA JULIO SOLAR,perception,,,perceptions,,02_listening,1.0,58,True,False
+hyperedge:perceptions:59,perceptions 59,hyperedge,hyperedge,perceptions,perceptions,59,02_listening,3.0,,,
+perception:59,MARLEDIS ALMANZA MARTINEZ,perception,,,perceptions,,02_listening,1.0,59,True,False
+hyperedge:perceptions:60,perceptions 60,hyperedge,hyperedge,perceptions,perceptions,60,02_listening,3.0,,,
+perception:60,NEDER LUIS CASTRO FERNANDEZ,perception,,,perceptions,,02_listening,1.0,60,True,False
+hyperedge:perceptions:61,perceptions 61,hyperedge,hyperedge,perceptions,perceptions,61,02_listening,3.0,,,
+perception:61,[redacted],perception,,,perceptions,,02_listening,1.0,61,True,False
+hyperedge:perceptions:62,perceptions 62,hyperedge,hyperedge,perceptions,perceptions,62,02_listening,3.0,,,
+perception:62,[redacted],perception,,,perceptions,,02_listening,1.0,62,True,False
+hyperedge:perceptions:63,perceptions 63,hyperedge,hyperedge,perceptions,perceptions,63,02_listening,3.0,,,
+perception:63,DANIS VARGAS OEREZ,perception,,,perceptions,,02_listening,1.0,63,True,False
+hyperedge:perceptions:64,perceptions 64,hyperedge,hyperedge,perceptions,perceptions,64,02_listening,3.0,,,
+perception:64,ROSALBA PEREZ BAENA,perception,,,perceptions,,02_listening,1.0,64,True,False
+hyperedge:perceptions:65,perceptions 65,hyperedge,hyperedge,perceptions,perceptions,65,02_listening,3.0,,,
+perception:65,CRUZ MARINA HERNANDEZ CASTRO,perception,,,perceptions,,02_listening,1.0,65,True,False
+hyperedge:perceptions:66,perceptions 66,hyperedge,hyperedge,perceptions,perceptions,66,02_listening,3.0,,,
+perception:66,KATHERINE RAMOS PASTRANA,perception,,,perceptions,,02_listening,1.0,66,True,False
+hyperedge:perceptions:67,perceptions 67,hyperedge,hyperedge,perceptions,perceptions,67,02_listening,3.0,,,
+perception:67,GEORGINA HUILA JULIO,perception,,,perceptions,,02_listening,1.0,67,True,False
+hyperedge:perceptions:68,perceptions 68,hyperedge,hyperedge,perceptions,perceptions,68,02_listening,3.0,,,
+perception:68,CAROLINA HOYOS CHAVERRA,perception,,,perceptions,,02_listening,1.0,68,True,False
+hyperedge:perceptions:69,perceptions 69,hyperedge,hyperedge,perceptions,perceptions,69,02_listening,3.0,,,
+perception:69,MARIELA TORDECILLA RADA,perception,,,perceptions,,02_listening,1.0,69,True,False
+hyperedge:perceptions:70,perceptions 70,hyperedge,hyperedge,perceptions,perceptions,70,02_listening,3.0,,,
+perception:70,Berludis Nuñez Campo,perception,,,perceptions,,02_listening,1.0,70,True,False
+hyperedge:perceptions:71,perceptions 71,hyperedge,hyperedge,perceptions,perceptions,71,02_listening,3.0,,,
+perception:71,Omar Suarez,perception,,,perceptions,,02_listening,1.0,71,True,False
+hyperedge:perceptions:72,perceptions 72,hyperedge,hyperedge,perceptions,perceptions,72,02_listening,3.0,,,
+perception:72,Loida Zapata,perception,,,perceptions,,02_listening,1.0,72,True,False
+hyperedge:perceptions:73,perceptions 73,hyperedge,hyperedge,perceptions,perceptions,73,02_listening,3.0,,,
+perception:73,Blanca Rosa Manga Ospino,perception,,,perceptions,,02_listening,1.0,73,True,False
+hyperedge:perceptions:77,perceptions 77,hyperedge,hyperedge,perceptions,perceptions,77,02_listening,3.0,,,
+perception:77,Productor platanero con encadenamiento comercial,perception,,,perceptions,,02_listening,1.0,77,True,False
+hyperedge:perceptions:78,perceptions 78,hyperedge,hyperedge,perceptions,perceptions,78,02_listening,3.0,,,
+perception:78,Productora cacaotera con encadenamiento comercial,perception,,,perceptions,,02_listening,1.0,78,True,False
+hyperedge:perceptions:79,perceptions 79,hyperedge,hyperedge,perceptions,perceptions,79,02_listening,5.0,,,
+perception:79,Emprendedora por identificación de oportunidad,perception,,,perceptions,,02_listening,1.0,79,True,False
+hyperedge:perceptions:80,perceptions 80,hyperedge,hyperedge,perceptions,perceptions,80,02_listening,5.0,,,
+perception:80,Emprendedora supliendo necesidades básicas,perception,,,perceptions,,02_listening,1.0,80,True,False
+hyperedge:perceptions:81,perceptions 81,hyperedge,hyperedge,perceptions,perceptions,81,02_listening,7.0,,,
+perception:81,Emprendedores en contextos escolares,perception,,,perceptions,,02_listening,1.0,81,True,False
+hyperedge:perceptions:82,perceptions 82,hyperedge,hyperedge,perceptions,perceptions,82,02_listening,11.0,,,
+perception:82,Mesa Agroempresarial Sostenible,perception,,,perceptions,,02_listening,1.0,82,True,False
+hyperedge:session-listenings:100,session-listenings 100,hyperedge,hyperedge,session-listenings,session-listenings,100,02_listening,4.0,,,
+listening_session:100,Entrevista a KELLY MENDOSA SUAREZ,listening_session,,,session-listenings,,02_listening,1.0,100,True,False
+hyperedge:session-listenings:101,session-listenings 101,hyperedge,hyperedge,session-listenings,session-listenings,101,02_listening,5.0,,,
+listening_session:101,Entrevistas y caracterización CODESPA,listening_session,,,session-listenings,,02_listening,1.0,101,True,False
+hyperedge:session-listenings:102,session-listenings 102,hyperedge,hyperedge,session-listenings,session-listenings,102,02_listening,6.0,,,
+listening_session:102,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,102,True,False
+topic:69,Textile sector,topic,,,topics,,02_listening,3.0,69,True,False
+hyperedge:session-listenings:103,session-listenings 103,hyperedge,hyperedge,session-listenings,session-listenings,103,02_listening,4.0,,,
+listening_session:103,Entrevista a ALEJANDRINA SANTACRUZ MONTOYA,listening_session,,,session-listenings,,02_listening,1.0,103,True,False
+hyperedge:session-listenings:104,session-listenings 104,hyperedge,hyperedge,session-listenings,session-listenings,104,02_listening,4.0,,,
+listening_session:104,Entrevista NEIDER CHANTACA POLO,listening_session,,,session-listenings,,02_listening,1.0,104,True,False
+hyperedge:session-listenings:105,session-listenings 105,hyperedge,hyperedge,session-listenings,session-listenings,105,02_listening,5.0,,,
+listening_session:105,Entrevista a EBELI YESENIA MONTOYA TORRES,listening_session,,,session-listenings,,02_listening,1.0,105,True,False
+hyperedge:session-listenings:106,session-listenings 106,hyperedge,hyperedge,session-listenings,session-listenings,106,02_listening,4.0,,,
+listening_session:106,Grupo Focal Necoclí,listening_session,,,session-listenings,,02_listening,1.0,106,True,False
+hyperedge:session-listenings:107,session-listenings 107,hyperedge,hyperedge,session-listenings,session-listenings,107,02_listening,4.0,,,
+listening_session:107,Grupo Focal Comunitario 2. Ruta 1,listening_session,,,session-listenings,,02_listening,1.0,107,True,False
+hyperedge:session-listenings:108,session-listenings 108,hyperedge,hyperedge,session-listenings,session-listenings,108,02_listening,5.0,,,
+listening_session:108,Grupo Focal Comunitario 3. Ruta 2,listening_session,,,session-listenings,,02_listening,1.0,108,True,False
+hyperedge:session-listenings:109,session-listenings 109,hyperedge,hyperedge,session-listenings,session-listenings,109,02_listening,5.0,,,
+listening_session:109,Grupo Focal Comunitario 4. Ruta 2,listening_session,,,session-listenings,,02_listening,1.0,109,True,False
+hyperedge:session-listenings:110,session-listenings 110,hyperedge,hyperedge,session-listenings,session-listenings,110,02_listening,4.0,,,
+listening_session:110,Grupo Focal Comunitario 5. Asociaciones,listening_session,,,session-listenings,,02_listening,1.0,110,True,False
+hyperedge:session-listenings:111,session-listenings 111,hyperedge,hyperedge,session-listenings,session-listenings,111,02_listening,5.0,,,
+listening_session:111,Grupo Focal Comunitario 6. Jóvenes urbanos,listening_session,,,session-listenings,,02_listening,1.0,111,True,False
+hyperedge:session-listenings:112,session-listenings 112,hyperedge,hyperedge,session-listenings,session-listenings,112,02_listening,6.0,,,
+listening_session:112,Devolución Interactuar,listening_session,,,session-listenings,,02_listening,1.0,112,True,False
+hyperedge:session-listenings:113,session-listenings 113,hyperedge,hyperedge,session-listenings,session-listenings,113,02_listening,6.0,,,
+listening_session:113,Devolución Codespa El Hoyito,listening_session,,,session-listenings,,02_listening,1.0,113,True,False
+hyperedge:session-listenings:114,session-listenings 114,hyperedge,hyperedge,session-listenings,session-listenings,114,02_listening,3.0,,,
+listening_session:114,Devolución Marimonda,listening_session,,,session-listenings,,02_listening,1.0,114,True,False
+hyperedge:session-listenings:115,session-listenings 115,hyperedge,hyperedge,session-listenings,session-listenings,115,02_listening,6.0,,,
+listening_session:115,Devolución El Cativo,listening_session,,,session-listenings,,02_listening,1.0,115,True,False
+hyperedge:session-listenings:116,session-listenings 116,hyperedge,hyperedge,session-listenings,session-listenings,116,02_listening,6.0,,,
+listening_session:116,Devolución Resguardo El Volao,listening_session,,,session-listenings,,02_listening,1.0,116,True,False
+hyperedge:session-listenings:117,session-listenings 117,hyperedge,hyperedge,session-listenings,session-listenings,117,02_listening,6.0,,,
+listening_session:117,Devolución Asociaciones,listening_session,,,session-listenings,,02_listening,1.0,117,True,False
+hyperedge:session-listenings:151,session-listenings 151,hyperedge,hyperedge,session-listenings,session-listenings,151,02_listening,6.0,,,
+listening_session:151,"Jornada de escucha V. Limoncito, Agroinnova-Necoclí",listening_session,,,session-listenings,,02_listening,1.0,151,True,False
+hyperedge:session-listenings:152,session-listenings 152,hyperedge,hyperedge,session-listenings,session-listenings,152,02_listening,5.0,,,
+listening_session:152,"Jornada de escucha, V. Alto Rosario, Agroinnova-Necoclí",listening_session,,,session-listenings,,02_listening,1.0,152,True,False
+hyperedge:session-listenings:153,session-listenings 153,hyperedge,hyperedge,session-listenings,session-listenings,153,02_listening,12.0,,,
+listening_session:153,"Jornada de escucha, Mesa Agroempresarial Sostenible, Agroinnova-Necoclí.",listening_session,,,session-listenings,,02_listening,1.0,153,True,False
+hyperedge:session-listenings:154,session-listenings 154,hyperedge,hyperedge,session-listenings,session-listenings,154,02_listening,9.0,,,
+listening_session:154,"Jornada de escucha, I.E.R Las Changas, Agroinnova-Necoclí",listening_session,,,session-listenings,,02_listening,1.0,154,True,False
+hyperedge:session-listenings:155,session-listenings 155,hyperedge,hyperedge,session-listenings,session-listenings,155,02_listening,7.0,,,
+listening_session:155,"Jornada de escucha, Laboratorio Impulsando oportunidades, Agroinnova-Necoclí.",listening_session,,,session-listenings,,02_listening,1.0,155,True,False
+topic:66,Microenterprise,topic,,,topics,,02_listening,1.0,66,True,False
+hyperedge:session-listenings:156,session-listenings 156,hyperedge,hyperedge,session-listenings,session-listenings,156,02_listening,12.0,,,
+listening_session:156,Compilado final Fase de Escucha-Agroinnova Necoclí.,listening_session,,,session-listenings,,02_listening,1.0,156,True,False
+hyperedge:session-listenings:157,session-listenings 157,hyperedge,hyperedge,session-listenings,session-listenings,157,02_listening,8.0,,,
+listening_session:157,Sesión escucha 1 W4P Fase 2 Necoclí,listening_session,,,session-listenings,,02_listening,1.0,157,True,False
+network:96,Codespa Colombia 2025,network,,,networks,,02_listening,11.0,96,True,False
+hyperedge:session-listenings:161,session-listenings 161,hyperedge,hyperedge,session-listenings,session-listenings,161,02_listening,9.0,,,
+listening_session:161,Sesión escucha 2 W4P Necocli fase 2,listening_session,,,session-listenings,,02_listening,1.0,161,True,False
+hyperedge:session-listenings:162,session-listenings 162,hyperedge,hyperedge,session-listenings,session-listenings,162,02_listening,7.0,,,
+listening_session:162,Sesión escucha 3 W4P Necoclí fase 2,listening_session,,,session-listenings,,02_listening,1.0,162,True,False
+hyperedge:session-listenings:163,session-listenings 163,hyperedge,hyperedge,session-listenings,session-listenings,163,02_listening,9.0,,,
+listening_session:163,Sesión escucha 4 W4P Necoclí fase 2,listening_session,,,session-listenings,,02_listening,1.0,163,True,False
+hyperedge:session-listenings:164,session-listenings 164,hyperedge,hyperedge,session-listenings,session-listenings,164,02_listening,8.0,,,
+listening_session:164,Sesión escucha 5 W4P fase 2,listening_session,,,session-listenings,,02_listening,1.0,164,True,False
+hyperedge:session-listenings:165,session-listenings 165,hyperedge,hyperedge,session-listenings,session-listenings,165,02_listening,11.0,,,
+listening_session:165,Sesión escucha 6 W4P Necoclí fase 2,listening_session,,,session-listenings,,02_listening,1.0,165,True,False
+hyperedge:session-listenings:166,session-listenings 166,hyperedge,hyperedge,session-listenings,session-listenings,166,02_listening,9.0,,,
+listening_session:166,Sesión escucha 7 W4P Necoclí fase 2,listening_session,,,session-listenings,,02_listening,1.0,166,True,False
+hyperedge:session-listenings:167,session-listenings 167,hyperedge,hyperedge,session-listenings,session-listenings,167,02_listening,10.0,,,
+listening_session:167,Sesión escucha 8 Fase W4P Necoclí fase 2,listening_session,,,session-listenings,,02_listening,1.0,167,True,False
+hyperedge:session-listenings:168,session-listenings 168,hyperedge,hyperedge,session-listenings,session-listenings,168,02_listening,9.0,,,
+listening_session:168,Sesión escucha 9 W4P Necoclí fase 2,listening_session,,,session-listenings,,02_listening,1.0,168,True,False
+hyperedge:session-listenings:169,session-listenings 169,hyperedge,hyperedge,session-listenings,session-listenings,169,02_listening,9.0,,,
+listening_session:169,Sesión escucha 11 W4P Necoclí Fase 2,listening_session,,,session-listenings,,02_listening,1.0,169,True,False
+hyperedge:session-listenings:170,session-listenings 170,hyperedge,hyperedge,session-listenings,session-listenings,170,02_listening,8.0,,,
+listening_session:170,Sesion escucha 10 W4P Necoclí fase 2,listening_session,,,session-listenings,,02_listening,1.0,170,True,False
+topic:71,Training,topic,,,topics,,02_listening,3.0,71,True,False
+hyperedge:session-listenings:172,session-listenings 172,hyperedge,hyperedge,session-listenings,session-listenings,172,02_listening,15.0,,,
+listening_session:172,Informe consolidado Fase Escucha W4P Necocli Fase 2,listening_session,,,session-listenings,,02_listening,1.0,172,True,False
+hyperedge:session-listenings:175,session-listenings 175,hyperedge,hyperedge,session-listenings,session-listenings,175,02_listening,21.0,,,
+listening_session:175,Informe consolidado Fase Escucha W4P Cartagena,listening_session,,,session-listenings,,02_listening,1.0,175,True,False
+zone:47,Cartagena,zone,,,zones,,02_listening,1.0,47,True,False
+network:94,Conviventia 2025,network,,,networks,,02_listening,1.0,94,True,False
+topic:56,Financial,topic,,,topics,,02_listening,1.0,56,True,False
+topic:62,Job placement,topic,,,topics,,02_listening,1.0,62,True,False
+topic:52,Crafts,topic,,,topics,,02_listening,3.0,52,True,False
+hyperedge:session-listenings:5,session-listenings 5,hyperedge,hyperedge,session-listenings,session-listenings,5,02_listening,3.0,,,
+listening_session:5,Taller preparación fase de escucha W4P Colombia,listening_session,,,session-listenings,,02_listening,1.0,5,True,False
+hyperedge:session-listenings:55,session-listenings 55,hyperedge,hyperedge,session-listenings,session-listenings,55,02_listening,4.0,,,
+listening_session:55,Entrevista Individual - Asotriamor,listening_session,,,session-listenings,,02_listening,1.0,55,True,False
+hyperedge:session-listenings:56,session-listenings 56,hyperedge,hyperedge,session-listenings,session-listenings,56,02_listening,5.0,,,
+listening_session:56,Entrevista CORPORACIÓN SOLOARTE URABÁ,listening_session,,,session-listenings,,02_listening,1.0,56,True,False
+hyperedge:session-listenings:57,session-listenings 57,hyperedge,hyperedge,session-listenings,session-listenings,57,02_listening,3.0,,,
+listening_session:57,Entrevista IST ENLACES DARIÉN SAS,listening_session,,,session-listenings,,02_listening,1.0,57,True,False
+hyperedge:session-listenings:58,session-listenings 58,hyperedge,hyperedge,session-listenings,session-listenings,58,02_listening,4.0,,,
+listening_session:58,Entrevista ASITAPUR,listening_session,,,session-listenings,,02_listening,1.0,58,True,False
+hyperedge:session-listenings:59,session-listenings 59,hyperedge,hyperedge,session-listenings,session-listenings,59,02_listening,4.0,,,
+listening_session:59,Entrevista Agencia de Turismo Mi Huella en el Planeta,listening_session,,,session-listenings,,02_listening,1.0,59,True,False
+hyperedge:session-listenings:60,session-listenings 60,hyperedge,hyperedge,session-listenings,session-listenings,60,02_listening,4.0,,,
+listening_session:60,Entrevista NECOTUR,listening_session,,,session-listenings,,02_listening,1.0,60,True,False
+hyperedge:session-listenings:61,session-listenings 61,hyperedge,hyperedge,session-listenings,session-listenings,61,02_listening,4.0,,,
+listening_session:61,Entrevista YOCOTOURS,listening_session,,,session-listenings,,02_listening,1.0,61,True,False
+hyperedge:session-listenings:62,session-listenings 62,hyperedge,hyperedge,session-listenings,session-listenings,62,02_listening,4.0,,,
+listening_session:62,Entrevista Asociación de Pezca Pez Dorado,listening_session,,,session-listenings,,02_listening,1.0,62,True,False
+hyperedge:session-listenings:63,session-listenings 63,hyperedge,hyperedge,session-listenings,session-listenings,63,02_listening,5.0,,,
+listening_session:63,Entrevista Corporación Cultural El Totomo Encantado,listening_session,,,session-listenings,,02_listening,1.0,63,True,False
+hyperedge:session-listenings:64,session-listenings 64,hyperedge,hyperedge,session-listenings,session-listenings,64,02_listening,5.0,,,
+listening_session:64,Entrevista Agencia Operadora de Turismo TAKNAKUÉT,listening_session,,,session-listenings,,02_listening,1.0,64,True,False
+hyperedge:session-listenings:65,session-listenings 65,hyperedge,hyperedge,session-listenings,session-listenings,65,02_listening,4.0,,,
+listening_session:65,Entrevista ASOPLUN (Asociación de Plataneros de Pueblo Nuevo Unidos),listening_session,,,session-listenings,,02_listening,1.0,65,True,False
+hyperedge:session-listenings:66,session-listenings 66,hyperedge,hyperedge,session-listenings,session-listenings,66,02_listening,4.0,,,
+listening_session:66,Entrevista Empresa de Motocarros Pulmovil SAS,listening_session,,,session-listenings,,02_listening,1.0,66,True,False
+hyperedge:session-listenings:67,session-listenings 67,hyperedge,hyperedge,session-listenings,session-listenings,67,02_listening,4.0,,,
+listening_session:67,Entrevista CORPORACIÓN PLAYA EL PESCADOR,listening_session,,,session-listenings,,02_listening,1.0,67,True,False
+hyperedge:session-listenings:68,session-listenings 68,hyperedge,hyperedge,session-listenings,session-listenings,68,02_listening,4.0,,,
+listening_session:68,Entrevista individual,listening_session,,,session-listenings,,02_listening,1.0,68,True,False
+hyperedge:session-listenings:69,session-listenings 69,hyperedge,hyperedge,session-listenings,session-listenings,69,02_listening,4.0,,,
+listening_session:69,Entrevista individual ESTEFANIA VASQUEZ GIRALDO,listening_session,,,session-listenings,,02_listening,1.0,69,True,False
+hyperedge:session-listenings:70,session-listenings 70,hyperedge,hyperedge,session-listenings,session-listenings,70,02_listening,7.0,,,
+listening_session:70,Entrevistas y caracterización CODESPA,listening_session,,,session-listenings,,02_listening,1.0,70,True,False
+hyperedge:session-listenings:71,session-listenings 71,hyperedge,hyperedge,session-listenings,session-listenings,71,02_listening,6.0,,,
+listening_session:71,Sesiones de entrevista Interactuar,listening_session,,,session-listenings,,02_listening,1.0,71,True,False
+hyperedge:session-listenings:72,session-listenings 72,hyperedge,hyperedge,session-listenings,session-listenings,72,02_listening,6.0,,,
+listening_session:72,Entrevistas y caracterización CODESPA,listening_session,,,session-listenings,,02_listening,1.0,72,True,False
+hyperedge:session-listenings:73,session-listenings 73,hyperedge,hyperedge,session-listenings,session-listenings,73,02_listening,5.0,,,
+listening_session:73,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,73,True,False
+hyperedge:session-listenings:74,session-listenings 74,hyperedge,hyperedge,session-listenings,session-listenings,74,02_listening,4.0,,,
+listening_session:74,Entrevistas y caracterización CODESPA,listening_session,,,session-listenings,,02_listening,1.0,74,True,False
+hyperedge:session-listenings:75,session-listenings 75,hyperedge,hyperedge,session-listenings,session-listenings,75,02_listening,5.0,,,
+listening_session:75,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,75,True,False
+hyperedge:session-listenings:76,session-listenings 76,hyperedge,hyperedge,session-listenings,session-listenings,76,02_listening,4.0,,,
+listening_session:76,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,76,True,False
+hyperedge:session-listenings:77,session-listenings 77,hyperedge,hyperedge,session-listenings,session-listenings,77,02_listening,4.0,,,
+listening_session:77,Entrevistas y caracterización CODESPA,listening_session,,,session-listenings,,02_listening,1.0,77,True,False
+hyperedge:session-listenings:78,session-listenings 78,hyperedge,hyperedge,session-listenings,session-listenings,78,02_listening,5.0,,,
+listening_session:78,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,78,True,False
+hyperedge:session-listenings:79,session-listenings 79,hyperedge,hyperedge,session-listenings,session-listenings,79,02_listening,5.0,,,
+listening_session:79,Entrevistas y caracterización CODESPA,listening_session,,,session-listenings,,02_listening,1.0,79,True,False
+hyperedge:session-listenings:80,session-listenings 80,hyperedge,hyperedge,session-listenings,session-listenings,80,02_listening,4.0,,,
+listening_session:80,Entrevistas y caracterización CODESPA,listening_session,,,session-listenings,,02_listening,1.0,80,True,False
+hyperedge:session-listenings:81,session-listenings 81,hyperedge,hyperedge,session-listenings,session-listenings,81,02_listening,4.0,,,
+listening_session:81,Entrevistas y caracterización CODESPA,listening_session,,,session-listenings,,02_listening,1.0,81,True,False
+hyperedge:session-listenings:82,session-listenings 82,hyperedge,hyperedge,session-listenings,session-listenings,82,02_listening,7.0,,,
+listening_session:82,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,82,True,False
+hyperedge:session-listenings:83,session-listenings 83,hyperedge,hyperedge,session-listenings,session-listenings,83,02_listening,4.0,,,
+listening_session:83,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,83,True,False
+hyperedge:session-listenings:84,session-listenings 84,hyperedge,hyperedge,session-listenings,session-listenings,84,02_listening,7.0,,,
+listening_session:84,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,84,True,False
+hyperedge:session-listenings:85,session-listenings 85,hyperedge,hyperedge,session-listenings,session-listenings,85,02_listening,7.0,,,
+listening_session:85,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,85,True,False
+hyperedge:session-listenings:86,session-listenings 86,hyperedge,hyperedge,session-listenings,session-listenings,86,02_listening,6.0,,,
+listening_session:86,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,86,True,False
+hyperedge:session-listenings:87,session-listenings 87,hyperedge,hyperedge,session-listenings,session-listenings,87,02_listening,5.0,,,
+listening_session:87,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,87,True,False
+hyperedge:session-listenings:88,session-listenings 88,hyperedge,hyperedge,session-listenings,session-listenings,88,02_listening,5.0,,,
+listening_session:88,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,88,True,False
+hyperedge:session-listenings:89,session-listenings 89,hyperedge,hyperedge,session-listenings,session-listenings,89,02_listening,6.0,,,
+listening_session:89,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,89,True,False
+hyperedge:session-listenings:90,session-listenings 90,hyperedge,hyperedge,session-listenings,session-listenings,90,02_listening,5.0,,,
+listening_session:90,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,90,True,False
+hyperedge:session-listenings:91,session-listenings 91,hyperedge,hyperedge,session-listenings,session-listenings,91,02_listening,5.0,,,
+listening_session:91,Entrevistas y caracterización CODESPA,listening_session,,,session-listenings,,02_listening,1.0,91,True,False
+hyperedge:session-listenings:92,session-listenings 92,hyperedge,hyperedge,session-listenings,session-listenings,92,02_listening,5.0,,,
+listening_session:92,Entrevistas y caracterización CODESPA,listening_session,,,session-listenings,,02_listening,1.0,92,True,False
+hyperedge:session-listenings:93,session-listenings 93,hyperedge,hyperedge,session-listenings,session-listenings,93,02_listening,4.0,,,
+listening_session:93,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,93,True,False
+hyperedge:session-listenings:94,session-listenings 94,hyperedge,hyperedge,session-listenings,session-listenings,94,02_listening,4.0,,,
+listening_session:94,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,94,True,False
+hyperedge:session-listenings:95,session-listenings 95,hyperedge,hyperedge,session-listenings,session-listenings,95,02_listening,4.0,,,
+listening_session:95,Entrevistas y caracterización CODESPA,listening_session,,,session-listenings,,02_listening,1.0,95,True,False
+hyperedge:session-listenings:96,session-listenings 96,hyperedge,hyperedge,session-listenings,session-listenings,96,02_listening,4.0,,,
+listening_session:96,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,96,True,False
+hyperedge:session-listenings:97,session-listenings 97,hyperedge,hyperedge,session-listenings,session-listenings,97,02_listening,5.0,,,
+listening_session:97,Entrevistas y caracterización CODESPA,listening_session,,,session-listenings,,02_listening,1.0,97,True,False
+hyperedge:session-listenings:98,session-listenings 98,hyperedge,hyperedge,session-listenings,session-listenings,98,02_listening,6.0,,,
+listening_session:98,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,98,True,False
+hyperedge:session-listenings:99,session-listenings 99,hyperedge,hyperedge,session-listenings,session-listenings,99,02_listening,4.0,,,
+listening_session:99,Entrevistas y caracterización Interactuar,listening_session,,,session-listenings,,02_listening,1.0,99,True,False

@@ -1,0 +1,13 @@
+{
+  "step": "register_scenario",
+  "scenario_id": "SCN-001",
+  "definition_file": "windtunnel\\data\\scenarios\\SCN-001_law2294_financial_skills.json",
+  "definition_sha256": "7d8dfdb305fb6599692324b6a8e4edce98f01232be7140df429db9b5e48d357f",
+  "validation": "passed (required keys, draft status, four-label vocabulary, no forbidden keys)",
+  "origin_claim": "batch_01_p54-64:28",
+  "adjudication": "accepted by arthur 2026-10-28 (adjudication/arthur_skeleton_candidates_adjudication_2026-10-28.csv); mapped LEAVE OUT of the pairwise skeleton (adjudication/variable_mapping_2026-10-28_amended.csv)",
+  "policy_context": "Ley 2294 de 2023 (Plan Nacional de Desarrollo 2022-2026, sanctioned 19 May 2023)",
+  "status": "draft",
+  "note": "registered draft — reviewable, not a decision; never enters observed exports",
+  "registered_utc": "2026-10-28T21:28:15Z"
+}

@@ -1,0 +1,45 @@
+Id,label,node_type,node_kind,hyperedge_type,source_endpoint,source_record_id,view,degree,native_id,is_observed,is_inferred
+hyperedge:evaluation-kpis:145,evaluation-kpis 145,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,145,05_evaluation,2.0,,,
+kpi_period:145,Medición KPIS I trimestre 2025,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,145,True,False
+network:52,Codespa Colombia 2023,network,,,networks,,05_evaluation,4.0,52,True,False
+hyperedge:evaluation-kpis:146,evaluation-kpis 146,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,146,05_evaluation,2.0,,,
+kpi_period:146,Medición KPIS III trimestre 2025,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,146,True,False
+hyperedge:evaluation-kpis:148,evaluation-kpis 148,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,148,05_evaluation,3.0,,,
+kpi_period:148,KPI's W4P Red Interactuar trim 1-2025,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,148,True,False
+network:63,Interactuar 2023,network,,,networks,,05_evaluation,4.0,63,True,False
+prototype:258,Prototipo Laboratorio Impulsando Oportunidades,prototype,,,prototypes,,05_evaluation,1.0,258,True,False
+hyperedge:evaluation-kpis:149,evaluation-kpis 149,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,149,05_evaluation,2.0,,,
+kpi_period:149,kpi's w4p Red Interactuar trim 2-2025,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,149,True,False
+hyperedge:evaluation-kpis:150,evaluation-kpis 150,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,150,05_evaluation,4.0,,,
+kpi_period:150,Trimestre III 2025-kpi's W4P Red Interactuar,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,150,True,False
+prototype:260,Prototipo Red Colaborativa de Turismo,prototype,,,prototypes,,05_evaluation,1.0,260,True,False
+prototype:259,Prototipo Escuela Agroempresarial Sostenible,prototype,,,prototypes,,05_evaluation,1.0,259,True,False
+hyperedge:evaluation-kpis:151,evaluation-kpis 151,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,151,05_evaluation,2.0,,,
+kpi_period:151,KPIs W4P Red Codespa trim 4   12 - 2025,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,151,True,False
+hyperedge:evaluation-kpis:152,evaluation-kpis 152,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,152,05_evaluation,2.0,,,
+kpi_period:152,Trimestre IV 2025 -KPI's W4P Red Interactuar,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,152,True,False
+hyperedge:evaluation-kpis:165,evaluation-kpis 165,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,165,05_evaluation,2.0,,,
+kpi_period:165,KPIS W4P RED CONVIVENTIA Q1-2026,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,165,True,False
+network:94,Conviventia 2025,network,,,networks,,05_evaluation,2.0,94,True,False
+hyperedge:evaluation-kpis:168,evaluation-kpis 168,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,168,05_evaluation,2.0,,,
+kpi_period:168,KPIS W4P Red Uniban Fundación Q1 - 2026,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,168,True,False
+network:95,Uniban 2025,network,,,networks,,05_evaluation,3.0,95,True,False
+hyperedge:evaluation-kpis:169,evaluation-kpis 169,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,169,05_evaluation,2.0,,,
+kpi_period:169,KPIs RED CODESPA Q1 -2026,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,169,True,False
+network:96,Codespa Colombia 2025,network,,,networks,,05_evaluation,2.0,96,True,False
+hyperedge:evaluation-kpis:178,evaluation-kpis 178,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,178,05_evaluation,2.0,,,
+kpi_period:178,KPIs RED CODESPA T2 -2026,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,178,True,False
+hyperedge:evaluation-kpis:181,evaluation-kpis 181,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,181,05_evaluation,2.0,,,
+kpi_period:181,KPIS W4P Red Uniban Fundación Q2 - 2026,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,181,True,False
+hyperedge:evaluation-kpis:183,evaluation-kpis 183,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,183,05_evaluation,2.0,,,
+kpi_period:183,KPIS W4P RED CONVIVENTIA Q2 - 2026,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,183,True,False
+hyperedge:evaluation-kpis:199,evaluation-kpis 199,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,199,05_evaluation,2.0,,,
+kpi_period:199,KPIS W4P Red Uniban Fundacion Q3 - 2026,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,199,True,False
+hyperedge:evaluation-kpis:91,evaluation-kpis 91,hyperedge,hyperedge,evaluation-kpis,evaluation-kpis,91,05_evaluation,8.0,,,
+kpi_period:91,Medición KPIS II trimestre 2025,kpi_period,,,evaluation-kpis,,05_evaluation,1.0,91,True,False
+prototype:254,Prototipo Promotoría Técnica Veredal,prototype,,,prototypes,,05_evaluation,1.0,254,True,False
+prototype:251,Prototipo Rutas y Senderos Turísticos,prototype,,,prototypes,,05_evaluation,1.0,251,True,False
+prototype:252,Prototipo Sabores que conectan,prototype,,,prototypes,,05_evaluation,1.0,252,True,False
+prototype:253,Prototipo Sistema de Abastecimiento y Distribución de Insumos,prototype,,,prototypes,,05_evaluation,1.0,253,True,False
+prototype:250,Prototipo Vitrina Turística,prototype,,,prototypes,,05_evaluation,1.0,250,True,False
+prototype:255,Prototipo Inversión inteligente,prototype,,,prototypes,,05_evaluation,1.0,255,True,False

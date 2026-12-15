@@ -1,0 +1,234 @@
+{
+  "isolated_actors": [
+    {
+      "node_id": "w4p_entity:218",
+      "label": "Fundación Grupo Social",
+      "type": "w4p_entity",
+      "degree": 1,
+      "zone": "Necoclí"
+    },
+    {
+      "node_id": "external_entity:6",
+      "label": "Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.",
+      "type": "external_entity",
+      "degree": 1,
+      "zone": "Necoclí"
+    },
+    {
+      "node_id": "external_entity:89",
+      "label": "Programa Antójate Antioquia_Gobernación de Antioquia",
+      "type": "external_entity",
+      "degree": 1,
+      "zone": null
+    },
+    {
+      "node_id": "w4p_entity:261",
+      "label": "Beneficial Returns LLC Colombia",
+      "type": "w4p_entity",
+      "degree": 2,
+      "zone": "Necoclí"
+    },
+    {
+      "node_id": "external_entity:87",
+      "label": "Consejo municipal de Desarrollo rural - CMDR",
+      "type": "external_entity",
+      "degree": 2,
+      "zone": null
+    },
+    {
+      "node_id": "external_entity:66",
+      "label": "Corporación Fomentamos",
+      "type": "external_entity",
+      "degree": 2,
+      "zone": "Necoclí"
+    },
+    {
+      "node_id": "external_entity:88",
+      "label": "Fedecacao - Urabà",
+      "type": "external_entity",
+      "degree": 2,
+      "zone": "Necoclí"
+    },
+    {
+      "node_id": "w4p_entity:260",
+      "label": "Universidad de Antioquia - UdeA",
+      "type": "w4p_entity",
+      "degree": 2,
+      "zone": "Necoclí"
+    }
+  ],
+  "coordination_concentration": [
+    {
+      "zone": "Cartagena",
+      "herfindahl": 1.0,
+      "top_actor": "w4p_entity:256",
+      "top_actor_label": "Conviventia",
+      "top_share": 1.0,
+      "n_coord_actors": 1,
+      "n_coord_roles": 1
+    },
+    {
+      "zone": "Necoclí",
+      "herfindahl": 0.4183673469387755,
+      "top_actor": "w4p_entity:201",
+      "top_actor_label": "Corporación Interactuar",
+      "top_share": 0.5357142857142857,
+      "n_coord_actors": 5,
+      "n_coord_roles": 28
+    }
+  ],
+  "stage_gaps": [],
+  "missing_links": [
+    {
+      "zone": "Necoclí",
+      "actor_a": "w4p_entity:258",
+      "actor_b": "w4p_entity:255",
+      "label_a": "Corporación Universitaria Minuto de Dios - UNIMINUTO",
+      "label_b": "Fundación Uniban",
+      "cosine": 0.985,
+      "degree_a": 5,
+      "degree_b": 5
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "w4p_entity:258",
+      "actor_b": "w4p_entity:259",
+      "label_a": "Corporación Universitaria Minuto de Dios - UNIMINUTO",
+      "label_b": "Puerto Antioquia",
+      "cosine": 0.977,
+      "degree_a": 5,
+      "degree_b": 3
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:77",
+      "actor_b": "external_entity:83",
+      "label_a": "Corporación Cultural Totumo Encantado",
+      "label_b": "Asociación De Productores Cacao Del Municipio De Necoclí Asoprone",
+      "cosine": 0.977,
+      "degree_a": 4,
+      "degree_b": 5
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:6",
+      "actor_b": "external_entity:88",
+      "label_a": "Presentación de las redes W4P Colombia y su plan de trabajo, en la mesa económica de Necoclí.",
+      "label_b": "Fedecacao - Urabà",
+      "cosine": 0.977,
+      "degree_a": 1,
+      "degree_b": 2
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:83",
+      "actor_b": "external_entity:86",
+      "label_a": "Asociación De Productores Cacao Del Municipio De Necoclí Asoprone",
+      "label_b": "Catifrut",
+      "cosine": 0.976,
+      "degree_a": 5,
+      "degree_b": 4
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:83",
+      "actor_b": "external_entity:93",
+      "label_a": "Asociación De Productores Cacao Del Municipio De Necoclí Asoprone",
+      "label_b": "Colectivo Necoclí Joven",
+      "cosine": 0.976,
+      "degree_a": 5,
+      "degree_b": 4
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:52",
+      "actor_b": "external_entity:80",
+      "label_a": "Secretaría de Turismo, Productividad y Desarrollo Económico",
+      "label_b": "Asociación de Campesinos Cosechas de Paz ACAMCOPAZ",
+      "cosine": 0.975,
+      "degree_a": 5,
+      "degree_b": 3
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:57",
+      "actor_b": "external_entity:80",
+      "label_a": "Corporación Mundial de la Mujer-De Mis Manos",
+      "label_b": "Asociación de Campesinos Cosechas de Paz ACAMCOPAZ",
+      "cosine": 0.975,
+      "degree_a": 5,
+      "degree_b": 3
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:83",
+      "actor_b": "external_entity:92",
+      "label_a": "Asociación De Productores Cacao Del Municipio De Necoclí Asoprone",
+      "label_b": "Empresa Pulmóvil S.A.S",
+      "cosine": 0.975,
+      "degree_a": 5,
+      "degree_b": 4
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:51",
+      "actor_b": "external_entity:80",
+      "label_a": "Secretaría de agricultura y medio ambiente de Necoclí SAMA",
+      "label_b": "Asociación de Campesinos Cosechas de Paz ACAMCOPAZ",
+      "cosine": 0.974,
+      "degree_a": 5,
+      "degree_b": 3
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:66",
+      "actor_b": "external_entity:68",
+      "label_a": "Corporación Fomentamos",
+      "label_b": "Banco Agrario",
+      "cosine": 0.974,
+      "degree_a": 2,
+      "degree_b": 3
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:66",
+      "actor_b": "external_entity:94",
+      "label_a": "Corporación Fomentamos",
+      "label_b": "Catifrut",
+      "cosine": 0.974,
+      "degree_a": 2,
+      "degree_b": 3
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:66",
+      "actor_b": "external_entity:85",
+      "label_a": "Corporación Fomentamos",
+      "label_b": "Colectivo Necoclí Joven",
+      "cosine": 0.973,
+      "degree_a": 2,
+      "degree_b": 3
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:63",
+      "actor_b": "external_entity:78",
+      "label_a": "Asohofrucol Urabá",
+      "label_b": "Asociación Agrícola y Pecuaria Torres y Amigos - Asitapur",
+      "cosine": 0.972,
+      "degree_a": 4,
+      "degree_b": 5
+    },
+    {
+      "zone": "Necoclí",
+      "actor_a": "external_entity:63",
+      "actor_b": "external_entity:79",
+      "label_a": "Asohofrucol Urabá",
+      "label_b": "Asociación Agropecuaria Ecológica Sostenible Cativo ECOSOSTENIBLE CATIVO",
+      "cosine": 0.972,
+      "degree_a": 4,
+      "degree_b": 5
+    }
+  ],
+  "n_degenerate_dropped": 41
+}

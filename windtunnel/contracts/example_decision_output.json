@@ -1,0 +1,55 @@
+{
+  "run_set_id": "run_0001",
+  "input_hash": "placeholder_pending_engine",
+  "parameter_registry_version": 3,
+  "parameter_registry_hash": "placeholder",
+  "skeleton_version": "v0",
+  "envelopes": [
+    {"objective_id": "obj_gender", "p10": 0.31, "p50": 0.44, "p90": 0.61, "baseline_delta_p50": "+0.08", "verdict": "robust_improvement"},
+    {"objective_id": "obj_jobs", "p10": 0.02, "p50": 0.06, "p90": 0.14, "verdict": "contingent"},
+    {"objective_id": "obj_territ", "p10": -0.05, "p50": 0.01, "p90": 0.07, "verdict": "indistinguishable"}
+  ],
+  "decision_hinges": [
+    {"parameter_id": "trust_gain_per_session", "swing": "portfolio_A vs B flips", "status": "free"},
+    {"parameter_id": "crowding_out_g", "swing": "triggers Paperwork Trap above 0.3", "status": "free"}
+  ],
+  "value_of_information": [
+    {"unknown": "trust_gain_per_session",
+     "cheap_test": "Per-session trust battery: 5 items after each of the first 3 sessions + 1 follow-up wave, 30 attender + 10 non-attender per zone, analyzed with the censored-ordinal model (rehearsal v2+v3). The 2-wave pre/post design was rehearsed and REJECTED - it saturates at ~10 sessions and flips the sign of the estimate.",
+     "test_cost_cop": 9000000,
+     "resolves": "Could inform session cadence or facilitation if the measured pattern crosses a prespecified decision threshold. No allocation value or EVSI is calculated."},
+    {"unknown": "fatigue_meeting_threshold",
+     "cheap_test": "Add first_time + invited_by columns to the session registers partners already keep during M1 (also informs fatigue_slope)",
+     "test_cost_cop": 1000000,
+     "resolves": "Could inform a session-cadence review. The 8-versus-4 comparison comes from synthetic assumptions and does not establish an observed fatigue threshold."},
+    {"unknown": "crowding_out_g",
+     "cheap_test": "1-week forms time-audit per partner: hours on W4P forms vs hours on delivery, records written",
+     "test_cost_cop": 3000000,
+     "resolves": "Could describe staff reporting time and inform a measure-more-versus-measure-smarter discussion. The crowding-out link remains unvalidated."},
+    {"unknown": "funding_loop_concentration",
+     "cheap_test": "Two-mode learning roster at the M1 workshops: who exchanged learning with which organization, tie typed (thematic/infrastructure/institutional/funding)",
+     "test_cost_cop": 6000000,
+     "resolves": "Could describe funding concentration if actual financial ties and amounts are collected. The rehearsal's 0.79 hub share is synthetic and is not evidence about a real organization."},
+    {"unknown": "institutionalization_rate",
+     "cheap_test": "Quarterly 2-hour document scan per partner: budget lines, job descriptions, policy docs naming the conectora figure",
+     "test_cost_cop": 2000000,
+     "resolves": "Could inform post-grant continuation planning if recurring budgets, roles and delivered practice are observed over time. No persistence rate is established."},
+    {"unknown": "participation_trust_direction",
+     "cheap_test": "3+ trust waves spanning a full quarter, or randomized invitation order (rehearsal negative control: direction is NOT identifiable from 2 waves)",
+     "test_cost_cop": 4000000,
+     "resolves": "Could help distinguish participation-to-trust from trust-to-participation under a feasible design. The current synthetic rehearsal does not identify causal direction."}
+  ],
+  "storylines": [
+    {"name": "Trust Cascade", "frequency_in_ensemble": "31%", "causal_chain": "repeated presence -> trust -> participation -> more presence (R1)", "early_signal": "peer-referral share > 0.4 in Q2"},
+    {"name": "Paperwork Trap", "frequency_in_ensemble": "22%", "causal_chain": "recording -> reporting burden -> capacity loss -> fewer visible results (B1)", "early_signal": "records-per-deliverable ratio rising 2 quarters"},
+    {"name": "Quiet Marginalization", "frequency_in_ensemble": "18%", "causal_chain": "low documentation propensity -> low visibility -> low funding -> low activity (R3)", "early_signal": "documentation propensity diverging from delivery"}
+  ],
+  "early_warning": [
+    {"signal": "trust_velocity", "tipping_point_detection_auc": 0.78, "lead_quarters": 2}
+  ],
+  "warnings": [
+    "obj_jobs rests on 2/18 KPI records referencing prototypes - measurement first.",
+    "Illustrative test-cost assumptions only: the six amounts sum to 25,000,000 COP but are not verified quotes, EVPI/EVSI, or a computed VOI result. Synthetic rehearsal (seed 20261021) reports 13 of 17 parameters recovered and 4 partial under generated conditions; it validates instrument/pipeline behavior only and calibrates nothing about the real program.",
+    "EXAMPLE DATA - envelope values are placeholders from design doc Appendix A, not engine output."
+  ]
+}

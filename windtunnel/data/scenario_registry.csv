@@ -1,0 +1,2 @@
+scenario_id,name,status,question,definition_file,definition_sha256,created_by,registered_by,registered_utc
+SCN-001,Open-finance credit expansion × financial-management skills,draft,"If credit access to rural producers expands (mandatory open finance under Ley 2294/2023), for whom does it help and for whom does it worsen outcomes?",windtunnel\data\scenarios\SCN-001_law2294_financial_skills.json,7d8dfdb305fb6599692324b6a8e4edce98f01232be7140df429db9b5e48d357f,arthur,arthur,2026-10-28T21:28:15Z
